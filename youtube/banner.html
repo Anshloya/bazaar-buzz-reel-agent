@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<!-- YouTube channel banner, 2560x1440. Everything important sits in the 1546x423 centre "safe area" that shows on every device. -->
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@600;800&display=swap" rel="stylesheet">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html, body { width: 2560px; height: 1440px; overflow: hidden; }
+  .b { position: relative; width: 2560px; height: 1440px; background: #FFB23F; overflow: hidden; font-family: 'Poppins', sans-serif; color: #111; }
+  .burst { position: absolute; width: 3600px; height: 3600px; left: -520px; top: -1080px; border-radius: 50%;
+    background: repeating-conic-gradient(rgba(255,255,255,.22) 0 8deg, transparent 8deg 16deg); }
+  .dots { position: absolute; inset: 0; background-image: radial-gradient(rgba(0,0,0,.13) 4px, transparent 4.5px); background-size: 44px 44px; }
+  .safe { position: absolute; left: 507px; top: 508px; width: 1546px; height: 423px; display: flex; align-items: center; gap: 56px; }
+  .logo { width: 300px; height: 300px; border-radius: 50%; border: 12px solid #111; box-shadow: 18px 18px 0 #111; overflow: hidden; flex: none; }
+  .logo img { width: 100%; height: 100%; display: block; }
+  .txt { display: flex; flex-direction: column; gap: 22px; }
+  .name { font-family: 'Anton', sans-serif; font-size: 150px; line-height: .95; color: #fff; -webkit-text-stroke: 10px #111; paint-order: stroke fill;
+    text-shadow: 14px 14px 0 #111; letter-spacing: .01em; }
+  .tag { align-self: flex-start; background: #fff; border: 8px solid #111; border-radius: 26px; box-shadow: 12px 12px 0 #111;
+    padding: 12px 34px; font-weight: 800; font-size: 50px; transform: rotate(-1.5deg); }
+  .chips { display: flex; gap: 18px; }
+  .chip { background: #111; color: #FFE14D; font-weight: 800; font-size: 34px; padding: 8px 24px; border-radius: 14px; }
+  .chip.g { background: #2BD98B; color: #111; border: 5px solid #111; }
+</style>
+</head>
+<body>
+<div class="b">
+  <div class="burst"></div><div class="dots"></div>
+  <div class="safe">
+    <div class="logo"><img src="../brand/png/pfp-b-megaphone.png"></div>
+    <div class="txt">
+      <div class="name">BAZAAR BUZZ</div>
+      <div class="tag">Indian stock market, made simple 📈</div>
+      <div class="chips"><span class="chip">IPOs</span><span class="chip">RBI</span><span class="chip">SEBI</span><span class="chip">Budget</span><span class="chip g">60-sec Shorts</span></div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

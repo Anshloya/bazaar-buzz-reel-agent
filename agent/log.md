@@ -8,3 +8,5 @@ One line per run or review: date · draft · status · notes.
 - 2026-12-16 · drafts/2026-12-08-neon-day02-sensex-vs-nifty · pending · re-rendered with Hinglish subtitles, 44s
 - 2026-12-16 · drafts/2026-12-09-neon-day03-demat-vs-trading · pending · re-rendered with Hinglish subtitles, 44s
 - 2026-12-16 · ready-to-post/2026-12-16-ipo-returns-en · POSTED · English IPO Reel (Pop, 42s, Edge en-IN-PrabhatNeural), AI label on · https://www.instagram.com/bazaaar.buzz/reel/DhAXEJdtv2j/
+- 2026-12-16 · archived all earlier Reels (Day 2, Day 3, IPO returns) to archive/2026-12-16-earlier-reels at Ansh's request; starting fresh
+- 2026-12-16 · drafts/2026-12-16-news-2026-12-16-points-vs-percent · pending · new Reel (points vs percent), 45s; edge-tts failed, used Voicebox; render needed --timeout

@@ -26,3 +26,6 @@ agent/page/
 
 .DS_Store
 __pycache__/
+
+# Earlier Reels, kept on this Mac only
+archive/

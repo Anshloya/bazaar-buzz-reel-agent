@@ -160,7 +160,7 @@ async function main() {
   const out = path.join(ROOT, 'out', `${name}.mp4`);
   // Remotion's downloaded headless shell crashes on this Mac (missing icudtl.dat), so render with installed Chrome.
   const composition = {neon: 'Neon', pop: 'Pop'}[script.style] || 'Reel';
-  const r = spawnSync('npx', ['remotion', 'render', 'src/index.jsx', composition, out, `--props=${propsFile}`, '--log=error',
+  const r = spawnSync('npx', ['remotion', 'render', 'src/index.jsx', composition, out, `--props=${propsFile}`, '--log=error', '--timeout=120000',
     '--browser-executable=/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'],
     {cwd: ROOT, stdio: 'inherit', env: {...process.env, PATH: `${BREW}:${process.env.PATH}`}});
   if (r.status !== 0) throw new Error('render failed');

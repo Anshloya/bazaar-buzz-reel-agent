@@ -4,7 +4,7 @@ An AI agent that turns a topic into a finished Instagram Reel for
 [@bazaaar.buzz](https://www.instagram.com/bazaaar.buzz/), a page teaching Indian share-market
 basics to first-time investors in Hinglish. It researches the topic, writes a scene-by-scene
 script, voices it in Hindi, animates it with Hinglish subtitles, checks its own frames, and files
-a draft. **It never posts by itself**: a human approves every video.
+a draft. Once a human approves it, the agent posts it to Instagram through Instagram's official API.
 
 Finished videos are in [`output/`](output/).
 
@@ -23,6 +23,22 @@ Add `--fast` for a quick draft (macOS voice, 4 scenes, about 3–4 minutes):
 
 It also runs **on a schedule**: a daily 7 AM task in the Claude desktop app runs the same agent on
 the next topic in [`agent/plan.md`](agent/plan.md) (or big news from the last 24 hours).
+
+## Auto-posting to Instagram
+
+```bash
+node agent/post.mjs --all      # posts every draft marked "status: approved"
+```
+
+`agent/post.mjs` commits the video to `output/`, pushes it so Instagram can download it from this
+public repo, creates the Reel through the **Instagram API with Instagram Login**
+(`graph.instagram.com`: `/media` with `media_type=REELS`, then `/media_publish`), waits for
+Instagram to process it, and writes the post link into the draft's notes and `agent/log.md`.
+Drafts that aren't approved are never posted.
+
+Setup (once): create a Meta developer app with the Instagram product, add your professional
+Instagram account, generate a token with `instagram_business_content_publish`, and put it in
+`.env` as `IG_ACCESS_TOKEN` (see `.env.example`). Long-lived tokens last 60 days.
 
 ## How it works
 
