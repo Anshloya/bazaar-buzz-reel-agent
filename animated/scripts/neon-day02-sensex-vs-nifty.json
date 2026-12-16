@@ -1,0 +1,132 @@
+{
+  "style": "neon",
+  "series": "SHARE MARKET 30 DIN · DAY 2",
+  "caption": "Share Market 30 Din Challenge: Day 2 📊\n\nNews mein roz sunte ho \"Sensex upar, Nifty neeche\"... par ye hain kya?\nAaj: Index kya hota hai, Sensex vs Nifty 50, aur dono saath kyun chalte hain.\n\nComment karo \"NIFTY\" agar samajh aaya, kal Day 3 🔔\n\nSources: BSE, NSE Indices, Zerodha Varsity / Support.",
+  "hashtags": "#sharemarket #sensex #nifty50 #stockmarketindia #sharemarketforbeginners #30daychallenge #investinginhindi #nse #bse #bazaarbuzz",
+  "scenes": [
+    {
+      "bgWord": "DAY 2",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "📺",
+          "text": "Sensex upar, Nifty neeche?",
+          "color": "yellow"
+        },
+        {
+          "type": "box",
+          "emoji": "🤯",
+          "text": "Matlab kya bhai?",
+          "color": "red"
+        },
+        {
+          "type": "pill",
+          "text": "✓ 60 second mein samjho"
+        }
+      ],
+      "voice": "न्यूज़ में रोज़ सुनते हो, सेंसेक्स ऊपर गया, निफ़्टी नीचे आया... पर ये हैं क्या? चलो, साठ सेकंड में क्लियर करते हैं।",
+      "caption": "News mein roz sunte ho, Sensex upar gaya, Nifty neeche aaya... par ye hain kya? Chalo, 60 second mein clear karte hain."
+    },
+    {
+      "bgWord": "INDEX",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "🌡️",
+          "text": "Index = market ka thermometer",
+          "color": "green",
+          "size": "l"
+        },
+        {
+          "type": "grid",
+          "items": [
+            {
+              "emoji": "🏢",
+              "label": "Badi companies",
+              "sub": "Chuni hui"
+            },
+            {
+              "emoji": "🧮",
+              "label": "Ek number",
+              "sub": "Sabka average"
+            }
+          ]
+        }
+      ],
+      "voice": "इंडेक्स मतलब मार्केट का थर्मामीटर। कुछ बड़ी कंपनियों को चुनो, उनके प्राइस से एक नंबर बनाओ... और वो नंबर बता देता है कि मार्केट का मूड कैसा है।",
+      "caption": "Index matlab market ka thermometer. Kuch badi companies ko chuno, unke price se ek number banao... aur wo number bata deta hai ki market ka mood kaisa hai."
+    },
+    {
+      "bgWord": "SENSEX",
+      "blocks": [
+        {
+          "type": "big",
+          "over": "Sensex",
+          "value": "30",
+          "sub": "Companies · BSE"
+        },
+        {
+          "type": "pill",
+          "text": "🏛️ Bombay Stock Exchange",
+          "color": "yellow"
+        }
+      ],
+      "voice": "सेंसेक्स, बी एस ई का इंडेक्स है। इसमें होती हैं तीस बड़ी कंपनियाँ।",
+      "caption": "Sensex, BSE ka index hai. Isme hoti hain 30 badi companies."
+    },
+    {
+      "bgWord": "NIFTY",
+      "blocks": [
+        {
+          "type": "big",
+          "over": "Nifty",
+          "value": "50",
+          "sub": "Companies · NSE"
+        },
+        {
+          "type": "pill",
+          "text": "🏛️ National Stock Exchange",
+          "color": "green"
+        }
+      ],
+      "voice": "और निफ़्टी फ़िफ़्टी, एन एस ई का इंडेक्स है। इसमें होती हैं पचास बड़ी कंपनियाँ।",
+      "caption": "Aur Nifty 50, NSE ka index hai. Isme hoti hain 50 badi companies."
+    },
+    {
+      "bgWord": "SAATH",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "🤝",
+          "text": "Dono saath kyun chalte?",
+          "color": "white"
+        },
+        {
+          "type": "updown",
+          "upLabel": "Badi companies ⬆️",
+          "downLabel": "Badi companies ⬇️"
+        }
+      ],
+      "voice": "अब दोनों अक्सर साथ-साथ ऊपर-नीचे क्यों होते हैं? क्योंकि दोनों में ज़्यादातर वही बड़ी कंपनियाँ हैं। वो ऊपर, तो दोनों ऊपर। वो नीचे, तो दोनों नीचे।",
+      "caption": "Ab dono aksar saath-saath upar-neeche kyun hote hain? Kyunki dono mein zyaadatar wahi badi companies hain. Wo upar, toh dono upar. Wo neeche, toh dono neeche."
+    },
+    {
+      "bgWord": "NIFTY?",
+      "blocks": [
+        {
+          "type": "box",
+          "text": "Samajh aaya?",
+          "color": "green",
+          "size": "l"
+        },
+        {
+          "type": "typing",
+          "text": "NIFTY",
+          "button": "+ FOLLOW"
+        }
+      ],
+      "voice": "समझ आया? तो कमेंट में लिखो निफ़्टी, फ़ॉलो करो, और कल मिलते हैं डे थ्री में!",
+      "caption": "Samajh aaya? Toh comment mein likho Nifty, follow karo, aur kal milte hain Day 3 mein!"
+    }
+  ]
+}

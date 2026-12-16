@@ -1,0 +1,34 @@
+# Share Market 30 Din — topic plan
+
+The agent makes the next unchecked day. A day is ticked only after Ansh approves it.
+
+- [x] Day 1 — Share kya hota hai, NSE/BSE, price upar-neeche kyun (challenge intro)
+- [ ] Day 2 — Sensex vs Nifty: index kya hota hai
+- [ ] Day 3 — Demat aur trading account kya hai
+- [ ] Day 4 — Broker kya karta hai, order kaise lagta hai
+- [ ] Day 5 — Market timings: pre-open, normal session, closing
+- [ ] Day 6 — Bull vs bear market
+- [ ] Day 7 — Market cap: large, mid, small cap
+- [ ] Day 8 — SEBI kaun hai aur investors ko kaise bachata hai
+- [ ] Day 9 — IPO kya hota hai
+- [ ] Day 10 — IPO mein apply kaise hota hai (ASBA, UPI mandate)
+- [ ] Day 11 — GMP kya hai aur guarantee kyun nahi
+- [ ] Day 12 — Listing day: kya hota hai
+- [ ] Day 13 — Dividend kya hota hai
+- [ ] Day 14 — Bonus share aur stock split
+- [ ] Day 15 — P/E ratio simple bhasha mein
+- [ ] Day 16 — Candlestick chart ki basics
+- [ ] Day 17 — Volume kya batata hai
+- [ ] Day 18 — RBI kya karta hai
+- [ ] Day 19 — Repo rate aur market pe asar
+- [ ] Day 20 — Inflation (CPI) kya hai
+- [ ] Day 21 — FII vs DII
+- [ ] Day 22 — Budget ka market pe asar
+- [ ] Day 23 — Quarterly results kaise padhein
+- [ ] Day 24 — Mutual fund vs direct stocks
+- [ ] Day 25 — SIP kya hai
+- [ ] Day 26 — Diversification: saare ande ek tokri mein nahi
+- [ ] Day 27 — Common scams: tips groups, fake apps
+- [ ] Day 28 — F&O kyun risky hai (SEBI study: zyada traders ko loss)
+- [ ] Day 29 — Emotions: FOMO aur panic selling
+- [ ] Day 30 — Smart investor checklist + recap

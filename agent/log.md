@@ -1,0 +1,10 @@
+# Agent log
+
+One line per run or review: date · draft · status · notes.
+
+- 2026-12-08 · drafts/2026-12-08-neon-day02-sensex-vs-nifty · pending · test run, 55s, frames OK
+- 2026-12-09 · drafts/2026-12-09-neon-day03-demat-vs-trading · pending · Day 3 made because Day 2 still pending; 54s after one re-render (first was 71s); NISM source 404, broker sources only
+- 2026-12-16 · Day 2 + Day 3 drafts · on hold · Ansh does not want to post them for now
+- 2026-12-16 · drafts/2026-12-08-neon-day02-sensex-vs-nifty · pending · re-rendered with Hinglish subtitles, 44s
+- 2026-12-16 · drafts/2026-12-09-neon-day03-demat-vs-trading · pending · re-rendered with Hinglish subtitles, 44s
+- 2026-12-16 · ready-to-post/2026-12-16-ipo-returns-en · POSTED · English IPO Reel (Pop, 42s, Edge en-IN-PrabhatNeural), AI label on · https://www.instagram.com/bazaaar.buzz/reel/DhAXEJdtv2j/

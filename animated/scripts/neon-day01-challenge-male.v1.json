@@ -1,0 +1,170 @@
+{
+  "style": "neon",
+  "series": "SHARE MARKET 30 DIN · DAY 1",
+  "caption": "Share Market 30 Din Challenge: Day 1 🚀\n\nAgle 30 din, roz 1 reel. Zero se share market ki poori samajh, simple Hinglish mein.\nAaj: Share kya hota hai, NSE/BSE kya hain, aur price kyun upar-neeche hota hai.\n\nComment karo \"READY\" aur follow karo, kal Day 2 🔔\n\nSources: NSE, BSE, SEBI investor education.",
+  "hashtags": "#sharemarket #stockmarketindia #sharemarketforbeginners #30daychallenge #investinginhindi #nse #bse #sebi #financeinhindi #bazaarbuzz",
+  "scenes": [
+    {
+      "bgWord": "DAY 1",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "📈",
+          "text": "Share market seekhna hai?",
+          "color": "green"
+        },
+        {
+          "type": "box",
+          "emoji": "😵",
+          "text": "Par kuch samajh nahi aata?",
+          "color": "red"
+        },
+        {
+          "type": "box",
+          "emoji": "✋",
+          "text": "Toh ruko",
+          "color": "yellow",
+          "size": "xl"
+        },
+        {
+          "type": "pill",
+          "text": "✓ Ye series tumhare liye"
+        }
+      ],
+      "voice": "शेयर मार्केट सीखना है? पर कुछ समझ नहीं आता? तो रुको... ये सीरीज़ तुम्हारे लिए है।"
+    },
+    {
+      "bgWord": "0 → 30",
+      "blocks": [
+        {
+          "type": "big",
+          "over": "Agle",
+          "value": "30 DIN",
+          "sub": "Zero se hero"
+        },
+        {
+          "type": "curve"
+        },
+        {
+          "type": "pill",
+          "text": "🔴 Roz 1 reel",
+          "color": "red"
+        }
+      ],
+      "voice": "अगले तीस दिन, रोज़ एक रील. ज़ीरो से शुरू करके, शेयर मार्केट की पूरी समझ, बिल्कुल सिंपल भाषा में।"
+    },
+    {
+      "bgWord": "ROADMAP",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "🗺️",
+          "text": "30 din ka roadmap",
+          "color": "white"
+        },
+        {
+          "type": "grid",
+          "items": [
+            {
+              "emoji": "📊",
+              "label": "Basics"
+            },
+            {
+              "emoji": "🏛️",
+              "label": "NSE & BSE"
+            },
+            {
+              "emoji": "🚀",
+              "label": "IPO"
+            },
+            {
+              "emoji": "🏦",
+              "label": "RBI & Rates"
+            },
+            {
+              "emoji": "📰",
+              "label": "News ka asar"
+            },
+            {
+              "emoji": "🧠",
+              "label": "Smart investor"
+            }
+          ]
+        }
+      ],
+      "voice": "पहले बेसिक्स, फिर एन एस ई और बी एस ई, आई पी ओ, आर बी आई और इंटरेस्ट रेट्स, न्यूज़ का मार्केट पर असर, और आख़िर में, एक स्मार्ट इन्वेस्टर कैसे सोचता है।"
+    },
+    {
+      "bgWord": "SHARE",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "🧩",
+          "text": "Share = company ka hissa",
+          "color": "green",
+          "size": "l"
+        },
+        {
+          "type": "grid",
+          "items": [
+            {
+              "emoji": "🏢",
+              "label": "Company",
+              "sub": "Business chalati hai"
+            },
+            {
+              "emoji": "🧩",
+              "label": "Share",
+              "sub": "Uska chhota hissa"
+            },
+            {
+              "emoji": "🏛️",
+              "label": "NSE & BSE",
+              "sub": "Yahan kharid-bikri"
+            },
+            {
+              "emoji": "🧑‍⚖️",
+              "label": "SEBI",
+              "sub": "Khel ka referee"
+            }
+          ]
+        }
+      ],
+      "voice": "आज का पहला लेसन. शेयर मतलब, कंपनी का एक छोटा सा हिस्सा। इसकी ख़रीद-बिक्री एन एस ई और बी एस ई पर होती है, और पूरे खेल का रेफ़री है, सेबी।"
+    },
+    {
+      "bgWord": "PRICE",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "🤔",
+          "text": "Price kyun badalta hai?",
+          "color": "yellow"
+        },
+        {
+          "type": "updown",
+          "upLabel": "Zyada buyers ⬆️",
+          "downLabel": "Zyada sellers ⬇️"
+        }
+      ],
+      "voice": "और शेयर का प्राइस रोज़ क्यों बदलता है? ज़्यादा लोग ख़रीदना चाहें, तो ऊपर। ज़्यादा लोग बेचना चाहें, तो नीचे। यही है डिमांड और सप्लाई।"
+    },
+    {
+      "bgWord": "READY",
+      "blocks": [
+        {
+          "type": "box",
+          "text": "Ready ho?",
+          "color": "green",
+          "size": "l"
+        },
+        {
+          "type": "typing",
+          "text": "READY",
+          "button": "+ FOLLOW"
+        }
+      ],
+      "voice": "तो रेडी हो? कमेंट में लिखो रेडी, फ़ॉलो करो, और कल मिलते हैं डे टू में।"
+    }
+  ]
+}

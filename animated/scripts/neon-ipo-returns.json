@@ -1,0 +1,174 @@
+{
+  "style": "pop",
+  "series": "IPO SPECIAL · 2026",
+  "pad": 3,
+  "music": false,
+  "caption": "₹300 ka share, listing pe ₹634 🤯 Par har IPO aisa nahi hota...\n\n2026 ke IPOs ka sach:\n🟢 Tempsens Instruments: ₹300 → ₹634 (+111%)\n🟢 Bharat Coking Coal: ₹23 → ₹45 (+96%)\n🔴 Shree Ram Twistex: ₹104 → ₹68 (-35%)\n🔴 Annu Projects: ₹99 → ₹72 (-27%)\n\nIs hafte 6 bade IPO khul rahe hain. Apply karne se pehle ye 3 cheezein zaroor check karo.\n\nComment karo \"IPO\" aur follow karo, agli reel: IPO apply kaise karein 🔔\n\nListing prices: InCred Money IPO tracker (2026). Past returns future ki guarantee nahi hain.",
+  "hashtags": "#ipo #ipoalert #ipo2026 #sharemarket #stockmarketindia #listinggain #gmp #investinginhindi #sharemarketforbeginners #bazaarbuzz",
+  "scenes": [
+    {
+      "bgWord": "+111%",
+      "blocks": [
+        {
+          "type": "big",
+          "over": "1 din mein",
+          "value": "+111%",
+          "count": true,
+          "color": "green",
+          "fontSize": 230,
+          "sfx": "ding"
+        }
+      ],
+      "voice": "एक दिन में... एक सौ ग्यारह परसेंट रिटर्न!",
+      "caption": "1 din mein... 111% return!"
+    },
+    {
+      "bgWord": "₹634",
+      "blocks": [
+        {
+          "type": "big",
+          "over": "Tempsens",
+          "value": "₹634",
+          "count": true,
+          "countFrom": 300,
+          "color": "green",
+          "sub": "IPO price ₹300",
+          "sfx": "ding"
+        },
+        {
+          "type": "pill",
+          "text": "📅 Listing day · Aug 2026"
+        }
+      ],
+      "voice": "टेम्पसेंस का आई पी ओ। तीन सौ का शेयर... सीधा छह सौ चौंतीस!",
+      "caption": "Tempsens ka IPO. ₹300 ka share... seedha ₹634!"
+    },
+    {
+      "bgWord": "+96%",
+      "blocks": [
+        {
+          "type": "big",
+          "over": "Bharat Coking Coal",
+          "value": "+96%",
+          "count": true,
+          "color": "green",
+          "sub": "₹23 → ₹45",
+          "fontSize": 190,
+          "sfx": "ding"
+        }
+      ],
+      "voice": "भारत कोकिंग कोल? तेईस से पैंतालीस। लगभग डबल!",
+      "caption": "Bharat Coking Coal? ₹23 se ₹45. Lagbhag double!"
+    },
+    {
+      "bgWord": "RUKO",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "✋",
+          "text": "Par ruko...",
+          "color": "red",
+          "size": "xl",
+          "shake": true,
+          "sfx": "boom"
+        }
+      ],
+      "voice": "पर रुको... हर आई पी ओ ऐसा नहीं होता।",
+      "caption": "Par ruko... har IPO aisa nahi hota."
+    },
+    {
+      "bgWord": "-35%",
+      "blocks": [
+        {
+          "type": "big",
+          "over": "Shree Ram Twistex",
+          "value": "-35%",
+          "count": true,
+          "color": "red",
+          "sub": "₹104 → ₹68",
+          "fontSize": 200,
+          "shake": true,
+          "sfx": "boom"
+        }
+      ],
+      "voice": "श्री राम ट्विस्टेक्स... पहले ही दिन, पैंतीस परसेंट डाउन।",
+      "caption": "Shree Ram Twistex... pehle hi din, 35% down."
+    },
+    {
+      "bgWord": "WHY",
+      "blocks": [
+        {
+          "type": "updown",
+          "upLabel": "Demand zyada ⬆️",
+          "downLabel": "Price mehnga ⬇️"
+        }
+      ],
+      "voice": "डिमांड ज़्यादा, तो ऊपर। प्राइस महँगा, तो नीचे। सिंपल!",
+      "caption": "Demand zyada, toh upar. Price mehnga, toh neeche. Simple!"
+    },
+    {
+      "bgWord": "6 IPO",
+      "blocks": [
+        {
+          "type": "big",
+          "over": "Is hafte",
+          "value": "6 IPO",
+          "color": "yellow",
+          "sub": "~₹7,200 crore"
+        },
+        {
+          "type": "pill",
+          "text": "🍺 Carlsberg India bhi",
+          "color": "yellow"
+        }
+      ],
+      "voice": "और इस हफ़्ते, छह बड़े आई पी ओ आ रहे हैं। कार्ल्सबर्ग का भी!",
+      "caption": "Aur is hafte, 6 bade IPO aa rahe hain. Carlsberg ka bhi!"
+    },
+    {
+      "bgWord": "CHECK",
+      "blocks": [
+        {
+          "type": "grid",
+          "items": [
+            {
+              "emoji": "💰",
+              "label": "Price band",
+              "sub": "Kitna mehnga?"
+            },
+            {
+              "emoji": "📊",
+              "label": "Profit",
+              "sub": "Company kama rahi?"
+            },
+            {
+              "emoji": "⚠️",
+              "label": "GMP",
+              "sub": "Guarantee nahi",
+              "color": "red"
+            }
+          ]
+        }
+      ],
+      "voice": "अप्लाई से पहले चेक करो। प्राइस, प्रॉफ़िट... और जी एम पी पे अंधा भरोसा मत करो।",
+      "caption": "Apply se pehle check karo. Price, profit... aur GMP pe andha bharosa mat karo."
+    },
+    {
+      "bgWord": "IPO",
+      "blocks": [
+        {
+          "type": "logo",
+          "size": 230,
+          "sfx": "none"
+        },
+        {
+          "type": "typing",
+          "text": "IPO",
+          "button": "+ FOLLOW"
+        }
+      ],
+      "voice": "कमेंट करो आई पी ओ... अगली रील में, अप्लाई करना सिखाएँगे!",
+      "caption": "Comment karo IPO... agli reel mein, apply karna sikhayenge!"
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bazaar Buzz Preview</title>
+<style>
+  :root { --bg:#f2f3f5; --card:#fff; --text:#111; --muted:#737373; --line:#dbdbdb; --navy:#0A1A33; --green:#16C784; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font-family:-apple-system, "Helvetica Neue", Arial, sans-serif; }
+  h1.page { text-align:center; font-size:15px; color:var(--muted); font-weight:500; margin:24px 16px 8px; }
+  .row { display:flex; flex-wrap:wrap; gap:24px; justify-content:center; padding:16px; }
+  .phone { width:375px; max-width:100%; background:var(--card); border-radius:28px; border:1px solid var(--line); overflow:hidden; }
+  .bar { padding:14px 16px; font-weight:700; font-size:18px; border-bottom:1px solid var(--line); }
+  .head { display:flex; align-items:center; gap:24px; padding:16px; }
+  .avatar { width:86px; height:86px; border-radius:50%; object-fit:cover; flex:none; }
+  .stats { display:flex; flex:1; justify-content:space-around; text-align:center; font-size:13px; }
+  .stats b { display:block; font-size:16px; }
+  .bio { padding:0 16px 12px; font-size:14px; line-height:1.4; white-space:pre-line; }
+  .bio .name { font-weight:700; }
+  .bio .cat { color:var(--muted); }
+  .btns { display:flex; gap:6px; padding:0 16px 14px; }
+  .btns span { flex:1; text-align:center; background:#efefef; border-radius:8px; padding:7px; font-size:13px; font-weight:600; }
+  .btns span.primary { background:#0095f6; color:#fff; }
+  .hls { display:flex; gap:14px; padding:0 16px 14px; overflow-x:auto; }
+  .hl { text-align:center; font-size:12px; flex:none; }
+  .hl img { width:62px; height:62px; border-radius:50%; border:1px solid var(--line); padding:2px; display:block; margin-bottom:4px; }
+  .grid { display:grid; grid-template-columns:repeat(3,1fr); gap:2px; }
+  .grid div { aspect-ratio:3/4; background:var(--navy); color:#fff; display:flex; flex-direction:column; justify-content:flex-end; padding:8px; font-size:11px; font-weight:700; line-height:1.2; }
+  .grid div small { color:var(--green); font-weight:600; font-size:9px; letter-spacing:.04em; }
+  .opts { text-align:center; font-size:13px; color:var(--muted); }
+  .opts img { width:120px; height:120px; border-radius:50%; display:block; margin:0 auto 6px; }
+</style>
+</head>
+<body>
+<h1 class="page">Bazaar Buzz: profile mock-up (posts are placeholders)</h1>
+<div class="row">
+  <div class="phone">
+    <div class="bar">bazaaar.buzz</div>
+    <div class="head">
+      <img class="avatar" src="png/pfp-b-megaphone.png" alt="Profile picture">
+      <div class="stats"><div><b>9</b>posts</div><div><b>0</b>followers</div><div><b>0</b>following</div></div>
+    </div>
+    <div class="bio"><span class="name">Bazaar Buzz | Share Market</span>
+<span class="cat">Education</span>
+📈 Indian stock market, made simple
+🔔 IPOs • RBI • SEBI • Budget • News
+🎙️ AI explainers in 60 sec
+⚠️ Education only. Not SEBI-registered. No tips</div>
+    <div class="btns"><span class="primary">Follow</span><span>Message</span></div>
+    <div class="hls">
+      <div class="hl"><img src="png/hl-1-market-wrap.png" alt="">Market</div>
+      <div class="hl"><img src="png/hl-2-ipo.png" alt="">IPOs</div>
+      <div class="hl"><img src="png/hl-3-rbi-rates.png" alt="">RBI</div>
+      <div class="hl"><img src="png/hl-4-budget.png" alt="">Budget</div>
+      <div class="hl"><img src="png/hl-5-explainers.png" alt="">Learn</div>
+      <div class="hl"><img src="png/hl-6-about.png" alt="">About</div>
+    </div>
+    <div class="grid">
+      <div><small>WEEKLY</small>This week's IPOs</div>
+      <div><small>MARKET WRAP</small>Market in 60 sec</div>
+      <div><small>EXPLAINER</small>What is repo rate?</div>
+      <div><small>EXPLAINER</small>How an IPO works</div>
+      <div><small>RBI</small>Latest MPC decision</div>
+      <div><small>DATA</small>CPI inflation, explained</div>
+      <div><small>START HERE</small>Welcome to Bazaar Buzz</div>
+      <div><small>EXPLAINER</small>GMP isn't a guarantee</div>
+      <div><small>SEBI</small>New rule, simply</div>
+    </div>
+  </div>
+  <div>
+    <p class="opts" style="margin-top:0">Profile picture options</p>
+    <div class="row" style="padding:0">
+      <div class="opts"><img src="png/pfp-b-megaphone.png" alt="">Megaphone + chart (chosen)</div>
+      <div class="opts"><img src="png/pfp-c-rupee-bubble.png" alt="">₹ speech bubble</div>
+      <div class="opts"><img src="png/pfp-a-b-waves.png" alt="">B + buzz waves</div>
+    </div>
+  </div>
+</div>
+</body>
+</html>

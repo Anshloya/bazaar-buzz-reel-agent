@@ -1,0 +1,28 @@
+{
+  "tag": "RBI",
+  "caption": "Repo rate in 60 seconds 🏦\n\nIt's the rate at which RBI lends to banks, and it quietly decides your loan EMI and FD returns. Here's how it works and why the stock market watches every RBI policy.\n\nSource: RBI (rbi.org.in), Monetary Policy Framework.",
+  "hashtags": "#reporate #rbi #rbipolicy #emi #stockmarketindia #sharemarket #bazaarbuzz",
+  "scenes": [
+    {"type": "title", "title": "Repo rate, explained in 60 seconds", "subtitle": "Why one RBI number changes your EMI",
+     "voice": "One number from the RBI can change the EMI on your home loan. It's called the repo rate. Here's how it works, in 60 seconds."},
+    {"type": "bullets", "heading": "What is the repo rate?",
+     "points": ["The rate at which RBI lends money to banks", "Think of it as the base price of money"],
+     "voice": "The repo rate is the interest rate at which the Reserve Bank of India lends money to banks for a short time. Think of it as the base price of money in India."},
+    {"type": "bullets", "heading": "Who decides it?",
+     "points": ["Monetary Policy Committee (MPC)", "6 members: 3 RBI, 3 external", "Meets about every 2 months"],
+     "voice": "It's decided by the Monetary Policy Committee. Six members. Three from the RBI, and three appointed by the government. They meet about every two months."},
+    {"type": "versus", "heading": "Cut vs hike",
+     "cards": [
+       {"title": "Cut ⬇️", "mood": "down", "points": ["Loans can get cheaper", "EMIs may fall", "FD rates may fall"]},
+       {"title": "Hike ⬆️", "mood": "up", "points": ["Loans get costlier", "FD rates may rise", "Helps cool inflation"]}
+     ],
+     "voice": "When the RBI cuts the repo rate, loans can get cheaper and EMIs may fall. When it hikes, loans get costlier, but FD rates may go up, and it helps cool inflation."},
+    {"type": "big", "heading": "Their main target", "value": "4%", "mood": "neutral", "label": "CPI inflation, allowed between 2% and 6%",
+     "voice": "The RBI's main target is to keep inflation around four percent, within a band of two to six percent."},
+    {"type": "bullets", "heading": "Why markets care",
+     "points": ["Cheaper money can lift company profits", "Banks, NBFCs, real estate and autos react most"],
+     "voice": "That's why the stock market watches every policy. Cheaper borrowing can help company profits. Banks, finance companies, real estate and auto stocks usually react the most."},
+    {"type": "end", "cta": "We cover every RBI policy. Follow!",
+     "voice": "We break down every RBI policy the day it comes out. Follow Bazaar Buzz so you don't miss it."}
+  ]
+}

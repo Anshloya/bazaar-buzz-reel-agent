@@ -1,0 +1,57 @@
+{
+  "series": "DAY 1/30",
+  "caption": "Day 1/30: Share Market kya hai? 📈 | Share Market Zero se Hero\n\nSabzi mandi samajh aati hai? Toh share market bhi samajh aayega! 🥕➡️📈\nShare matlab company ka chhota sa hissa. NSE aur BSE pe kharid-bikri hoti hai, aur SEBI hai referee.\n\nKal Day 2: Sensex aur Nifty kya hote hain? Follow karo taaki miss na ho 🔔\n\nSources: NSE, BSE, SEBI investor education.",
+  "hashtags": "#sharemarket #stockmarketindia #sharemarketkyahai #stockmarketforbeginners #investinginhindi #nse #bse #sebi #30dayschallenge #bazaarbuzz",
+  "scenes": [
+    {
+      "kicker": "Day 1 se shuru karte hain...",
+      "headline": ["Share Market", "kya hai?"],
+      "bgWord": "MARKET",
+      "mascot": "think",
+      "visual": {"type": "chips", "items": [{"emoji": "⏱️", "label": "40 sec"}, {"emoji": "🧠", "label": "Simple bhasha"}]},
+      "voice": "शेयर मार्केट... नाम तो सबने सुना है, पर असल में ये है क्या? चलो, सिर्फ़ चालीस seconds में समझते हैं।"
+    },
+    {
+      "kicker": "Simple bhasha mein...",
+      "headline": ["Ek bazaar", "jaise mandi"],
+      "bgWord": "BAZAAR",
+      "mascot": "point",
+      "visual": {"type": "compare",
+        "left": {"emoji": "🥕", "title": "Sabzi Mandi", "sub": "Sabzi bikti hai"},
+        "right": {"emoji": "📈", "title": "Share Bazaar", "sub": "Company ke hisse bikte hain", "color": "#F28C0F"}},
+      "voice": "शेयर मार्केट एक बाज़ार है, बिल्कुल सब्ज़ी मंडी जैसा। फ़र्क बस इतना है कि यहाँ सब्ज़ी नहीं, companies के छोटे-छोटे हिस्से बिकते हैं।"
+    },
+    {
+      "kicker": "Toh share matlab?",
+      "headline": ["Company ka", "chhota hissa"],
+      "bgWord": "SHARE",
+      "mascot": "happy",
+      "visual": {"type": "pie", "label": "1 share = company ka 1 chhota sa hissa"},
+      "voice": "इन हिस्सों को ही shares कहते हैं। अगर आपके पास किसी company का एक share है, तो आप उस company के छोटे से मालिक हैं।"
+    },
+    {
+      "kicker": "Ye sab hota kahan hai?",
+      "headline": ["NSE & BSE"],
+      "bgWord": "EXCHANGE",
+      "mascot": "point",
+      "visual": {"type": "chips", "items": [{"label": "NSE", "color": "#2F6BFF"}, {"label": "BSE", "color": "#0A1A33"}, {"emoji": "🧑‍⚖️", "label": "Referee: SEBI"}]},
+      "voice": "भारत में ये ख़रीद-बिक्री दो stock exchanges पर होती है, NSE और BSE. और इस पूरे खेल का referee है, SEBI."
+    },
+    {
+      "kicker": "Price roz kyun badalta hai?",
+      "headline": ["Demand vs", "Supply"],
+      "bgWord": "PRICE",
+      "mascot": "wow",
+      "visual": {"type": "chart", "upLabel": "Zyada buyers → Price ⬆️", "downLabel": "Zyada sellers → Price ⬇️"},
+      "voice": "Share का price रोज़ बदलता है। ज़्यादा लोग ख़रीदना चाहें, तो price ऊपर। ज़्यादा लोग बेचना चाहें, तो price नीचे।"
+    },
+    {
+      "kicker": "Kal milte hain...",
+      "headline": ["Day 2:", "Sensex & Nifty"],
+      "bgWord": "DAY 2",
+      "mascot": "wave",
+      "visual": {"type": "cta"},
+      "voice": "कल Day 2 में समझेंगे, Sensex और Nifty क्या होते हैं। Follow कर लो, ताकि miss ना हो!"
+    }
+  ]
+}

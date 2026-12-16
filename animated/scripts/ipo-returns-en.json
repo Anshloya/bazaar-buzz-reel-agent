@@ -1,0 +1,89 @@
+{
+  "style": "pop",
+  "series": "IPO SPECIAL · 2026",
+  "pad": 3,
+  "music": false,
+  "caption": "A ₹300 share listed at ₹634 on day one 🤯 But not every IPO goes this way...\n\nThe real story of 2026 IPO listings:\n🟢 Tempsens Instruments: ₹300 → ₹634 (+111%)\n🟢 Bharat Coking Coal: ₹23 → ₹45 (+96%)\n🔴 Shree Ram Twistex: ₹104 → ₹68 (-35%)\n🔴 Annu Projects: ₹99 → ₹72 (-27%)\n\n6 mainboard IPOs open on 16–17 Dec, including Carlsberg India. Before you apply, check these 3 things.\n\nComment \"IPO\" and follow. Next reel: how to apply for an IPO 🔔\n\nListing prices: NSE listing-day data as reported by Business Standard, Groww, Chittorgarh and Ventura Securities. IPO count: IPOJi. Past returns are no guarantee of future returns.\n\n🤖 AI-generated explainer.",
+  "hashtags": "#ipo #ipoalert #ipo2026 #sharemarket #stockmarketindia #listinggain #gmp #investing #stockmarketforbeginners #bazaarbuzz",
+  "scenes": [
+    {
+      "bgWord": "+111%",
+      "blocks": [
+        {"type": "big", "over": "In 1 day", "value": "+111%", "count": true, "color": "green", "fontSize": 230, "sfx": "ding"}
+      ],
+      "voice": "One day. One hundred and eleven percent return!",
+      "caption": "One day... 111% return!"
+    },
+    {
+      "bgWord": "₹634",
+      "blocks": [
+        {"type": "big", "over": "Tempsens", "value": "₹634", "count": true, "countFrom": 300, "color": "green", "sub": "IPO price ₹300", "sfx": "ding"},
+        {"type": "pill", "text": "📅 Listing day · Aug 2026"}
+      ],
+      "voice": "Tempsens IPO. A three hundred rupee share... listed at six hundred and thirty four!",
+      "caption": "Tempsens IPO. ₹300 share... listed at ₹634!"
+    },
+    {
+      "bgWord": "+96%",
+      "blocks": [
+        {"type": "big", "over": "Bharat Coking Coal", "value": "+96%", "count": true, "color": "green", "sub": "₹23 → ₹45", "fontSize": 190, "sfx": "ding"}
+      ],
+      "voice": "Bharat Coking Coal? Twenty three to forty five. Almost double!",
+      "caption": "Bharat Coking Coal? ₹23 to ₹45. Almost double!"
+    },
+    {
+      "bgWord": "WAIT",
+      "blocks": [
+        {"type": "box", "emoji": "✋", "text": "But wait...", "color": "red", "size": "xl", "shake": true, "sfx": "boom"}
+      ],
+      "voice": "But wait... not every IPO goes up.",
+      "caption": "But wait... not every IPO goes up."
+    },
+    {
+      "bgWord": "-35%",
+      "blocks": [
+        {"type": "big", "over": "Shree Ram Twistex", "value": "-35%", "count": true, "color": "red", "sub": "₹104 → ₹68", "fontSize": 200, "shake": true, "sfx": "boom"}
+      ],
+      "voice": "Shree Ram Twistex... down thirty five percent on day one.",
+      "caption": "Shree Ram Twistex... down 35% on day one."
+    },
+    {
+      "bgWord": "WHY",
+      "blocks": [
+        {"type": "updown", "upLabel": "High demand ⬆️", "downLabel": "Pricey issue ⬇️"}
+      ],
+      "voice": "High demand, it goes up. Priced too high, it falls. Simple!",
+      "caption": "High demand, it goes up. Priced too high, it falls."
+    },
+    {
+      "bgWord": "6 IPOs",
+      "blocks": [
+        {"type": "big", "over": "16–17 Dec", "value": "6 IPOs", "color": "yellow", "sub": "~₹7,200 crore"},
+        {"type": "pill", "text": "Carlsberg India too", "color": "yellow"}
+      ],
+      "voice": "And this week, six mainboard IPOs open. Including Carlsberg India!",
+      "caption": "This week, 6 mainboard IPOs open. Including Carlsberg India!"
+    },
+    {
+      "bgWord": "CHECK",
+      "blocks": [
+        {"type": "grid", "items": [
+          {"emoji": "💰", "label": "Price band", "sub": "Is it too pricey?"},
+          {"emoji": "📊", "label": "Profit", "sub": "Is it earning?"},
+          {"emoji": "⚠️", "label": "GMP", "sub": "No guarantee", "color": "red"}
+        ]}
+      ],
+      "voice": "Before you apply, check the price and the profit. And don't blindly trust the GMP.",
+      "caption": "Check the price and the profit. Don't blindly trust the GMP."
+    },
+    {
+      "bgWord": "IPO",
+      "blocks": [
+        {"type": "logo", "size": 230, "sfx": "none"},
+        {"type": "typing", "text": "IPO", "button": "+ FOLLOW"}
+      ],
+      "voice": "Comment IPO, and in the next reel, we'll show you how to apply!",
+      "caption": "Comment IPO... next reel: how to apply!"
+    }
+  ]
+}

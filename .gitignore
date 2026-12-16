@@ -1,0 +1,28 @@
+# Secrets: never commit
+.env
+**/.env
+!**/.env.example
+
+# Personal voice recordings (used to clone a voice): kept off GitHub
+voice/
+
+# Dependencies and build output
+node_modules/
+.venv/
+animated/out/
+animated/style-preview/
+reels/out/
+reels/build/
+posts/build/
+# Generated per-video audio (make.mjs rebuilds it); keep the shared assets
+animated/public/*
+!animated/public/sfx/
+!animated/public/brand/
+!animated/public/music/
+
+# Draft videos are big; the finished ones go in output/
+agent/drafts/**/*.mp4
+agent/page/
+
+.DS_Store
+__pycache__/
