@@ -113,7 +113,7 @@ const VOICE_POLISH = 'highpass=f=70,afftdn=nr=10:nf=-50:tn=1,acompressor=thresho
 
 function mac(text, dest) {
   const aiff = dest.replace(/\.wav$/, '.aiff');
-  execFileSync('say', ['-v', 'Lekha', '-r', '175', '-o', aiff, text]);
+  execFileSync('say', ['-v', 'Rishi', '-r', '175', '-o', aiff, text]);
   execFileSync(`${BREW}/ffmpeg`, ['-v', 'error', '-y', '-i', aiff, '-ar', '44100', dest]);
   fs.rmSync(aiff);
 }
@@ -138,7 +138,7 @@ async function main() {
   fs.rmSync(audioDir, {recursive: true, force: true});
   fs.mkdirSync(audioDir, {recursive: true});
   fs.mkdirSync(path.join(ROOT, 'out'), {recursive: true});
-  console.log(`voice: ${{mac: 'macOS Lekha (draft)', elevenlabs: 'ElevenLabs', voicebox: `Voicebox (${env.VOICEBOX_PROFILE})`, sarvam: `Sarvam (${env.SARVAM_SPEAKER || 'sunny_hi_reels'})`, edge: `Edge (${env.EDGE_VOICE})`}[provider]}`);
+  console.log(`voice: ${{mac: 'macOS Rishi (draft)', elevenlabs: 'ElevenLabs', voicebox: `Voicebox (${env.VOICEBOX_PROFILE})`, sarvam: `Sarvam (${env.SARVAM_SPEAKER || 'sunny_hi_reels'})`, edge: `Edge (${env.EDGE_VOICE})`}[provider]}`);
 
   const scenes = [];
   for (const [i, s] of script.scenes.entries()) {

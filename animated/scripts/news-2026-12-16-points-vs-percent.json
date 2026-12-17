@@ -2,39 +2,39 @@
   "style": "neon",
   "series": "BAZAAR NEWS · 16 DEC",
   "music": true,
-  "caption": "Sensex aaj 923 points gira 📉 Panic? Pehle percentage dekho.\n\n923 points = sirf ~1.1%. ₹10,000 pe lagbhag ₹109 ka farak.\nJab Sensex 10,000 pe tha, yahi 923 points 9% se zyada hote.\nHeadline points batati hai, asli asar % batata hai.\n\nComment karo \"PERCENT\" agar ye trick kaam ki lagi 🔔\n\nSources: Business Standard market close, 16 Dec 2026. Calculations: 923 ÷ ~84,460 (previous close).",
-  "hashtags": "#sensex #nifty50 #stockmarketindia #sharemarket #sharemarketforbeginners #marketcrash #investinginhindi #financeinhindi #bazaarbuzz",
+  "caption": "Sensex fell 923 points today 📉 Panic? Check the percentage first.\n\n923 points = only about 1.1%. On ₹10,000, that's roughly ₹109.\nWhen the Sensex was at 10,000, the same 923 points would have been over 9%.\nHeadlines show points. Your real impact is the percent.\n\nComment \"PERCENT\" if this trick helped 🔔\n\nSources: Business Standard market close, 16 Dec 2026. Calculation: 923 ÷ ~84,460 (previous close).",
+  "hashtags": "#sensex #nifty50 #stockmarketindia #sharemarket #stockmarketforbeginners #investing #personalfinance #financetips #bazaarbuzz",
   "scenes": [
     {
       "bgWord": "-923",
       "blocks": [
-        {"type": "big", "over": "Sensex aaj", "value": "-923", "sub": "points", "color": "red", "shake": true, "sfx": "boom"},
-        {"type": "box", "emoji": "😨", "text": "Panic karein?", "color": "red"},
-        {"type": "pill", "text": "✋ Pehle % dekho", "color": "yellow"}
+        {"type": "big", "over": "Sensex today", "value": "-923", "sub": "points", "color": "red", "shake": true, "sfx": "boom"},
+        {"type": "box", "emoji": "😨", "text": "Time to panic?", "color": "red"},
+        {"type": "pill", "text": "✋ Check the % first", "color": "yellow"}
       ],
-      "voice": "सेंसेक्स आज नौ सौ तेईस पॉइंट्स गिरा। पैनिक करें? रुको... पहले परसेंटेज देखो।",
-      "caption": "Sensex aaj 923 points gira. Panic karein? Ruko... pehle percentage dekho."
+      "voice": "The Sensex fell 923 points today. Time to panic? Wait... check the percentage first.",
+      "caption": "The Sensex fell 923 points today. Time to panic? Wait... check the percentage first."
     },
     {
       "bgWord": "1%",
       "blocks": [
         {"type": "big", "over": "Close", "value": "83,537", "fontSize": 170, "color": "yellow"},
-        {"type": "pill", "text": "📉 -923 = sirf ~1%", "color": "red"}
+        {"type": "pill", "text": "📉 -923 = only ~1%", "color": "red"}
       ],
-      "voice": "आज सेंसेक्स बंद हुआ तिरासी हज़ार पाँच सौ सैंतीस पे। नौ सौ तेईस पॉइंट्स मतलब सिर्फ़ एक परसेंट के आसपास।",
-      "caption": "Aaj Sensex band hua 83,537 pe. 923 points matlab sirf 1 percent ke aaspaas."
+      "voice": "The Sensex closed at 83,537. So 923 points is only about one percent.",
+      "caption": "The Sensex closed at 83,537. So 923 points is only about one percent."
     },
     {
       "bgWord": "₹109",
       "blocks": [
         {"type": "grid", "items": [
-          {"emoji": "💰", "label": "₹10,000", "sub": "Tumhara paisa"},
-          {"emoji": "📉", "label": "-1.1%", "sub": "Aaj ki girawat", "color": "red"}
+          {"emoji": "💰", "label": "₹10,000", "sub": "Your money"},
+          {"emoji": "📉", "label": "-1.1%", "sub": "Today's fall", "color": "red"}
         ]},
-        {"type": "box", "emoji": "✂️", "text": "Kata ≈ ₹109", "color": "green", "size": "l"}
+        {"type": "box", "emoji": "✂️", "text": "Lost ≈ ₹109", "color": "green", "size": "l"}
       ],
-      "voice": "मान लो तुम्हारे दस हज़ार रुपये सेंसेक्स जैसे लगे थे। आज कटे लगभग एक सौ नौ रुपये... दस हज़ार नहीं।",
-      "caption": "Maan lo tumhare ₹10,000 Sensex jaise lage the. Aaj kate lagbhag ₹109... ₹10,000 nahi."
+      "voice": "Say you had 10,000 rupees invested like the Sensex. Today you lost about 109 rupees... not 10,000.",
+      "caption": "Say you had ₹10,000 invested like the Sensex. Today you lost about ₹109... not ₹10,000."
     },
     {
       "bgWord": "9%",
@@ -43,28 +43,28 @@
           {"emoji": "🕰️", "label": "Sensex 10,000", "sub": "923 = 9%+", "color": "red"},
           {"emoji": "📅", "label": "Sensex 83,537", "sub": "923 = ~1%"}
         ]},
-        {"type": "box", "emoji": "🤯", "text": "Same points, alag asar", "color": "yellow"}
+        {"type": "box", "emoji": "🤯", "text": "Same points, new impact", "color": "yellow"}
       ],
-      "voice": "अब सोचो, जब सेंसेक्स दस हज़ार पे था, तब नौ सौ तेईस पॉइंट्स मतलब नौ परसेंट से ज़्यादा। वही पॉइंट्स, आज सिर्फ़ एक परसेंट।",
-      "caption": "Ab socho, jab Sensex 10,000 pe tha, tab 923 points matlab 9 percent se zyada. Wahi points, aaj sirf 1 percent."
+      "voice": "Now think back. When the Sensex was at 10,000, 923 points meant a fall of over nine percent. Same points, today just one percent.",
+      "caption": "Now think back. When the Sensex was at 10,000, 923 points meant a fall of over 9%. Same points, today just 1%."
     },
     {
       "bgWord": "%",
       "blocks": [
         {"type": "box", "emoji": "📰", "text": "Headline = points", "color": "white"},
-        {"type": "box", "emoji": "🎯", "text": "Asli asar = %", "color": "green", "size": "l"}
+        {"type": "box", "emoji": "🎯", "text": "Real impact = %", "color": "green", "size": "l"}
       ],
-      "voice": "तो याद रखो: हेडलाइन पॉइंट्स बताती है, पर असली असर परसेंटेज बताता है। और एक दिन की चाल पूरी कहानी नहीं होती।",
-      "caption": "Toh yaad rakho: headline points batati hai, par asli asar percentage batata hai. Aur ek din ki chaal poori kahani nahi hoti."
+      "voice": "So remember: headlines show points, but the real impact is the percentage. And one day's move is never the whole story.",
+      "caption": "So remember: headlines show points, but the real impact is the percentage. And one day's move is never the whole story."
     },
     {
       "bgWord": "PERCENT",
       "blocks": [
-        {"type": "box", "text": "Points sune? % pucho!", "color": "green", "size": "l"},
+        {"type": "box", "text": "Hear points? Ask %!", "color": "green", "size": "l"},
         {"type": "typing", "text": "PERCENT", "button": "+ FOLLOW"}
       ],
-      "voice": "अगली बार पॉइंट्स सुनो, तो परसेंटेज पूछो। कमेंट में लिखो परसेंट, और फ़ॉलो करो बाज़ार बज़!",
-      "caption": "Agli baar points suno, toh percentage pucho. Comment mein likho percent, aur follow karo Bazaar Buzz!"
+      "voice": "Next time you hear points, ask for the percentage. Comment percent, and follow Bazaar Buzz!",
+      "caption": "Next time you hear points, ask for the percentage. Comment PERCENT, and follow Bazaar Buzz!"
     }
   ]
 }

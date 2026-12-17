@@ -1,6 +1,6 @@
 # News: Sensex -923 points, points vs percent
 
-status: pending
+status: pending (re-made in English 2026-12-17; needs approval again)
 
 **Topic:** today's Sensex fall (16 Dec 2026), used to teach points vs percent. It's education, not a market call.
 
@@ -16,3 +16,6 @@ status: pending
 
 **ig-human:** slop 100, fingerprint 100.
 **Video:** 45s, 1080×1920, voice Voicebox Omega (the edge-tts voice service was failing), our own generated beat as music, Hinglish subtitles.
+
+## 2026-12-17: re-made in English
+Ansh asked for English-only videos. Voice, on-screen text, subtitles and caption are now English (Edge en-IN-PrabhatNeural voice, 54 s, 116 words). Same facts and sources. The Hinglish hooks above are kept for the record.

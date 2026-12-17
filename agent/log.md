@@ -10,3 +10,7 @@ One line per run or review: date · draft · status · notes.
 - 2026-12-16 · ready-to-post/2026-12-16-ipo-returns-en · POSTED · English IPO Reel (Pop, 42s, Edge en-IN-PrabhatNeural), AI label on · https://www.instagram.com/bazaaar.buzz/reel/DhAXEJdtv2j/
 - 2026-12-16 · archived all earlier Reels (Day 2, Day 3, IPO returns) to archive/2026-12-16-earlier-reels at Ansh's request; starting fresh
 - 2026-12-16 · drafts/2026-12-16-news-2026-12-16-points-vs-percent · pending · new Reel (points vs percent), 45s; edge-tts failed, used Voicebox; render needed --timeout
+- 2026-12-16: news-2026-12-16-points-vs-percent approved in chat; waiting for IG token to post
+- 2026-12-17 · YOUTUBE SHORT POSTED · ipo-returns-en · https://youtube.com/shorts/jMNn6wSYNJw (channel @bazaaarbuzz; banner + picture published)
+- 2026-12-17 · drafts/2026-12-17-ipo-how-to-apply-en · pending · English Pop Reel, 52s, Edge Prabhat; follow-up promised by the IPO returns Reel
+- 2026-12-17: Ansh asked for English-only videos. Switched voice to Edge en-IN-PrabhatNeural, rewrote AGENT.md rules, re-made news-2026-12-16-points-vs-percent in English (54s); draft back to pending

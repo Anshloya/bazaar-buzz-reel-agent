@@ -1,9 +1,9 @@
-# Bazaar Buzz: a Hinglish share-market Reel agent
+# Bazaar Buzz: an English share-market Reel agent
 
 An AI agent that turns a topic into a finished Instagram Reel for
 [@bazaaar.buzz](https://www.instagram.com/bazaaar.buzz/), a page teaching Indian share-market
-basics to first-time investors in Hinglish. It researches the topic, writes a scene-by-scene
-script, voices it in Hindi, animates it with Hinglish subtitles, checks its own frames, and files
+basics to first-time investors, in English. It researches the topic, writes a scene-by-scene
+script, voices it in Indian English, animates it with English subtitles, checks its own frames, and files
 a draft. Once a human approves it, the agent posts it to Instagram through Instagram's official API.
 
 Finished videos are in [`output/`](output/).
@@ -47,16 +47,16 @@ topic ─▶ Claude (follows agent/AGENT.md)
            ├─ web search: facts + sources (unverified numbers are dropped)
            ├─ ig-reel: 3 hooks from 26 formulas, scored, best one kept
            ├─ writes animated/scripts/<id>.json
-           │     voice lines in Devanagari, on-screen text + subtitles in Roman Hinglish
-           ├─ length check: 95–125 words (the voice speaks 2.2–2.8 words/s)
+           │     voice lines, on-screen text + subtitles, all in English
+           ├─ length check: 90–120 words (about 40–55 s)
            ├─ ig-human: strips stock AI phrasing
-           ├─ runs animated/make.mjs ─▶ Voicebox (local Hindi voice) ─▶ Remotion render
+           ├─ runs animated/make.mjs ─▶ Edge en-IN voice (free) ─▶ Remotion render
            ├─ looks at frames of the video, re-renders once if something's off
            └─ files agent/drafts/<date>-<id>/ (status: pending) + output/<id>.mp4
 ```
 
 - **The LLM (Claude)** makes every judgement call: the topic, the research, the story, the
-  Hindi/Hinglish wording, and checking the frames.
+  wording, and checking the frames.
 - **Plain code** does everything that must be exact: voice generation, scene timing, animation,
   subtitles, and the SEBI disclaimer, which code adds so the LLM can't forget it.
 
@@ -77,10 +77,10 @@ topic ─▶ Claude (follows agent/AGENT.md)
 2. Install tools: `brew install node ffmpeg jq`, and have Google Chrome installed
    (Remotion renders with it).
 3. Install dependencies: `cd animated && npm install`.
-4. For the full-quality voice: install the Voicebox desktop app, add the Kokoro Hindi
-   preset "AI Male - omega", and copy `animated/.env.example` to `animated/.env` with
-   `VOICEBOX_PROFILE=AI Male - omega`, `VOICEBOX_ENGINE=kokoro`, `VOICEBOX_LANGUAGE=hi`.
-   Without it, use `--fast`.
+4. Voice: copy `animated/.env.example` to `animated/.env` and set
+   `EDGE_VOICE=en-IN-PrabhatNeural` (free Microsoft Edge voice; install with
+   `python3 -m venv .venv && .venv/bin/pip install edge-tts` in `animated/`).
+   Without it, `--fast` uses the built-in macOS voice.
 5. The ig-reel and ig-human steps use the
    [instagram-agent](https://github.com/Jakeschincariol/instagram-agent-skill) Claude Code plugin:
    `claude plugin marketplace add Jakeschincariol/instagram-agent-skill`, then
@@ -95,7 +95,7 @@ without human approval.
 
 ## Known limits
 
-- A full-quality run takes a long time (about an hour, mostly the local Hindi voice). `--fast`
+- A full-quality run takes a long time (several minutes, mostly the animation render). `--fast`
   takes minutes.
 - Subtitles are spread evenly across each voice line, not synced word by word.
 - The schedule only fires while the Mac is awake and the Claude app is open.
