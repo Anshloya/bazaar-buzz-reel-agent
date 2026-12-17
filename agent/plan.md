@@ -1,6 +1,6 @@
-# Share Market 30 Din — topic plan
+# Share Market 30 Days: topic plan
 
-The agent makes the next unchecked day. A day is ticked only after Ansh approves it.
+The agent makes the next unchecked day. A day is ticked once its Reel is posted. Topics are listed in Hinglish shorthand; the Reels are made in English.
 
 - [x] Day 1 — Share kya hota hai, NSE/BSE, price upar-neeche kyun (challenge intro)
 - [ ] Day 2 — Sensex vs Nifty: index kya hota hai

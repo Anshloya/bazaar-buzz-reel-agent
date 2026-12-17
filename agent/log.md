@@ -15,3 +15,5 @@ One line per run or review: date · draft · status · notes.
 - 2026-12-17 · drafts/2026-12-17-ipo-how-to-apply-en · pending · English Pop Reel, 52s, Edge Prabhat; follow-up promised by the IPO returns Reel
 - 2026-12-17: Ansh asked for English-only videos. Switched voice to Edge en-IN-PrabhatNeural, rewrote AGENT.md rules, re-made news-2026-12-16-points-vs-percent in English (54s); draft back to pending
 - 2026-12-17: English news-2026-12-16-points-vs-percent approved; waiting for IG token to post
+- 2026-12-17 · agent/drafts/2026-12-16-news-2026-12-16-points-vs-percent · youtube FAILED · YouTube is not connected: set YT_CLIENT_ID and YT_CLIENT_SECRET in .env, then run `node agent/youtube.mjs auth`.
+- 2026-12-17 · agent/drafts/2026-12-16-news-2026-12-16-points-vs-percent · youtube posted (via YouTube Studio in browser) · https://youtube.com/shorts/hr2SGhh_XNA

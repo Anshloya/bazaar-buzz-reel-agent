@@ -1,6 +1,7 @@
 # News: Sensex -923 points, points vs percent
 
 status: approved 2026-12-17 (English version, approved in chat)
+youtube: https://youtube.com/shorts/hr2SGhh_XNA
 
 **Topic:** today's Sensex fall (16 Dec 2026), used to teach points vs percent. It's education, not a market call.
 

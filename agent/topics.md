@@ -1,0 +1,9 @@
+# Topics already made
+
+One line per Reel: date · topic · hook formula · hook line. The agent never repeats a topic from
+this list and never reuses the hook formula of any of the last 4 Reels.
+
+- before 2026-12-08 · What a share is, NSE/BSE, why prices move (Day 1) · (Hinglish era) · —
+- 2026-12-16 · Sensex fell 923 points: points vs percent (news) · number shock · "The Sensex fell 923 points today. Time to panic?"
+- 2026-12-17 · How to apply for an IPO (ASBA, UPI mandate) · (made by another session, not posted yet) · —
+- 2026-12-16 · IPO returns / listing gains (posted: instagram.com/bazaaar.buzz/reel/DhAXEJdtv2j, youtube.com/shorts/jMNn6wSYNJw) · — · —

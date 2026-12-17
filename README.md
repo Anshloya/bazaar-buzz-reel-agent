@@ -4,7 +4,7 @@ An AI agent that turns a topic into a finished Instagram Reel for
 [@bazaaar.buzz](https://www.instagram.com/bazaaar.buzz/), a page teaching Indian share-market
 basics to first-time investors, in English. It researches the topic, writes a scene-by-scene
 script, voices it in Indian English, animates it with English subtitles, checks its own frames, and files
-a draft. Once a human approves it, the agent posts it to Instagram through Instagram's official API.
+a draft. If it passes the agent's checks, the agent posts it to Instagram and YouTube Shorts itself.
 
 Finished videos are in [`output/`](output/).
 
@@ -21,24 +21,31 @@ Add `--fast` for a quick draft (macOS voice, 4 scenes, about 3–4 minutes):
 ./make-video.sh --fast "SEBI ka naya KYC rule"
 ```
 
-It also runs **on a schedule**: a daily 7 AM task in the Claude desktop app runs the same agent on
-the next topic in [`agent/plan.md`](agent/plan.md) (or big news from the last 24 hours).
+It runs **on autopilot, twice a day** (Claude desktop app scheduled tasks): a **9 AM** run makes an
+explainer (next topic in [`agent/plan.md`](agent/plan.md), or big news) and a **6:30 PM** run makes
+a news Reel about that day's market. Each run picks something not in
+[`agent/topics.md`](agent/topics.md), writes a scroll-stopping first line (scored with ig-reel,
+70+), checks facts and frames, and if every check passes **posts the Reel to Instagram and YouTube
+Shorts by itself**. A failed check puts the draft on hold instead.
 
-## Auto-posting to Instagram
+## Auto-posting: Instagram + YouTube Shorts
 
 ```bash
-node agent/post.mjs --all      # posts every draft marked "status: approved"
+node agent/post.mjs agent/drafts/<folder>          # both platforms
+node agent/post.mjs --all --only instagram          # every approved draft, one platform
 ```
 
-`agent/post.mjs` commits the video to `output/`, pushes it so Instagram can download it from this
-public repo, creates the Reel through the **Instagram API with Instagram Login**
-(`graph.instagram.com`: `/media` with `media_type=REELS`, then `/media_publish`), waits for
-Instagram to process it, and writes the post link into the draft's notes and `agent/log.md`.
-Drafts that aren't approved are never posted.
-
-Setup (once): create a Meta developer app with the Instagram product, add your professional
-Instagram account, generate a token with `instagram_business_content_publish`, and put it in
-`.env` as `IG_ACCESS_TOKEN` (see `.env.example`). Long-lived tokens last 60 days.
+- **Instagram:** `agent/post.mjs` commits the video to `output/`, pushes it so Instagram can
+  download it from this public repo, creates the Reel through the official Instagram API
+  (`/media` with `media_type=REELS`, then `/media_publish`), waits for processing, and writes the
+  link into the draft's notes and `agent/log.md`. Token: `IG_ACCESS_TOKEN` + `IG_USER_ID` in `.env`
+  (Meta app with the Instagram use case, Unified login, system-user token).
+- **YouTube Shorts:** `agent/youtube.mjs` uploads through the YouTube Data API v3 once
+  `YT_CLIENT_ID` / `YT_CLIENT_SECRET` are in `.env` and `node agent/youtube.mjs auth` has run.
+  Until then the agent uploads in YouTube Studio through the browser
+  ([`agent/POSTING.md`](agent/POSTING.md)).
+- Each platform is tracked separately in the draft's notes, so a failure is retried on the next run
+  without double-posting. Drafts that aren't approved (by the agent's own checks) are never posted.
 
 ## How it works
 
@@ -91,7 +98,7 @@ topic ─▶ Claude (follows agent/AGENT.md)
 Education and news only: no buy/sell calls or target prices (Bazaar Buzz isn't
 SEBI-registered). Every fact comes from a source the agent read during that run, and the sources go
 in the caption. Every video carries the disclaimer and is labelled AI-made. Nothing is posted
-without human approval.
+unless every fact, hook and frame check passes; otherwise the draft is held.
 
 ## Known limits
 
