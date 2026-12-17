@@ -1,0 +1,178 @@
+{
+  "style": "pop",
+  "series": "BAZAAR NEWS · 17 DEC",
+  "pad": 3,
+  "music": false,
+  "caption": "Nobody tells you the Sensex and Nifty can disagree on the same day. Today they did.\n\nSensex: up 49 points (0.06%) to 83,586.55. Nifty 50: down 6 points (0.03%) to 25,660.25.\nWhy? Two different baskets. The Sensex tracks 30 companies on BSE, the Nifty 50 tracks 50 on NSE, and each weighs its stocks differently. IT stocks like TCS and Infosys fell today (Nifty IT down 2.1%).\nBoth moves were tiny. When the two disagree, check the percent and the stocks behind it.\n\nComment \"BASKET\" and follow Bazaar Buzz.\n\nSources: Business Today, DSIJ and HDFC Sky closing reports (17 Dec 2026); NSE Nifty 50 factsheet; Kotak Neo on the 30-stock Sensex.\n\n🤖 AI-generated explainer.",
+  "hashtags": "#sensex #nifty50 #stockmarketindia #sharemarket #stockmarketforbeginners #nse #bse #investing #bazaarbuzz",
+  "scenes": [
+    {
+      "bgWord": "?",
+      "blocks": [
+        {
+          "type": "updown",
+          "upLabel": "Sensex ▲",
+          "downLabel": "Nifty ▼",
+          "sfx": "boom"
+        },
+        {
+          "type": "box",
+          "emoji": "🤔",
+          "text": "Same day?!",
+          "color": "yellow",
+          "size": "l"
+        }
+      ],
+      "voice": "Nobody tells you the Sensex and Nifty can disagree on the same day. Today they did.",
+      "caption": "Nobody tells you the Sensex and Nifty can disagree on the same day. Today they did."
+    },
+    {
+      "bgWord": "17 DEC",
+      "blocks": [
+        {
+          "type": "grid",
+          "items": [
+            {
+              "emoji": "📈",
+              "label": "Sensex +49",
+              "sub": "83,586",
+              "color": "green"
+            },
+            {
+              "emoji": "📉",
+              "label": "Nifty -6",
+              "sub": "25,660",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "type": "pill",
+          "text": "Up vs down",
+          "color": "yellow"
+        }
+      ],
+      "voice": "The Sensex rose 49 points to 83,586. The Nifty fell 6 points to 25,660.",
+      "caption": "The Sensex rose 49 points to 83,586. The Nifty fell 6 points to 25,660."
+    },
+    {
+      "bgWord": "30 vs 50",
+      "blocks": [
+        {
+          "type": "grid",
+          "items": [
+            {
+              "emoji": "🧺",
+              "label": "Sensex",
+              "sub": "30 cos · BSE"
+            },
+            {
+              "emoji": "🧺",
+              "label": "Nifty 50",
+              "sub": "50 cos · NSE"
+            }
+          ]
+        },
+        {
+          "type": "pill",
+          "text": "Two different baskets",
+          "color": "yellow"
+        }
+      ],
+      "voice": "Why? Two different baskets. The Sensex holds 30 big companies on the BSE. The Nifty holds 50 on the NSE.",
+      "caption": "Why? Two different baskets. The Sensex holds 30 big companies on the BSE. The Nifty holds 50 on the NSE."
+    },
+    {
+      "bgWord": "IT",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "⚖️",
+          "text": "Different weights",
+          "color": "white"
+        },
+        {
+          "type": "box",
+          "emoji": "💻",
+          "text": "IT stocks fell",
+          "color": "red",
+          "size": "l"
+        },
+        {
+          "type": "pill",
+          "text": "Nifty IT -2.1%",
+          "color": "red"
+        }
+      ],
+      "voice": "Each basket weighs its stocks differently. Today, IT stocks like TCS and Infosys fell. A small push can tip one basket green, the other red.",
+      "caption": "Each basket weighs its stocks differently. Today, IT stocks like TCS and Infosys fell. A small push can tip one basket green, the other red."
+    },
+    {
+      "bgWord": "%",
+      "blocks": [
+        {
+          "type": "grid",
+          "items": [
+            {
+              "emoji": "📈",
+              "label": "+0.06%",
+              "sub": "Sensex",
+              "color": "green"
+            },
+            {
+              "emoji": "📉",
+              "label": "-0.03%",
+              "sub": "Nifty 50",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "type": "box",
+          "emoji": "😐",
+          "text": "Basically flat",
+          "color": "yellow",
+          "size": "l"
+        }
+      ],
+      "voice": "Now check the percent. Sensex up 0.06 percent, Nifty down 0.03 percent. Both basically flat.",
+      "caption": "Now check the percent. Sensex up 0.06%, Nifty down 0.03%. Both basically flat."
+    },
+    {
+      "bgWord": "CHECK",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "🔍",
+          "text": "Check the %",
+          "color": "green"
+        },
+        {
+          "type": "box",
+          "emoji": "🧺",
+          "text": "Check the stocks",
+          "color": "green"
+        }
+      ],
+      "voice": "So when they disagree, check the percent and the stocks behind it.",
+      "caption": "So when they disagree, check the percent and the stocks behind it."
+    },
+    {
+      "bgWord": "BASKET",
+      "blocks": [
+        {
+          "type": "logo",
+          "size": 230,
+          "sfx": "none"
+        },
+        {
+          "type": "typing",
+          "text": "BASKET",
+          "button": "+ FOLLOW"
+        }
+      ],
+      "voice": "Comment basket, and follow Bazaar Buzz. Next time they disagree, you'll know why.",
+      "caption": "Comment BASKET, and follow Bazaar Buzz. Next time they disagree, you'll know why."
+    }
+  ]
+}

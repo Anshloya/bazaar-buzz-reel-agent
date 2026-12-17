@@ -17,3 +17,5 @@ One line per run or review: date · draft · status · notes.
 - 2026-12-17: English news-2026-12-16-points-vs-percent approved; waiting for IG token to post
 - 2026-12-17 · agent/drafts/2026-12-16-news-2026-12-16-points-vs-percent · youtube FAILED · YouTube is not connected: set YT_CLIENT_ID and YT_CLIENT_SECRET in .env, then run `node agent/youtube.mjs auth`.
 - 2026-12-17 · agent/drafts/2026-12-16-news-2026-12-16-points-vs-percent · youtube posted (via YouTube Studio in browser) · https://youtube.com/shorts/hr2SGhh_XNA
+- 2026-12-17 · evening step 0: Instagram retry of news-2026-12-16-points-vs-percent FAILED: IG_ACCESS_TOKEN is empty in .env
+- 2026-12-17 · drafts/2026-12-17-news-2026-12-17-sensex-vs-nifty-split · approved (auto) · youtube posted (YouTube Studio) https://youtube.com/shorts/tRdfd7SeNuI · instagram FAILED: IG_ACCESS_TOKEN empty in .env · 56s, Edge Prabhat, hook 81.6; one re-render (scene 2 overlap)

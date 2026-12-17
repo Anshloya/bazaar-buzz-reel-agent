@@ -3,7 +3,7 @@
 The agent makes the next unchecked day. A day is ticked once its Reel is posted. Topics are listed in Hinglish shorthand; the Reels are made in English.
 
 - [x] Day 1 — Share kya hota hai, NSE/BSE, price upar-neeche kyun (challenge intro)
-- [ ] Day 2 — Sensex vs Nifty: index kya hota hai
+- [ ] Day 2 — Sensex vs Nifty: index kya hota hai (note: the "two baskets, can split on the same day" angle was used in the 17 Dec news Reel; pick a different angle)
 - [ ] Day 3 — Demat aur trading account kya hai
 - [ ] Day 4 — Broker kya karta hai, order kaise lagta hai
 - [ ] Day 5 — Market timings: pre-open, normal session, closing

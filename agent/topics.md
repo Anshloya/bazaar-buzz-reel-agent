@@ -7,3 +7,4 @@ this list and never reuses the hook formula of any of the last 4 Reels.
 - 2026-12-16 · Sensex fell 923 points: points vs percent (news) · number shock · "The Sensex fell 923 points today. Time to panic?"
 - 2026-12-17 · How to apply for an IPO (ASBA, UPI mandate) · (made by another session, not posted yet) · —
 - 2026-12-16 · IPO returns / listing gains (posted: instagram.com/bazaaar.buzz/reel/DhAXEJdtv2j, youtube.com/shorts/jMNn6wSYNJw) · — · —
+- 2026-12-17 · Sensex up, Nifty down on the same day: two different baskets (news) · Nobody Tells You · "Nobody tells you the Sensex and Nifty can disagree on the same day." (youtube.com/shorts/tRdfd7SeNuI; Instagram pending)
