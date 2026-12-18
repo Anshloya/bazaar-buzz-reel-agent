@@ -1,5 +1,11 @@
 # How the agent posts
 
+**Current setup (since 2026-12-18): YouTube only.** Ansh decided to leave Instagram auto-posting for
+now (`IG_ACCESS_TOKEN` is empty). Each run: skip post.mjs for Instagram, upload the Short to YouTube
+through YouTube Studio (below), write `instagram: not connected (video in output/ for manual posting)`
+in notes.md, and set `status: posted <date>` once YouTube is up. If a token is ever added to `.env`,
+go back to posting both.
+
 `node agent/post.mjs agent/drafts/<folder>` posts an approved draft to:
 
 - **Instagram** through the official API (`IG_ACCESS_TOKEN` + `IG_USER_ID` in the root `.env`).
