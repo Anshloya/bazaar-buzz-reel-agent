@@ -1,0 +1,154 @@
+{
+  "style": "pop",
+  "series": "BAZAAR NEWS · 18 DEC",
+  "pad": 3,
+  "music": false,
+  "caption": "Stop judging the market at 9:30 AM. Today proved why.\n\nAt 9:19 AM the Sensex was down 287 points (0.34%). By the close it was up 67.85 points (0.08%) at 83,654.40. The Nifty 50 gained 68.30 points (0.27%) to 25,728.55. PSU banks led, with the Nifty PSU Bank index up 3.13%.\nThe lesson: prices move all day. The number in the news is the close, where the day ended.\n\nComment \"CLOSE\" and follow Bazaar Buzz.\n\nSources: DSIJ and Kotak Neo closing reports (18 Dec 2026).\n\n🤖 AI-generated explainer.",
+  "hashtags": "#sensex #nifty50 #stockmarketindia #sharemarket #stockmarketforbeginners #psubanks #investing #bazaarbuzz",
+  "scenes": [
+    {
+      "bgWord": "9:30",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "⏰",
+          "text": "Stop judging at 9:30",
+          "color": "red",
+          "size": "l",
+          "sfx": "boom"
+        },
+        {
+          "type": "pill",
+          "text": "Today proved why",
+          "color": "yellow"
+        }
+      ],
+      "voice": "Stop judging the market at 9:30 AM. Today proved why.",
+      "caption": "Stop judging the market at 9:30 AM. Today proved why."
+    },
+    {
+      "bgWord": "9:19",
+      "blocks": [
+        {
+          "type": "big",
+          "over": "Sensex at 9:19 AM",
+          "value": "-287",
+          "sub": "points (-0.34%)"
+        },
+        {
+          "type": "box",
+          "emoji": "😱",
+          "text": "Red screens",
+          "color": "red"
+        }
+      ],
+      "voice": "At 9:19 this morning, the Sensex was down 287 points. Red screens everywhere.",
+      "caption": "At 9:19 this morning, the Sensex was down 287 points. Red screens everywhere."
+    },
+    {
+      "bgWord": "SWING",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "🎢",
+          "text": "Down, then up",
+          "color": "yellow",
+          "size": "l"
+        },
+        {
+          "type": "pill",
+          "text": "PSU banks +3.13%",
+          "color": "green"
+        }
+      ],
+      "voice": "Then it swung between losses and gains all day. Public sector banks led the way, up 3.13 percent.",
+      "caption": "Then it swung between losses and gains all day. Public sector banks led the way, up 3.13 percent."
+    },
+    {
+      "bgWord": "CLOSE",
+      "blocks": [
+        {
+          "type": "grid",
+          "items": [
+            {
+              "emoji": "📈",
+              "label": "Sensex +68",
+              "sub": "83,654",
+              "color": "green"
+            },
+            {
+              "emoji": "📈",
+              "label": "Nifty +68",
+              "sub": "25,729",
+              "color": "green"
+            }
+          ]
+        },
+        {
+          "type": "pill",
+          "text": "Closed green",
+          "color": "green"
+        }
+      ],
+      "voice": "By the close, the Sensex was up 68 points at 83,654. The Nifty 50 gained 68 points too.",
+      "caption": "By the close, the Sensex was up 68 points at 83,654. The Nifty 50 gained 68 points too."
+    },
+    {
+      "bgWord": "NEWS",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "🔁",
+          "text": "Prices move all day",
+          "color": "white"
+        },
+        {
+          "type": "box",
+          "emoji": "📰",
+          "text": "News = the close",
+          "color": "yellow",
+          "size": "l"
+        }
+      ],
+      "voice": "The lesson? Prices move all day long. The number you see in the news is the close, where the day ended.",
+      "caption": "The lesson? Prices move all day long. The number you see in the news is the close, where the day ended."
+    },
+    {
+      "bgWord": "WAIT",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "🌅",
+          "text": "Red morning",
+          "color": "red"
+        },
+        {
+          "type": "box",
+          "emoji": "🧩",
+          "text": "Not the whole day",
+          "color": "green",
+          "size": "l"
+        }
+      ],
+      "voice": "So one red morning is not the whole story. Wait for the close before you judge the day.",
+      "caption": "So one red morning is not the whole story. Wait for the close before you judge the day."
+    },
+    {
+      "bgWord": "CLOSE",
+      "blocks": [
+        {
+          "type": "logo",
+          "size": 230,
+          "sfx": "none"
+        },
+        {
+          "type": "typing",
+          "text": "CLOSE",
+          "button": "+ FOLLOW"
+        }
+      ],
+      "voice": "Comment close, and follow Bazaar Buzz. And stop judging the market at 9:30.",
+      "caption": "Comment CLOSE, and follow Bazaar Buzz. And stop judging the market at 9:30."
+    }
+  ]
+}
