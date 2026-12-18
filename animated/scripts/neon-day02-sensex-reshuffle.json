@@ -1,0 +1,167 @@
+{
+  "style": "pop",
+  "series": "SHARE MARKET 30 DAYS · DAY 2",
+  "pad": 3,
+  "music": false,
+  "caption": "Your Sensex is not the same 30 companies forever. Monday proves it.\n\nFrom 21 December, Shriram Finance joins the Sensex and Trent leaves it. The index still has 30 companies.\nThe Sensex is a list, and BSE reviews it twice a year (changes land in June and December). Size counts only the shares the public can trade, and trading volume matters too.\nFunds that copy the Sensex may buy the company coming in and sell the one going out.\n\nComment \"30\" and follow Bazaar Buzz for one lesson a day.\n\nSources: Angel One and Free Press Journal (20-21 Nov 2026) on the Sensex change; Bajaj Broking on how Nifty and Sensex reviews work.\n\n🤖 AI-generated explainer.",
+  "hashtags": "#sensex #bse #stockmarketindia #sharemarket #stockmarketforbeginners #indexfunds #investingbasics #sharemarket30days #bazaarbuzz",
+  "scenes": [
+    {
+      "bgWord": "30?",
+      "blocks": [
+        {
+          "type": "big",
+          "over": "Sensex",
+          "value": "30",
+          "sub": "Not the same forever",
+          "sfx": "boom"
+        },
+        {
+          "type": "pill",
+          "text": "Changes on Monday",
+          "color": "yellow"
+        }
+      ],
+      "voice": "Your Sensex is not the same 30 companies forever. Monday proves it.",
+      "caption": "Your Sensex is not the same 30 companies forever. Monday proves it."
+    },
+    {
+      "bgWord": "LIST",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "📋",
+          "text": "Sensex = a list",
+          "color": "white",
+          "size": "l"
+        },
+        {
+          "type": "pill",
+          "text": "30 big BSE companies",
+          "color": "green"
+        }
+      ],
+      "voice": "The Sensex is a list of 30 big companies on the BSE... and that list gets updated.",
+      "caption": "The Sensex is a list of 30 big companies on the BSE... and that list gets updated."
+    },
+    {
+      "bgWord": "21 DEC",
+      "blocks": [
+        {
+          "type": "grid",
+          "items": [
+            {
+              "emoji": "➕",
+              "label": "IN",
+              "sub": "Shriram Finance",
+              "color": "green"
+            },
+            {
+              "emoji": "➖",
+              "label": "OUT",
+              "sub": "Trent",
+              "color": "red"
+            }
+          ]
+        },
+        {
+          "type": "pill",
+          "text": "Still 30 companies",
+          "color": "yellow"
+        }
+      ],
+      "voice": "From Monday, 21 December, Shriram Finance comes in. Trent goes out. Still 30.",
+      "caption": "From Monday, 21 December, Shriram Finance comes in. Trent goes out. Still 30."
+    },
+    {
+      "bgWord": "WHO?",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "🏛️",
+          "text": "BSE decides",
+          "color": "green"
+        },
+        {
+          "type": "grid",
+          "items": [
+            {
+              "emoji": "📅",
+              "label": "June",
+              "sub": "Review"
+            },
+            {
+              "emoji": "📅",
+              "label": "December",
+              "sub": "Review"
+            }
+          ]
+        }
+      ],
+      "voice": "Who decides? BSE's index team. It reviews the list twice a year, in June and December.",
+      "caption": "Who decides? BSE's index team. It reviews the list twice a year, in June and December."
+    },
+    {
+      "bgWord": "SIZE",
+      "blocks": [
+        {
+          "type": "grid",
+          "items": [
+            {
+              "emoji": "🏢",
+              "label": "Size",
+              "sub": "Public shares only"
+            },
+            {
+              "emoji": "🔁",
+              "label": "Trading",
+              "sub": "How much it trades"
+            }
+          ]
+        },
+        {
+          "type": "pill",
+          "text": "What BSE checks",
+          "color": "white"
+        }
+      ],
+      "voice": "They look at size, counting only the shares the public can trade... and how much each stock trades.",
+      "caption": "They look at size, counting only the shares the public can trade... and how much each stock trades."
+    },
+    {
+      "bgWord": "FUNDS",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "🤖",
+          "text": "Index funds copy it",
+          "color": "yellow"
+        },
+        {
+          "type": "updown",
+          "upLabel": "Add new one",
+          "downLabel": "Drop old one"
+        }
+      ],
+      "voice": "Funds that copy the Sensex have to follow. They may buy the new company and sell the old one.",
+      "caption": "Funds that copy the Sensex have to follow. They may buy the new company and sell the old one."
+    },
+    {
+      "bgWord": "30",
+      "blocks": [
+        {
+          "type": "logo",
+          "size": 230,
+          "sfx": "none"
+        },
+        {
+          "type": "typing",
+          "text": "30",
+          "button": "+ FOLLOW"
+        }
+      ],
+      "voice": "Same 30? Not forever. Comment thirty, and follow Bazaar Buzz for one lesson a day.",
+      "caption": "Same 30? Not forever. Comment 30, and follow Bazaar Buzz for one lesson a day."
+    }
+  ]
+}
