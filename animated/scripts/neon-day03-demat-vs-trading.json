@@ -1,150 +1,162 @@
 {
-  "style": "neon",
-  "series": "SHARE MARKET 30 DIN · DAY 3",
-  "caption": "Share Market 30 Din Challenge: Day 3 🔐\n\nShare kharidne se pehle 2 account chahiye... par dono alag kaam karte hain.\nAaj: Demat account vs Trading account, NSDL/CDSL kya hain, aur 3-in-1 setup.\n\nComment karo \"DEMAT\" agar clear hua, kal Day 4 🔔\n\nSources: ICICI Direct iLearn, Upstox Learning Center.",
-  "hashtags": "#sharemarket #demataccount #tradingaccount #stockmarketindia #sharemarketforbeginners #30daychallenge #investinginhindi #nsdl #cdsl #bazaarbuzz",
+  "style": "pop",
+  "series": "SHARE MARKET 30 DAYS · DAY 3",
+  "pad": 3,
+  "music": false,
+  "caption": "Opening your first share account? These 45 seconds save you a mistake.\n\nBuying shares needs two accounts, not one.\nThe trading account places your buy or sell order. Think of it as the shop counter.\nThe demat account keeps your shares in digital form. Think of it as your locker. The depositories NSDL and CDSL hold them electronically.\nBuy for delivery, and the shares land in your demat account.\n\nComment \"LOCKER\" and follow Bazaar Buzz for Day 4.\n\nSources: Zerodha Support (what is a demat account), Angel One (demat vs trading account, updated 25 Nov 2026).\n\n🤖 AI-generated explainer.",
+  "hashtags": "#demataccount #tradingaccount #sharemarket #stockmarketindia #stockmarketforbeginners #nsdl #cdsl #investingbasics #sharemarket30days #bazaarbuzz",
   "scenes": [
     {
       "bgWord": "DAY 3",
       "blocks": [
         {
           "type": "box",
-          "emoji": "🤔",
-          "text": "Demat ya Trading account?",
-          "color": "yellow"
-        },
-        {
-          "type": "box",
-          "emoji": "😵",
-          "text": "Dono same hai kya?",
-          "color": "red"
+          "emoji": "📱",
+          "text": "First share account?",
+          "color": "yellow",
+          "size": "l",
+          "sfx": "boom"
         },
         {
           "type": "pill",
-          "text": "✓ Aaj clear karte hain"
+          "text": "Avoid this mistake",
+          "color": "red"
         }
       ],
-      "voice": "डीमैट अकाउंट, ट्रेडिंग अकाउंट... दोनों एक ही चीज़ है क्या? नहीं बॉस! आज क्लियर करते हैं।",
-      "caption": "Demat account, trading account... dono ek hi cheez hai kya? Nahi boss! Aaj clear karte hain."
+      "voice": "Opening your first share account? These 45 seconds save you a mistake.",
+      "caption": "Opening your first share account? These 45 seconds save you a mistake."
     },
     {
-      "bgWord": "DEMAT",
+      "bgWord": "TWO",
       "blocks": [
         {
-          "type": "box",
-          "emoji": "🔐",
-          "text": "Demat = digital locker",
-          "color": "green",
-          "size": "l"
-        },
-        {
-          "type": "grid",
-          "items": [
-            {
-              "emoji": "📜",
-              "label": "Shares",
-              "sub": "Electronic form mein"
-            },
-            {
-              "emoji": "🏦",
-              "label": "NSDL / CDSL",
-              "sub": "Depository"
-            }
-          ]
+          "type": "big",
+          "over": "To buy shares",
+          "value": "2",
+          "sub": "Accounts, not 1"
         }
       ],
-      "voice": "डीमैट अकाउंट मतलब डिजिटल लॉकर। तुम्हारे शेयर इसमें इलेक्ट्रॉनिक फ़ॉर्म में रहते हैं। ये खुलता है डी पी के पास, जो एन एस डी एल या सी डी एस एल से जुड़ा होता है।",
-      "caption": "Demat account matlab digital locker. Tumhare shares isme electronic form mein rehte hain. Ye khulta hai DP ke paas, jo NSDL ya CDSL se juda hota hai."
+      "voice": "The mistake is thinking one account does it all. Buying shares needs two.",
+      "caption": "The mistake is thinking one account does it all. Buying shares needs two."
     },
     {
-      "bgWord": "TRADING",
+      "bgWord": "ORDER",
       "blocks": [
         {
           "type": "box",
           "emoji": "🛒",
-          "text": "Trading = market ka darwaza",
-          "color": "white",
+          "text": "Trading account",
+          "color": "green",
           "size": "l"
         },
+        {
+          "type": "pill",
+          "text": "Places buy or sell order",
+          "color": "white"
+        },
+        {
+          "type": "pill",
+          "text": "= Shop counter",
+          "color": "yellow"
+        }
+      ],
+      "voice": "First, a trading account. It places your order, buy or sell. Think shop counter.",
+      "caption": "First, a trading account. It places your order, buy or sell. Think shop counter."
+    },
+    {
+      "bgWord": "HOLD",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "🔐",
+          "text": "Demat account",
+          "color": "green",
+          "size": "l"
+        },
+        {
+          "type": "pill",
+          "text": "Keeps shares digitally",
+          "color": "white"
+        },
+        {
+          "type": "pill",
+          "text": "= Your locker",
+          "color": "yellow"
+        }
+      ],
+      "voice": "Second, a demat account. It keeps your shares in digital form. Think locker.",
+      "caption": "Second, a demat account. It keeps your shares in digital form. Think locker."
+    },
+    {
+      "bgWord": "NSDL",
+      "blocks": [
         {
           "type": "grid",
           "items": [
             {
-              "emoji": "📝",
-              "label": "Buy / Sell",
-              "sub": "Order lagao"
+              "emoji": "🏛️",
+              "label": "NSDL",
+              "sub": "Since 1996"
             },
             {
-              "emoji": "🤝",
-              "label": "Broker",
-              "sub": "Exchange tak le jaata"
+              "emoji": "🏛️",
+              "label": "CDSL",
+              "sub": "Since 1999"
             }
           ]
+        },
+        {
+          "type": "pill",
+          "text": "Hold shares electronically",
+          "color": "green"
         }
       ],
-      "voice": "ट्रेडिंग अकाउंट है मार्केट का दरवाज़ा। इससे ख़रीदने-बेचने का ऑर्डर लगता है, और स्टॉकब्रोकर उसे एक्सचेंज तक पहुँचाता है।",
-      "caption": "Trading account hai market ka darwaza. Isse khareedne-bechne ka order lagta hai, aur stockbroker use exchange tak pahunchata hai."
+      "voice": "Behind that locker sit two depositories, NSDL and CDSL. They hold the shares electronically.",
+      "caption": "Behind that locker sit two depositories, NSDL and CDSL. They hold the shares electronically."
     },
     {
       "bgWord": "FLOW",
       "blocks": [
         {
-          "type": "box",
-          "emoji": "1️⃣",
-          "text": "Trading se order",
-          "color": "white"
-        },
-        {
-          "type": "box",
-          "emoji": "2️⃣",
-          "text": "Exchange pe trade",
-          "color": "yellow"
-        },
-        {
-          "type": "box",
-          "emoji": "3️⃣",
-          "text": "Shares Demat mein",
-          "color": "green"
-        }
-      ],
-      "voice": "तो शेयर ख़रीदा: ट्रेडिंग से ऑर्डर, एक्सचेंज पे ट्रेड, और सेटलमेंट के बाद शेयर डीमैट में।",
-      "caption": "Toh share khareeda: trading se order, exchange pe trade, aur settlement ke baad share Demat mein."
-    },
-    {
-      "bgWord": "3-IN-1",
-      "blocks": [
-        {
-          "type": "big",
-          "over": "Setup",
-          "value": "3-in-1",
-          "sub": "Bank + Trading + Demat"
+          "type": "grid",
+          "items": [
+            {
+              "emoji": "🛒",
+              "label": "Counter",
+              "sub": "Takes the order"
+            },
+            {
+              "emoji": "🔐",
+              "label": "Locker",
+              "sub": "Gets the shares"
+            }
+          ]
         },
         {
           "type": "pill",
-          "text": "🔗 Teeno linked",
-          "color": "green"
+          "text": "Delivery buy",
+          "color": "yellow"
         }
       ],
-      "voice": "थ्री इन वन सेटअप में बैंक, ट्रेडिंग और डीमैट, तीनों लिंक्ड रहते हैं।",
-      "caption": "3-in-1 setup mein bank, trading aur Demat, teeno linked rehte hain."
+      "voice": "Buy for delivery, and the counter takes your order... then the shares land in your locker.",
+      "caption": "Buy for delivery, and the counter takes your order... then the shares land in your locker."
     },
     {
-      "bgWord": "DEMAT?",
+      "bgWord": "LOCKER",
       "blocks": [
         {
-          "type": "box",
-          "text": "Clear hua?",
-          "color": "green",
-          "size": "l"
+          "type": "logo",
+          "size": 230,
+          "sfx": "none"
         },
         {
           "type": "typing",
-          "text": "DEMAT",
+          "text": "LOCKER",
           "button": "+ FOLLOW"
         }
       ],
-      "voice": "क्लियर हुआ? तो कमेंट में लिखो डीमैट, फ़ॉलो करो, और कल मिलते हैं डे फ़ोर में!",
-      "caption": "Clear hua? Toh comment mein likho Demat, follow karo, aur kal milte hain Day 4 mein!"
+      "voice": "One counter, one locker, two accounts. Comment locker, and follow Bazaar Buzz for Day 4.",
+      "caption": "One counter, one locker, two accounts. Comment LOCKER, and follow Bazaar Buzz for Day 4."
     }
   ]
 }
