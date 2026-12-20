@@ -1,0 +1,144 @@
+{
+  "style": "pop",
+  "series": "SHARE MARKET 30 DAYS · DAY 5",
+  "pad": 3,
+  "music": false,
+  "caption": "Nobody tells you the share market really starts at 9 AM, not 9:15.\n\nFrom 9:00 to 9:15, NSE runs a pre-open session. Orders come in first, and no trades happen while they do.\nThen NSE picks one opening price: the price where the most shares can trade. In NSE's own example, 27,500 shares can trade at ₹105, more than at any other price, so ₹105 becomes the open.\nAt 9:15 the normal market opens, and orders match live until 3:30 PM. A short closing session runs from 3:40 to 4 PM.\n\nComment \"START\" and follow Bazaar Buzz for Day 6.\n\nSources: NSE (Market Timings, updated 7 Dec 2026), NSE (Pre-Open Session: order entry, opening price and its worked example).\n\n🤖 AI-generated explainer.",
+  "hashtags": "#markettimings #preopen #nse #sharemarket #stockmarketforbeginners #investingbasics #stockmarketindia #sharemarket30days #bazaarbuzz",
+  "scenes": [
+    {
+      "bgWord": "9:00",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "⏰",
+          "text": "It starts at 9:00",
+          "color": "yellow",
+          "size": "l",
+          "sfx": "boom"
+        },
+        {
+          "type": "pill",
+          "text": "Not 9:15",
+          "color": "red"
+        }
+      ],
+      "voice": "Nobody tells you the share market really starts at 9 AM, not 9:15.",
+      "caption": "Nobody tells you the share market really starts at 9 AM, not 9:15."
+    },
+    {
+      "bgWord": "PRE-OPEN",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "📝",
+          "text": "Pre-open: 9:00",
+          "color": "green",
+          "size": "l"
+        },
+        {
+          "type": "pill",
+          "text": "Orders come in",
+          "color": "white"
+        },
+        {
+          "type": "pill",
+          "text": "No trades yet",
+          "color": "yellow"
+        }
+      ],
+      "voice": "From 9 AM, buyers and sellers place their orders. Nothing trades yet.",
+      "caption": "From 9 AM, buyers and sellers place their orders. Nothing trades yet."
+    },
+    {
+      "bgWord": "OPEN",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "⚖️",
+          "text": "One opening price",
+          "color": "yellow",
+          "size": "l"
+        },
+        {
+          "type": "pill",
+          "text": "Most shares trade here",
+          "color": "green"
+        }
+      ],
+      "voice": "Then, around 9:10, NSE looks at every buy and sell order waiting and finds one opening price, the price where the most shares can trade.",
+      "caption": "Then, around 9:10, NSE looks at every buy and sell order waiting and finds one opening price, the price where the most shares can trade."
+    },
+    {
+      "bgWord": "105",
+      "blocks": [
+        {
+          "type": "big",
+          "over": "NSE's own example",
+          "value": "₹105",
+          "color": "green",
+          "sub": "27,500 shares can trade",
+          "sfx": "ding"
+        },
+        {
+          "type": "pill",
+          "text": "So ₹105 opens",
+          "color": "yellow"
+        }
+      ],
+      "voice": "NSE's own example? At 105 rupees, 27,500 shares can trade. More than at any other price. So 105 opens.",
+      "caption": "NSE's own example? At 105 rupees, 27,500 shares can trade. More than at any other price. So 105 opens."
+    },
+    {
+      "bgWord": "LIVE",
+      "blocks": [
+        {
+          "type": "big",
+          "over": "Normal market",
+          "value": "9:15-3:30",
+          "color": "green",
+          "fontSize": 170,
+          "sub": "Orders match live"
+        }
+      ],
+      "voice": "9:15. Normal market. Your orders now match one by one, live, until 3:30 PM.",
+      "caption": "9:15. Normal market. Your orders now match one by one, live, until 3:30 PM."
+    },
+    {
+      "bgWord": "CLOSE",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "🔔",
+          "text": "Closing session",
+          "color": "red",
+          "size": "l"
+        },
+        {
+          "type": "pill",
+          "text": "3:40 to 4:00 PM",
+          "color": "white"
+        }
+      ],
+      "voice": "Then a short closing session runs from 3:40 to 4 PM.",
+      "caption": "Then a short closing session runs from 3:40 to 4 PM."
+    },
+    {
+      "bgWord": "START",
+      "blocks": [
+        {
+          "type": "logo",
+          "size": 230,
+          "sfx": "none"
+        },
+        {
+          "type": "typing",
+          "text": "START",
+          "button": "+ FOLLOW"
+        }
+      ],
+      "voice": "So by 9:15, the opening price is already set. Comment START and follow Bazaar Buzz for Day 6.",
+      "caption": "So by 9:15, the opening price is already set. Comment START and follow Bazaar Buzz for Day 6."
+    }
+  ]
+}

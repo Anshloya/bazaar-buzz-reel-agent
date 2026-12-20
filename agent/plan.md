@@ -6,7 +6,7 @@ The agent makes the next unchecked day. A day is ticked once its Reel is posted.
 - [x] Day 2 — Sensex vs Nifty: index kya hota hai (made 18 Dec as "an index is a list that changes", Sensex reshuffle angle; the "two baskets" angle was the 17 Dec news Reel)
 - [x] Day 3 — Demat aur trading account kya hai (made 19 Dec: counter vs locker)
 - [x] Day 4 — Broker kya karta hai, order kaise lagta hai (made 20 Dec: how NSE matches your order, price-time priority)
-- [ ] Day 5 — Market timings: pre-open, normal session, closing
+- [x] Day 5 — Market timings: pre-open, normal session, closing (made 20 Dec evening: "starts at 9 AM, not 9:15", pre-open sets the opening price)
 - [ ] Day 6 — Bull vs bear market
 - [ ] Day 7 — Market cap: large, mid, small cap
 - [ ] Day 8 — SEBI kaun hai aur investors ko kaise bachata hai
