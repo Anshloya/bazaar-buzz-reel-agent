@@ -1,97 +1,91 @@
 # Loom script: Bazaar Buzz agent (target 6:30, one take)
 
 **Set up before you press record**
-- Open Voicebox (not needed for the live run, but shows the real pipeline).
-- Have a Terminal in `~/Documents/instagram`, plus Finder on `agent/drafts/`.
-- Have these open in tabs: the agent page link, `agent/AGENT.md`, `agent/log.md`,
-  one finished draft (`agent/drafts/2026-12-08-neon-day02-sensex-vs-nifty/video.mp4`).
-- Pick a **fresh topic** you've never used, ideally a headline from today
-  (e.g. an IPO opening today, an SEBI circular this week). Don't rehearse with it.
-- Type the command but don't press Enter yet:
-  `agent/run-live.sh "<today's headline>"`
+- In the Claude app, open a **new chat** in the `instagram` folder. Paste this, but **don't
+  press Enter yet** (replace the topic with a fresh headline from today you've never used):
+  ```
+  Topic: <today's headline, e.g. "SEBI's new rule for F&O traders">
+  Run the Bazaar Buzz agent in live demo mode: follow agent/LIVE-DEMO.md.
+  ```
+- Browser tabs ready: the GitHub repo (github.com/Anshloya/bazaar-buzz-reel-agent), the
+  YouTube channel's Shorts page, and `agent/log.md` on GitHub.
+- Finder open on `agent/drafts/`.
 
 The live run takes about 3–4 minutes, so you **start it at 1:00 and explain "how it works"
-while it runs**. That keeps the input, run and output in one uncut take.
+while it runs**. That keeps input, run and output in one uncut take.
 
 ---
 
 ## 1. Walkthrough (0:00 – 1:00)
 
-> "This is Bazaar Buzz: an Instagram page teaching the Indian share market in Hinglish to
-> beginners. I didn't want to spend hours a day making Reels, so I built an agent that makes
-> one every morning, and my only job is to approve it.
+> "This is Bazaar Buzz: Indian share-market education for beginners, in short English videos.
+> Making a good Reel by hand takes hours, so I built an AI agent that makes two a day and posts
+> them to YouTube Shorts by itself. It's for me as the creator, and for first-time investors.
 >
-> It's for me as the creator, and for the audience: Hindi-speaking first-time investors.
->
-> How the parts connect: *(show the diagram on the agent page)*
-> A scheduled task fires at 7 AM → it starts Claude with these instructions, AGENT.md →
-> Claude picks a topic from the 30-day plan, or today's news → searches the web for facts and
-> sources → writes a scene-by-scene script as JSON → runs my video maker, make.mjs, which
-> sends every line to a local voice model, Voicebox, and renders the animation with Remotion →
-> Claude checks frames of the finished video → files a draft with sources, marked pending.
-> Then I review it here in chat and approve. Here's one it made: *(play 5 s of Day 2)*"
+> How the parts connect *(show the README diagram on GitHub)*: two scheduled tasks fire at
+> 9 AM and 6:30 PM → each starts Claude with my instructions, AGENT.md → Claude picks a topic
+> it hasn't done before, or that day's market news → searches the web for facts and sources →
+> writes 3 hooks and scores them → writes a scene-by-scene script → runs my video maker, which
+> makes the voice and renders the animation → Claude looks at the finished frames and checks
+> its own work → and if everything passes, it uploads the Short.
+> Here's what it posted on its own over the last few days *(show the Shorts page / log.md:
+> 18, 19, 20 Dec)*."
 
 ## 2. Live test, start (1:00 – 1:20)
 
-> "Now a topic it has never seen. This is today's headline: ___. I'm giving it as input."
+> "Now a topic it has never seen. This is today's headline: ___. That's the input."
 
-*Press Enter.* Point at the first lines: the input, then it reading AGENT.md and searching.
+*Press Enter.* Point at the first lines: reading AGENT.md, then the web search.
 
-> "For the live demo it uses the fast draft voice and 4 scenes so it finishes on camera.
-> The daily run uses the real voice and takes much longer; that's fault number one."
+> "For the demo it makes 4 scenes with a quick voice and doesn't post, so it finishes on camera."
 
 ## 3. How it works: talk while it runs (1:20 – 4:00)
 
-Point at each 🔧 line as it appears:
+Point at each step as it appears:
 
-- **Reading AGENT.md**: "That file is the agent's brain. It holds the rules (education only,
-  no buy/sell calls, every fact needs a source), the steps, and the JSON format."
-- **WebSearch**: "Here the LLM decides what to search and *judges* the results. In my Day 2
-  run it found sources that disagreed on Nifty's free-float coverage, so it left the
-  number out and wrote that in the notes. That's a judgment call, not a script."
-- **Write scripts/…json**: "This is the LLM's main job: turning facts into a story: a
-  hook, 2–3 teaching scenes, a call to action. It also writes the on-screen text in Hinglish
-  but the voice lines fully in Devanagari, spelling English words the way they sound (एन एस ई,
-  सेबी), because the voice model mispronounces mixed scripts. I learned that the hard way
-  and wrote it into the instructions."
-- **Bash: node make.mjs**: "Now the LLM steps back. Voice and video are ordinary code
-  with no AI decisions: the same JSON always gives the same video. The LLM only orchestrates."
-- **Reading the frame**: "The LLM is multimodal: it looks at the rendered frame to check text
-  isn't cut off. On Day 3 the first render came out 71 seconds, too long, so it shortened
-  the script and re-rendered to 54. *(show that line in log.md)*"
+- **Reading AGENT.md**: "This file is the agent's brain: the rules (education only, no
+  buy/sell tips, every number needs a source, never repeat a topic), the steps, and the format."
+- **Web search**: "The LLM decides what to search and *judges* the results. If it can't
+  verify a number, it leaves it out and writes that in the notes."
+- **Hooks**: "It writes 3 opening lines from different hook formulas and scores them with a
+  script; the first line has to stop the scroll, so it keeps the best one."
+- **Writing the script JSON**: "This is the LLM's main job: turning facts into a story: hook,
+  2–3 teaching scenes, a call to action, plus subtitles and the caption."
+- **node make.mjs**: "Now the LLM steps back. Voice and animation are plain code: the same
+  script always gives the same video. The LLM only orchestrates."
+- **Looking at the frame**: "The LLM is multimodal: it looks at frames of the rendered video.
+  On 18 Dec it noticed its own chart next to stock names looked like a price prediction, so it
+  swapped it and re-rendered *(show that line in log.md)*. That's it checking itself."
 
-> "So, in short: the LLM does the deciding, researching, writing, translating and checking.
-> Plain code does everything that has to be exact and repeatable."
+> "So the LLM does the deciding, researching, writing and checking. Plain code does everything
+> that has to be exact and repeatable."
 
 ## 4. Live test, output (≈4:00 – 4:45)
 
-When it prints ✅ and the video opens:
+When it finishes and the video opens:
 
-> "Done in ___ seconds. Here's the output: *(play the video)*. It's in drafts with the
-> caption, sources and status pending *(open notes.md)*. Nothing posted: I approve first."
+> "Here's the output *(play it)*. It's in drafts with the caption, sources and notes
+> *(open notes.md)*. In the daily run this is the moment it would upload to YouTube."
 
-If something is off in the output, **say so**: it's honest and counts as a real fault.
+If something in the output is off, **say so**: that's honest and counts as a real fault.
 
 ## 5. Two faults (4:45 – 6:15)
 
-**Fault 1: it silently misses days.** *(show log.md: last entry 9 Dec)*
-> "It was meant to run daily from 8 December. It ran twice, then nothing for a week. Why: the
-> scheduled task runs on my Mac and only fires if the Mac is awake and the Claude app is
-> open, and nobody gets told when a day is missed. Fix: move the run to the cloud (or wake the
-> Mac with a schedule), and add a check that pings my phone if there's no new draft by 9 AM."
+**Fault 1: the video step is fragile.** *(show log.md, 18 and 20 Dec)*
+> "The voice service sometimes drops the connection, and the animation render times out:
+> on 20 Dec it failed twice before working. The agent recovers by retrying, but it wastes
+> time and could miss a slot. Why: one free online voice and a heavy render on a laptop.
+> Fix: build retries and a backup voice into the code itself, not leave it to the agent, and
+> render at lower load by default."
 
-**Fault 2: it's slow and guesses length blind.** *(show log line "first was 71s")*
-> "A full daily run took about an hour, mostly the local Hindi voice model rendering each
-> line, plus re-renders. And the LLM can't *hear* its script, so it guesses how long the
-> voice will be: Day 3 came out 71 seconds against a 40–60 target and had to be redone.
-> Fix: estimate length *before* rendering from a measured speaking rate (my voice speaks
-> about N words per second), make the agent trim until it fits, and only then render. That
-> cuts most re-renders."
-
-*(Optional, if time: drafts pile up. Day 2 and Day 3 are both still pending because
-nothing makes me review them. Fix: a daily approval reminder.)*
+**Fault 2: posting depends on a browser and on my Mac.** *(show POSTING.md)*
+> "YouTube uploads go through YouTube Studio in a browser that's signed in, and Instagram isn't
+> connected at all: Meta needs a one-time approval click I haven't finished. If YouTube changes
+> its page or I'm logged out, posting stops. And it only runs while my Mac is on. Fix: switch
+> to the official YouTube API (the uploader, youtube.mjs, is already written), finish the
+> Instagram token, and move the schedule to a cloud machine."
 
 ## 6. Close (6:15 – 6:30)
 
-> "So: an agent that researches, writes, voices and checks a Reel daily, with a human approving
-> every post. The link to the agent is below. Thanks!"
+> "So: an agent that researches, writes, voices, checks and posts two Reels a day by itself.
+> The link to the agent's code is below. Thanks!"

@@ -59,7 +59,8 @@ topic ─▶ Claude (follows agent/AGENT.md)
            ├─ ig-human: strips stock AI phrasing
            ├─ runs animated/make.mjs ─▶ Edge en-IN voice (free) ─▶ Remotion render
            ├─ looks at frames of the video, re-renders once if something's off
-           └─ files agent/drafts/<date>-<id>/ (status: pending) + output/<id>.mp4
+           ├─ files agent/drafts/<date>-<id>/ + output/<id>.mp4
+           └─ all checks pass ─▶ posts the Short to YouTube (Instagram when connected)
 ```
 
 - **The LLM (Claude)** makes every judgement call: the topic, the research, the story, the
