@@ -1,0 +1,158 @@
+{
+  "style": "pop",
+  "series": "SHARE MARKET 30 DAYS · DAY 4",
+  "pad": 3,
+  "music": false,
+  "caption": "Why didn't my order go through? Here is how NSE decides.\n\nYour broker is a trading member, and your order reaches NSE through it.\nNSE gives every order a number and a time stamp, then looks for a match. The highest buy price meets the lowest sell price. At the same price, the earlier order goes first.\nA market order takes the best price right now. A limit order lets you set the price.\nA day order with no match is cancelled at the end of the trading day. When it matches, the shares are paid out to your demat account.\n\nComment \"ORDER\" and follow Bazaar Buzz for Day 5.\n\nSources: NSE (Equity Market Trading System: order books, order matching rules, order conditions), NSE (Securities Settlement: direct payout to client demat accounts, SEBI circular of 5 June 2024).\n\n🤖 AI-generated explainer.",
+  "hashtags": "#stockbroker #ordertypes #limitorder #marketorder #nse #sharemarket #stockmarketforbeginners #investingbasics #sharemarket30days #bazaarbuzz",
+  "scenes": [
+    {
+      "bgWord": "ORDER",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "❓",
+          "text": "My order didn't go?",
+          "color": "yellow",
+          "size": "l",
+          "sfx": "boom"
+        },
+        {
+          "type": "pill",
+          "text": "How NSE decides",
+          "color": "green"
+        }
+      ],
+      "voice": "Why didn't my order go through? Here is how NSE decides.",
+      "caption": "Why didn't my order go through? Here is how NSE decides."
+    },
+    {
+      "bgWord": "BROKER",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "🏦",
+          "text": "Your broker",
+          "color": "green",
+          "size": "l"
+        },
+        {
+          "type": "pill",
+          "text": "A trading member",
+          "color": "white"
+        },
+        {
+          "type": "pill",
+          "text": "Sends order to NSE",
+          "color": "yellow"
+        }
+      ],
+      "voice": "Your broker is a trading member. That's how your order reaches NSE.",
+      "caption": "Your broker is a trading member. That's how your order reaches NSE."
+    },
+    {
+      "bgWord": "STAMP",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "🔢",
+          "text": "Number + time stamp",
+          "color": "yellow",
+          "size": "l"
+        },
+        {
+          "type": "pill",
+          "text": "Then: find a match",
+          "color": "green"
+        }
+      ],
+      "voice": "NSE stamps each order. A number. A time. Then it looks for a match.",
+      "caption": "NSE stamps each order. A number. A time. Then it looks for a match."
+    },
+    {
+      "bgWord": "MATCH",
+      "blocks": [
+        {
+          "type": "grid",
+          "items": [
+            {
+              "emoji": "🙋",
+              "label": "Buyer",
+              "sub": "Highest price"
+            },
+            {
+              "emoji": "🤝",
+              "label": "Seller",
+              "sub": "Lowest price"
+            }
+          ]
+        },
+        {
+          "type": "pill",
+          "text": "Tie? Earlier wins",
+          "color": "yellow"
+        }
+      ],
+      "voice": "The highest buy price meets the lowest sell price. Same price? The earlier order goes first.",
+      "caption": "The highest buy price meets the lowest sell price. Same price? The earlier order goes first."
+    },
+    {
+      "bgWord": "TYPES",
+      "blocks": [
+        {
+          "type": "grid",
+          "items": [
+            {
+              "emoji": "⚡",
+              "label": "Market",
+              "sub": "Best price now"
+            },
+            {
+              "emoji": "🎯",
+              "label": "Limit",
+              "sub": "You set the price"
+            }
+          ]
+        }
+      ],
+      "voice": "A market order takes whatever the best price is right now, and a limit order waits for the price you set.",
+      "caption": "A market order takes whatever the best price is right now, and a limit order waits for the price you set."
+    },
+    {
+      "bgWord": "CLOSE",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "⏰",
+          "text": "No match? Cancelled",
+          "color": "red",
+          "size": "l"
+        },
+        {
+          "type": "pill",
+          "text": "Match: to your demat",
+          "color": "green"
+        }
+      ],
+      "voice": "No match by the end of the day? A day order is cancelled. Matched? Your shares go to your demat account.",
+      "caption": "No match by the end of the day? A day order is cancelled. Matched? Your shares go to your demat account."
+    },
+    {
+      "bgWord": "ORDER",
+      "blocks": [
+        {
+          "type": "logo",
+          "size": 230,
+          "sfx": "none"
+        },
+        {
+          "type": "typing",
+          "text": "ORDER",
+          "button": "+ FOLLOW"
+        }
+      ],
+      "voice": "So if your order didn't go through, check your price. Comment order, and follow Bazaar Buzz for Day 5.",
+      "caption": "So if your order didn't go through, check your price. Comment ORDER, and follow Bazaar Buzz for Day 5."
+    }
+  ]
+}

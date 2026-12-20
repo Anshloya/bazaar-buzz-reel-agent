@@ -1,0 +1,16 @@
+Why didn't my order go through? Here is how NSE decides.
+
+Your broker is a trading member, and your order reaches NSE through it.
+NSE gives every order a number and a time stamp, then looks for a match. The highest buy price meets the lowest sell price. At the same price, the earlier order goes first.
+A market order takes the best price right now. A limit order lets you set the price.
+A day order with no match is cancelled at the end of the trading day. When it matches, the shares are paid out to your demat account.
+
+Comment "ORDER" and follow Bazaar Buzz for Day 5.
+
+Sources: NSE (Equity Market Trading System: order books, order matching rules, order conditions), NSE (Securities Settlement: direct payout to client demat accounts, SEBI circular of 5 June 2024).
+
+🤖 AI-generated explainer.
+
+⚠️ Education only. Not investment advice. Bazaar Buzz is not registered with SEBI. Do your own research.
+
+#stockbroker #ordertypes #limitorder #marketorder #nse #sharemarket #stockmarketforbeginners #investingbasics #sharemarket30days #bazaarbuzz
