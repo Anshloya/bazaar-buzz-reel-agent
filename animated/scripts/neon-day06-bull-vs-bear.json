@@ -1,0 +1,143 @@
+{
+  "style": "pop",
+  "series": "SHARE MARKET 30 DAYS · DAY 6",
+  "pad": 3,
+  "music": false,
+  "caption": "Nifty's worst fall in 30 years? 59.85%. Could your nerves take that?\n\nThat was 2008, and it was a bear market. NISM's rule: an index is in bear territory when it closes at least 20% below its last high. A 10% to 19.9% drop is only a correction. A new bull market starts when it closes 20% above its low.\nNISM counted 8 Nifty bear markets in 30 years, with an average fall of about 39%. In 2020 the Nifty fell 39.57% in 63 days, then took 246 days to get back to its old peak.\nPast falls don't tell you what happens next.\n\nComment \"BEAR\" and follow Bazaar Buzz for Day 7.\n\nSources: NISM (National Institute of Securities Markets), \"What is Bear Market? Lessons from Bear Markets\", 16 Jul 2026, updated 5 Aug 2026.\n\n🤖 AI-generated explainer.",
+  "hashtags": "#bullmarket #bearmarket #nifty50 #sharemarket #stockmarketforbeginners #investingbasics #stockmarketindia #sharemarket30days #bazaarbuzz",
+  "scenes": [
+    {
+      "bgWord": "-60%",
+      "blocks": [
+        {
+          "type": "big",
+          "over": "Nifty, Jan to Oct 2008",
+          "value": "-59.85%",
+          "color": "red",
+          "sub": "Worst fall in 30 years",
+          "sfx": "boom",
+          "fontSize": 200
+        }
+      ],
+      "voice": "Nifty's worst fall in 30 years? 59.85 percent. Could your nerves take that?",
+      "caption": "Nifty's worst fall in 30 years? 59.85 percent. Could your nerves take that?"
+    },
+    {
+      "bgWord": "BEAR",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "🐻",
+          "text": "Bear market",
+          "color": "red",
+          "size": "l"
+        },
+        {
+          "type": "pill",
+          "text": "NISM's simple rule",
+          "color": "white"
+        }
+      ],
+      "voice": "That was a bear market. India's market institute, NISM, uses one number.",
+      "caption": "That was a bear market. India's market institute, NISM, uses one number."
+    },
+    {
+      "bgWord": "20%",
+      "blocks": [
+        {
+          "type": "grid",
+          "items": [
+            {
+              "emoji": "🐻",
+              "label": "Bear",
+              "sub": "Down 20%+"
+            },
+            {
+              "emoji": "📉",
+              "label": "Correction",
+              "sub": "Down 10-19.9%"
+            }
+          ]
+        },
+        {
+          "type": "pill",
+          "text": "From the last high",
+          "color": "yellow"
+        }
+      ],
+      "voice": "Bear: the index closes at least 20 percent below its last high. A fall of 10 to 19.9 percent? That's just a correction.",
+      "caption": "Bear: the index closes at least 20 percent below its last high. A fall of 10 to 19.9 percent? That's just a correction."
+    },
+    {
+      "bgWord": "BULL",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "🐂",
+          "text": "Bull market",
+          "color": "green",
+          "size": "l"
+        },
+        {
+          "type": "pill",
+          "text": "20% up from the low",
+          "color": "green"
+        }
+      ],
+      "voice": "Bull is the reverse: it starts when the index closes 20 percent above its low.",
+      "caption": "Bull is the reverse: it starts when the index closes 20 percent above its low."
+    },
+    {
+      "bgWord": "39%",
+      "blocks": [
+        {
+          "type": "big",
+          "over": "8 bear markets, 30 years",
+          "value": "39%",
+          "color": "yellow",
+          "sub": "Average fall",
+          "sfx": "ding"
+        }
+      ],
+      "voice": "NISM counted eight bear markets in 30 years. The average fall? About 39 percent.",
+      "caption": "NISM counted eight bear markets in 30 years. The average fall? About 39 percent."
+    },
+    {
+      "bgWord": "2020",
+      "blocks": [
+        {
+          "type": "big",
+          "over": "COVID crash, 2020",
+          "value": "63 days",
+          "color": "red",
+          "sub": "-39.57% to the bottom",
+          "fontSize": 240
+        },
+        {
+          "type": "pill",
+          "text": "246 days to recover",
+          "color": "green"
+        }
+      ],
+      "voice": "COVID, 2020. Down 39.57 percent in just 63 days. Then the Nifty took 246 days to get back to its old peak.",
+      "caption": "COVID, 2020. Down 39.57 percent in just 63 days. Then the Nifty took 246 days to get back to its old peak."
+    },
+    {
+      "bgWord": "BEAR",
+      "blocks": [
+        {
+          "type": "logo",
+          "size": 230,
+          "sfx": "none"
+        },
+        {
+          "type": "typing",
+          "text": "BEAR",
+          "button": "+ FOLLOW"
+        }
+      ],
+      "voice": "Next time the Nifty falls, check the 20 percent rule. Comment BEAR and follow Bazaar Buzz for Day 7.",
+      "caption": "Next time the Nifty falls, check the 20 percent rule. Comment BEAR and follow Bazaar Buzz for Day 7."
+    }
+  ]
+}
