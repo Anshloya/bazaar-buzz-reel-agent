@@ -1,0 +1,142 @@
+{
+  "style": "pop",
+  "series": "BAZAAR NEWS · 21 DEC",
+  "pad": 3,
+  "music": false,
+  "caption": "The market fell 0.65% today? Not if you own midcaps.\n\nOn 21 Dec the Nifty 50 closed down 0.65% at 25,562.55. The Nifty Midcap 100 fell 1.29%, almost double. The PSU Bank index fell about 4%, the worst sector of the day.\nSEBI's 2017 rule ranks companies by full market value: the top 100 are large caps, 101 to 250 are midcaps, the rest are small caps. The Nifty 50 only tracks big names.\nSo the headline number may not be your number.\n\nComment \"MIDCAP\" and follow Bazaar Buzz for tomorrow's market.\n\nSources: Business Standard, Stock Market Close, 21 Dec 2026, 3:54 PM IST; SEBI circular SEBI/HO/IMD/DF3/CIR/P/2017/114, 6 Oct 2017.\n\n🤖 AI-generated explainer.",
+  "hashtags": "#nifty50 #midcap #sharemarket #stockmarketnews #stockmarketforbeginners #investingbasics #stockmarketindia #bazaarnews #bazaarbuzz",
+  "scenes": [
+    {
+      "bgWord": "-0.65%",
+      "blocks": [
+        {
+          "type": "big",
+          "over": "Nifty 50, 21 Dec",
+          "value": "-0.65%",
+          "color": "red",
+          "sub": "Was that your day?",
+          "sfx": "boom",
+          "fontSize": 220
+        }
+      ],
+      "voice": "The market fell 0.65 percent today? Not if you own midcaps.",
+      "caption": "The market fell 0.65 percent today? Not if you own midcaps."
+    },
+    {
+      "bgWord": "1.29%",
+      "blocks": [
+        {
+          "type": "big",
+          "over": "Nifty Midcap 100",
+          "value": "-1.29%",
+          "color": "red",
+          "sub": "Almost double",
+          "fontSize": 220
+        }
+      ],
+      "voice": "The Nifty 50 closed down 0.65 percent. The Nifty Midcap 100 fell 1.29 percent. Almost double.",
+      "caption": "The Nifty 50 closed down 0.65 percent. The Nifty Midcap 100 fell 1.29 percent. Almost double."
+    },
+    {
+      "bgWord": "SEBI",
+      "blocks": [
+        {
+          "type": "grid",
+          "items": [
+            {
+              "emoji": "🏢",
+              "label": "Large cap",
+              "sub": "Rank 1-100"
+            },
+            {
+              "emoji": "🏬",
+              "label": "Midcap",
+              "sub": "Rank 101-250"
+            },
+            {
+              "emoji": "🏠",
+              "label": "Small cap",
+              "sub": "Rank 251+"
+            }
+          ]
+        },
+        {
+          "type": "pill",
+          "text": "SEBI rule, 2017",
+          "color": "yellow"
+        }
+      ],
+      "voice": "SEBI ranks companies by total market value. Top 100: large caps. 101 to 250: midcaps. The rest: small caps.",
+      "caption": "SEBI ranks companies by total market value. Top 100: large caps. 101 to 250: midcaps. The rest: small caps."
+    },
+    {
+      "bgWord": "50",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "🐘",
+          "text": "Nifty 50 = giants",
+          "color": "white",
+          "size": "l"
+        },
+        {
+          "type": "pill",
+          "text": "Not every share",
+          "color": "red"
+        }
+      ],
+      "voice": "The Nifty 50 tracks only big companies. So the news number shows how the giants did, not every share.",
+      "caption": "The Nifty 50 tracks only big companies. So the news number shows how the giants did, not every share."
+    },
+    {
+      "bgWord": "4%",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "🏦",
+          "text": "PSU Bank index",
+          "color": "red",
+          "size": "l"
+        },
+        {
+          "type": "pill",
+          "text": "About -4% today",
+          "color": "red"
+        }
+      ],
+      "voice": "Some corners fell even harder. The PSU Bank index dropped about 4 percent, the worst sector today.",
+      "caption": "Some corners fell even harder. The PSU Bank index dropped about 4 percent, the worst sector today."
+    },
+    {
+      "bgWord": "YOU",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "🔍",
+          "text": "Check what you own",
+          "color": "yellow",
+          "size": "l"
+        }
+      ],
+      "voice": "So when the news says market down 0.65 percent... check what you own. Your number can be very different.",
+      "caption": "So when the news says market down 0.65 percent... check what you own. Your number can be very different."
+    },
+    {
+      "bgWord": "MIDCAP",
+      "blocks": [
+        {
+          "type": "logo",
+          "size": 230,
+          "sfx": "none"
+        },
+        {
+          "type": "typing",
+          "text": "MIDCAP",
+          "button": "+ FOLLOW"
+        }
+      ],
+      "voice": "Large caps or midcaps, which do you follow? Comment MIDCAP and follow Bazaar Buzz for tomorrow's market.",
+      "caption": "Large caps or midcaps, which do you follow? Comment MIDCAP and follow Bazaar Buzz for tomorrow's market."
+    }
+  ]
+}
