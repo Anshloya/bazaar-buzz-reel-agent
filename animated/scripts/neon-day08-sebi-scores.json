@@ -1,0 +1,145 @@
+{
+  "style": "pop",
+  "series": "SHARE MARKET 30 DAYS · DAY 8",
+  "pad": 3,
+  "music": false,
+  "caption": "Stop emailing SEBI about your broker. SEBI ignores those. Use SCORES.\n\nSEBI became a statutory body in 1992 to protect investors and regulate the securities market. Its list of registered intermediaries shows 5,029 stock brokers and 1,126 investment advisers (updated 21 Dec 2026).\nGot a complaint? Take it to the broker or company first, then to SCORES (scores.sebi.gov.in). SEBI says grievances emailed to its addresses won't be attended to. You can ask for a review within 15 days of the reply.\n\nComment \"SCORES\" and follow Bazaar Buzz for Day 9.\n\nSources: SEBI, About SEBI (sebi.gov.in/about-sebi.html); SEBI SCORES portal (scores.sebi.gov.in); SEBI Recognised Intermediaries list (sebi.gov.in), all read 22 Dec 2026.\n\n🤖 AI-generated explainer.",
+  "hashtags": "#sebi #investorprotection #stockbroker #sharemarket #stockmarketforbeginners #investingbasics #stockmarketindia #sharemarket30days #bazaarbuzz",
+  "scenes": [
+    {
+      "bgWord": "SEBI",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "✉️",
+          "text": "Email SEBI? No.",
+          "color": "red",
+          "size": "l",
+          "sfx": "boom"
+        },
+        {
+          "type": "pill",
+          "text": "Use SCORES",
+          "color": "green"
+        }
+      ],
+      "voice": "Stop emailing SEBI about your broker. SEBI ignores those. Use SCORES.",
+      "caption": "Stop emailing SEBI about your broker. SEBI ignores those. Use SCORES."
+    },
+    {
+      "bgWord": "1992",
+      "blocks": [
+        {
+          "type": "big",
+          "over": "SEBI Act",
+          "value": "1992",
+          "color": "yellow",
+          "sub": "Protects investors",
+          "sfx": "ding"
+        }
+      ],
+      "voice": "SEBI is India's market regulator. It became a legal body in 1992, to protect investors like you.",
+      "caption": "SEBI is India's market regulator. It became a legal body in 1992, to protect investors like you."
+    },
+    {
+      "bgWord": "LIST",
+      "blocks": [
+        {
+          "type": "grid",
+          "items": [
+            {
+              "emoji": "🏦",
+              "label": "Stock brokers",
+              "sub": "5,029"
+            },
+            {
+              "emoji": "🧑‍💼",
+              "label": "Advisers",
+              "sub": "1,126"
+            }
+          ]
+        },
+        {
+          "type": "pill",
+          "text": "SEBI list, 21 Dec",
+          "color": "white"
+        }
+      ],
+      "voice": "It registers the people who handle your money. Its list shows 5,029 stock brokers and 1,126 investment advisers.",
+      "caption": "It registers the people who handle your money. Its list shows 5,029 stock brokers and 1,126 investment advisers."
+    },
+    {
+      "bgWord": "CHECK",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "🔍",
+          "text": "Check SEBI's list",
+          "color": "yellow",
+          "size": "l"
+        },
+        {
+          "type": "pill",
+          "text": "sebi.gov.in",
+          "color": "white"
+        }
+      ],
+      "voice": "Before you trust anyone with advice, search their name on SEBI's website. Not on the list? Ask why.",
+      "caption": "Before you trust anyone with advice, search their name on SEBI's website. Not on the list? Ask why."
+    },
+    {
+      "bgWord": "STEPS",
+      "blocks": [
+        {
+          "type": "grid",
+          "items": [
+            {
+              "emoji": "1️⃣",
+              "label": "Broker first",
+              "sub": "Complain to them"
+            },
+            {
+              "emoji": "2️⃣",
+              "label": "SCORES",
+              "sub": "SEBI's portal"
+            }
+          ]
+        }
+      ],
+      "voice": "Problem with a broker? First complain to the broker. No fix? Go to SCORES, SEBI's complaint portal.",
+      "caption": "Problem with a broker? First complain to the broker. No fix? Go to SCORES, SEBI's complaint portal."
+    },
+    {
+      "bgWord": "15",
+      "blocks": [
+        {
+          "type": "big",
+          "over": "Unhappy with the reply?",
+          "value": "15 days",
+          "color": "green",
+          "sub": "To ask for a review",
+          "fontSize": 240
+        }
+      ],
+      "voice": "You can track your complaint there. Not happy with the reply? Ask for a review within 15 days.",
+      "caption": "You can track your complaint there. Not happy with the reply? Ask for a review within 15 days."
+    },
+    {
+      "bgWord": "SCORES",
+      "blocks": [
+        {
+          "type": "logo",
+          "size": 230,
+          "sfx": "none"
+        },
+        {
+          "type": "typing",
+          "text": "SCORES",
+          "button": "+ FOLLOW"
+        }
+      ],
+      "voice": "So skip the email. Comment SCORES and follow Bazaar Buzz for Day 9.",
+      "caption": "So skip the email. Comment SCORES and follow Bazaar Buzz for Day 9."
+    }
+  ]
+}

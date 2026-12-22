@@ -8,8 +8,8 @@ The agent makes the next unchecked day. A day is ticked once its Reel is posted.
 - [x] Day 4 — Broker kya karta hai, order kaise lagta hai (made 20 Dec: how NSE matches your order, price-time priority)
 - [x] Day 5 — Market timings: pre-open, normal session, closing (made 20 Dec evening: "starts at 9 AM, not 9:15", pre-open sets the opening price)
 - [x] Day 6 — Bull vs bear market (made 21 Dec: NISM 20% rule + Nifty bear market history)
-- [ ] Day 7 — Market cap: large, mid, small cap
-- [ ] Day 8 — SEBI kaun hai aur investors ko kaise bachata hai
+- [x] Day 7 — Market cap: large, mid, small cap (covered by the 21 Dec evening news Reel "Nifty vs midcaps": SEBI ranks 1-100 / 101-250 / 251+; not made again so the topic isn't repeated)
+- [x] Day 8 — SEBI kaun hai aur investors ko kaise bachata hai (made 22 Dec: don't email SEBI, complain to the broker first then SCORES; check SEBI's registered list)
 - [ ] Day 9 — IPO kya hota hai
 - [ ] Day 10 — IPO mein apply kaise hota hai (ASBA, UPI mandate)
 - [ ] Day 11 — GMP kya hai aur guarantee kyun nahi
