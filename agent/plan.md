@@ -10,7 +10,7 @@ The agent makes the next unchecked day. A day is ticked once its Reel is posted.
 - [x] Day 6 — Bull vs bear market (made 21 Dec: NISM 20% rule + Nifty bear market history)
 - [x] Day 7 — Market cap: large, mid, small cap (covered by the 21 Dec evening news Reel "Nifty vs midcaps": SEBI ranks 1-100 / 101-250 / 251+; not made again so the topic isn't repeated)
 - [x] Day 8 — SEBI kaun hai aur investors ko kaise bachata hai (made 22 Dec: don't email SEBI, complain to the broker first then SCORES; check SEBI's registered list)
-- [ ] Day 9 — IPO kya hota hai
+- [x] Day 9 — IPO kya hota hai (made 23 Dec: fresh issue vs offer for sale, "65% of your money never reaches the company", Sagar Defence + Supreet examples)
 - [ ] Day 10 — IPO mein apply kaise hota hai (ASBA, UPI mandate)
 - [ ] Day 11 — GMP kya hai aur guarantee kyun nahi
 - [ ] Day 12 — Listing day: kya hota hai

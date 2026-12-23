@@ -1,0 +1,147 @@
+{
+  "style": "pop",
+  "series": "SHARE MARKET 30 DAYS · DAY 9",
+  "pad": 3,
+  "music": false,
+  "caption": "65% of your money in this IPO never reaches the company.\n\nAn IPO is a company's first sale of shares to the public. It can be a fresh issue (new shares, the money goes to the company), an offer for sale (existing owners sell, the money goes to them) or both.\nExample, not a tip: Sagar Defence Engineering's IPO (open 22 to 24 Dec) has a fresh issue of up to ₹1,200 crore and an offer for sale of up to ₹2,209.5 crore. That's about 65% of ₹3,409.5 crore. Its prospectus says the company will not receive any proceeds from the offer for sale. Supreet Chemicals, open the same days, is a fresh issue only.\nBefore you apply, read \"Objects of the Offer\" in the prospectus.\n\nComment \"MONEY\" and follow Bazaar Buzz.\n\nSources: NSE IPO pages for Sagar Defence Engineering (SDE) and Supreet Chemicals (nseindia.com); Sagar Defence Red Herring Prospectus, 16 Dec 2026 (on NSE); SEBI investor education, How to invest in an IPO (investor.sebi.gov.in), all read 23 Dec 2026.\n\n🤖 AI-generated explainer.",
+  "hashtags": "#ipo #ipoindia #offerforsale #sharemarket #stockmarketforbeginners #investingbasics #stockmarketindia #sharemarket30days #bazaarbuzz",
+  "scenes": [
+    {
+      "bgWord": "IPO",
+      "blocks": [
+        {
+          "type": "big",
+          "over": "Of your IPO money",
+          "value": "65%",
+          "color": "red",
+          "sub": "skips the company",
+          "fontSize": 240,
+          "sfx": "boom"
+        }
+      ],
+      "voice": "65% of your money in this IPO never reaches the company.",
+      "caption": "65% of your money in this IPO never reaches the company."
+    },
+    {
+      "bgWord": "EXAMPLE",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "🛡️",
+          "text": "Sagar Defence IPO",
+          "color": "yellow",
+          "size": "l"
+        },
+        {
+          "type": "pill",
+          "text": "Open till 24 Dec",
+          "color": "white"
+        },
+        {
+          "type": "pill",
+          "text": "Example, not a tip",
+          "color": "green"
+        }
+      ],
+      "voice": "Example: Sagar Defence Engineering's IPO, open till 24 December. Not a tip.",
+      "caption": "Example: Sagar Defence Engineering's IPO, open till 24 December. Not a tip."
+    },
+    {
+      "bgWord": "2 PARTS",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "🏢",
+          "text": "First sale to public",
+          "color": "white",
+          "size": "l"
+        },
+        {
+          "type": "grid",
+          "items": [
+            {
+              "emoji": "🆕",
+              "label": "Fresh issue",
+              "sub": "New shares"
+            },
+            {
+              "emoji": "🔁",
+              "label": "Offer for sale",
+              "sub": "Old shares"
+            }
+          ]
+        }
+      ],
+      "voice": "An IPO sells shares to the public for the first time. It has two parts.",
+      "caption": "An IPO sells shares to the public for the first time. It has two parts."
+    },
+    {
+      "bgWord": "FRESH",
+      "blocks": [
+        {
+          "type": "big",
+          "over": "Fresh issue",
+          "value": "₹1,200 cr",
+          "color": "green",
+          "sub": "Goes to the company",
+          "fontSize": 200,
+          "sfx": "ding"
+        }
+      ],
+      "voice": "The fresh issue. New shares are made, and that money goes to the company. Here, 1,200 crore rupees.",
+      "caption": "The fresh issue. New shares are made, and that money goes to the company. Here, 1,200 crore rupees."
+    },
+    {
+      "bgWord": "OFS",
+      "blocks": [
+        {
+          "type": "big",
+          "over": "Offer for sale",
+          "value": "₹2,209 cr",
+          "color": "yellow",
+          "sub": "Goes to old owners",
+          "fontSize": 200
+        }
+      ],
+      "voice": "The offer for sale. Old owners sell shares they already hold, and that money goes to them. Here, over 2,200 crore rupees.",
+      "caption": "The offer for sale. Old owners sell shares they already hold, and that money goes to them. Here, over 2,200 crore rupees."
+    },
+    {
+      "bgWord": "BOTH OK",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "⚖️",
+          "text": "Not good or bad",
+          "color": "white",
+          "size": "l"
+        },
+        {
+          "type": "pill",
+          "text": "Supreet: fresh only",
+          "color": "green"
+        }
+      ],
+      "voice": "Neither is good or bad by itself. Supreet Chemicals, also open this week, is a fresh issue only.",
+      "caption": "Neither is good or bad by itself. Supreet Chemicals, also open this week, is a fresh issue only."
+    },
+    {
+      "bgWord": "MONEY",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "📄",
+          "text": "Objects of the Offer",
+          "color": "yellow"
+        },
+        {
+          "type": "typing",
+          "text": "MONEY",
+          "button": "+ FOLLOW"
+        }
+      ],
+      "voice": "Before you apply, read Objects of the Offer in the prospectus. See where your money goes. Comment MONEY and follow Bazaar Buzz.",
+      "caption": "Before you apply, read Objects of the Offer in the prospectus. See where your money goes. Comment MONEY and follow Bazaar Buzz."
+    }
+  ]
+}
