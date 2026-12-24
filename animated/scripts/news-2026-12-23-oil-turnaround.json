@@ -1,0 +1,145 @@
+{
+  "style": "pop",
+  "series": "BAZAAR NEWS · 23 DEC",
+  "pad": 3,
+  "music": false,
+  "caption": "You do not need to trade oil to feel a 3.47% oil drop.\n\nOn 23 Dec, Brent crude went above $93 a barrel in the morning and the Sensex opened lower. Then oil turned: Brent futures fell 3.47% to $90.64, and the Sensex closed 133.77 points higher at 82,965.33.\nWhy it matters: India imports about 9 of every 10 barrels of crude it uses, so oil prices touch fuel, transport and company costs.\nOil was one reason, not the only one. Nifty IT fell 1.28% the same day.\n\nComment \"OIL\" and follow Bazaar Buzz.\n\nSources: Kotak Neo, Closing Bell 23 Dec 2026 (5:15 PM IST); HDFC Sky, Market Close Report 23 Dec 2026 (4:29 PM IST); EY India, Economy Watch, India's petroleum economy (June 2026).\n\n🤖 AI-generated explainer.",
+  "hashtags": "#sensex #crudeoil #sharemarket #stockmarketnews #stockmarketforbeginners #nifty50 #stockmarketindia #bazaarnews #bazaarbuzz",
+  "scenes": [
+    {
+      "bgWord": "OIL",
+      "blocks": [
+        {
+          "type": "big",
+          "over": "Oil, 23 Dec",
+          "value": "-3.47%",
+          "color": "green",
+          "sub": "You still felt it",
+          "fontSize": 200,
+          "sfx": "boom"
+        }
+      ],
+      "voice": "You do not need to trade oil to feel a 3.47% oil drop.",
+      "caption": "You do not need to trade oil to feel a 3.47% oil drop."
+    },
+    {
+      "bgWord": "$93",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "🛢️",
+          "text": "Brent above $93",
+          "color": "red",
+          "size": "l"
+        },
+        {
+          "type": "pill",
+          "text": "Sensex opens lower",
+          "color": "white"
+        }
+      ],
+      "voice": "On 23 December, Brent crude climbed above 93 dollars a barrel... and the Sensex opened lower.",
+      "caption": "On 23 December, Brent crude climbed above 93 dollars a barrel... and the Sensex opened lower."
+    },
+    {
+      "bgWord": "9 IN 10",
+      "blocks": [
+        {
+          "type": "big",
+          "over": "Barrels India imports",
+          "value": "9 in 10",
+          "color": "yellow",
+          "sub": "of the crude it uses",
+          "fontSize": 200
+        },
+        {
+          "type": "grid",
+          "items": [
+            { "emoji": "⛽", "label": "Fuel", "sub": "" },
+            { "emoji": "🚚", "label": "Transport", "sub": "" },
+            { "emoji": "🏭", "label": "Companies", "sub": "" }
+          ]
+        }
+      ],
+      "voice": "Why? India imports about 9 of every 10 barrels of crude it uses. Costlier oil means a bigger bill for fuel, transport and companies.",
+      "caption": "Why? India imports about 9 of every 10 barrels of crude it uses. Costlier oil means a bigger bill for fuel, transport and companies."
+    },
+    {
+      "bgWord": "+134",
+      "blocks": [
+        {
+          "type": "pill",
+          "text": "Brent -3.47% to $90.64",
+          "color": "green"
+        },
+        {
+          "type": "big",
+          "over": "Sensex close",
+          "value": "+134",
+          "color": "green",
+          "sub": "at 82,965",
+          "fontSize": 220,
+          "sfx": "ding"
+        }
+      ],
+      "voice": "Then oil turned around, and Brent fell 3.47%, to 90.64 dollars. The Sensex climbed back to close 134 points higher, at 82,965.",
+      "caption": "Then oil turned around, and Brent fell 3.47%, to 90.64 dollars. The Sensex climbed back to close 134 points higher, at 82,965."
+    },
+    {
+      "bgWord": "IT",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "🧩",
+          "text": "One reason of many",
+          "color": "white",
+          "size": "l"
+        },
+        {
+          "type": "pill",
+          "text": "Nifty IT -1.28%",
+          "color": "red"
+        }
+      ],
+      "voice": "But oil is one reason, not the only one. That same day, the Nifty IT index fell 1.28%.",
+      "caption": "But oil is one reason, not the only one. That same day, the Nifty IT index fell 1.28%."
+    },
+    {
+      "bgWord": "HABIT",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "👀",
+          "text": "Big Sensex move?",
+          "color": "yellow",
+          "size": "l"
+        },
+        {
+          "type": "pill",
+          "text": "Check what oil did",
+          "color": "white"
+        }
+      ],
+      "voice": "A beginner habit: when the Sensex makes a big move, check what oil did that day.",
+      "caption": "A beginner habit: when the Sensex makes a big move, check what oil did that day."
+    },
+    {
+      "bgWord": "OIL",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "🛢️",
+          "text": "Oil moves markets",
+          "color": "yellow"
+        },
+        {
+          "type": "typing",
+          "text": "OIL",
+          "button": "+ FOLLOW"
+        }
+      ],
+      "voice": "Comment OIL and follow Bazaar Buzz for the next lesson.",
+      "caption": "Comment OIL and follow Bazaar Buzz for the next lesson."
+    }
+  ]
+}
