@@ -1,0 +1,156 @@
+{
+  "style": "pop",
+  "series": "SHARE MARKET 30 DAYS · DAY 11",
+  "pad": 3,
+  "music": false,
+  "caption": "Nobody tells you GMP deals get zero SEBI protection.\n\nGMP (grey market premium) is the extra price people quote for IPO shares before they list. These deals happen outside the stock exchange. SEBI calls the figures unofficial, unverified and unregulated, with no settlement guarantee.\nIf a GMP deal goes wrong, you can't use exchange grievance redressal or the Smart ODR portal. SEBI also says GMP is not an indicator of listing price or returns, and on 23 Nov 2026 asked registered intermediaries to stop publishing it.\nSEBI's advice: deal in IPOs only through SEBI-registered intermediaries and authorised platforms.\n\nComment \"SEBI\" and follow Bazaar Buzz.\n\nSources: SEBI press release, Advisory Regarding Unregulated Pre-listing Premium often called as Grey Market Premium (GMP) for Upcoming IPOs, 23 Nov 2026 (sebi.gov.in), read 24 Dec 2026.\n\n🤖 AI-generated explainer.",
+  "hashtags": "#ipo #gmp #greymarketpremium #ipoindia #sebi #sharemarket #stockmarketforbeginners #sharemarket30days #bazaarbuzz",
+  "scenes": [
+    {
+      "bgWord": "GMP",
+      "blocks": [
+        {
+          "type": "big",
+          "over": "GMP deals get",
+          "value": "ZERO",
+          "color": "red",
+          "sub": "SEBI protection",
+          "fontSize": 240,
+          "sfx": "boom"
+        }
+      ],
+      "voice": "Nobody tells you GMP deals get zero SEBI protection.",
+      "caption": "Nobody tells you GMP deals get zero SEBI protection."
+    },
+    {
+      "bgWord": "GREY",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "💸",
+          "text": "Grey market premium",
+          "color": "yellow",
+          "size": "l"
+        },
+        {
+          "type": "pill",
+          "text": "Price before listing",
+          "color": "white"
+        }
+      ],
+      "voice": "GMP means grey market premium. It's the extra price people quote for IPO shares before they list.",
+      "caption": "GMP means grey market premium. It's the extra price people quote for IPO shares before they list."
+    },
+    {
+      "bgWord": "OUTSIDE",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "🚫",
+          "text": "Outside the exchange",
+          "color": "white",
+          "size": "l"
+        },
+        {
+          "type": "grid",
+          "items": [
+            {
+              "emoji": "❓",
+              "label": "Unofficial",
+              "sub": "SEBI says"
+            },
+            {
+              "emoji": "🔍",
+              "label": "Unverified",
+              "sub": "SEBI says"
+            },
+            {
+              "emoji": "⚠️",
+              "label": "Unregulated",
+              "sub": "SEBI says"
+            }
+          ]
+        }
+      ],
+      "voice": "These deals happen outside the stock exchange. SEBI calls the numbers unofficial, unverified and unregulated.",
+      "caption": "These deals happen outside the stock exchange. SEBI calls the numbers unofficial, unverified and unregulated."
+    },
+    {
+      "bgWord": "NO HELP",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "🤝",
+          "text": "No guarantee",
+          "color": "red",
+          "size": "l"
+        },
+        {
+          "type": "pill",
+          "text": "No exchange complaint",
+          "color": "white"
+        },
+        {
+          "type": "pill",
+          "text": "No Smart ODR",
+          "color": "white"
+        }
+      ],
+      "voice": "No settlement guarantee. If a GMP deal goes wrong, exchange complaints and the Smart ODR portal can't help you.",
+      "caption": "No settlement guarantee. If a GMP deal goes wrong, exchange complaints and the Smart ODR portal can't help you."
+    },
+    {
+      "bgWord": "NOT A CLUE",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "🎯",
+          "text": "Not a listing price",
+          "color": "yellow",
+          "size": "l"
+        },
+        {
+          "type": "pill",
+          "text": "Not your returns",
+          "color": "white"
+        }
+      ],
+      "voice": "And SEBI says don't treat GMP as a clue to the listing price or your returns.",
+      "caption": "And SEBI says don't treat GMP as a clue to the listing price or your returns."
+    },
+    {
+      "bgWord": "23 NOV",
+      "blocks": [
+        {
+          "type": "big",
+          "over": "SEBI advisory",
+          "value": "23 Nov",
+          "color": "green",
+          "sub": "Stop publishing GMP",
+          "fontSize": 220,
+          "sfx": "ding"
+        }
+      ],
+      "voice": "On 23 November, SEBI asked registered firms and market players to stop publishing GMP figures.",
+      "caption": "On 23 November, SEBI asked registered firms and market players to stop publishing GMP figures."
+    },
+    {
+      "bgWord": "SEBI",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "🛡️",
+          "text": "SEBI-registered only",
+          "color": "green"
+        },
+        {
+          "type": "typing",
+          "text": "SEBI",
+          "button": "+ FOLLOW"
+        }
+      ],
+      "voice": "So deal in IPOs only through SEBI registered brokers and authorised platforms, where protection exists. Comment SEBI and follow Bazaar Buzz.",
+      "caption": "So deal in IPOs only through SEBI registered brokers and authorised platforms, where protection exists. Comment SEBI and follow Bazaar Buzz."
+    }
+  ]
+}

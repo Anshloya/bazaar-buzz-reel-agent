@@ -1,0 +1,152 @@
+{
+  "style": "pop",
+  "series": "SHARE MARKET 30 DAYS · DAY 13",
+  "pad": 3,
+  "music": false,
+  "caption": "Wrong number! Your dividend percent hides the cash.\n\nCompanies often quote a dividend as a percent of face value, a small fixed number per share, not the share price.\nReal December examples from NSE (examples, not tips): Patanjali Foods paid an interim dividend of ₹1.25 a share on a ₹2 face value (62.5%). GAIL paid ₹5 a share on a ₹10 face value (50%). The smaller percent paid four times the cash.\nThe fix: look at rupees per share, then divide by the share price. That's the dividend yield (₹5 on a ₹500 share = 1%).\n\nComment \"CASH\" and follow Bazaar Buzz.\n\nSources: NSE corporate actions, December 2026 (nseindia.com); Angel One, Dividend Per Share (updated 26 Oct 2026); Capitalmind, Quick Note: 9000% Dividend Means Nothing (2014). All read 26 Dec 2026.\n\n🤖 AI-generated explainer.",
+  "hashtags": "#dividend #dividendinvesting #facevalue #dividendyield #sharemarket #stockmarketforbeginners #stockmarketindia #sharemarket30days #bazaarbuzz",
+  "scenes": [
+    {
+      "bgWord": "DIVIDEND",
+      "blocks": [
+        {
+          "type": "big",
+          "over": "Your dividend %",
+          "value": "WRONG",
+          "color": "red",
+          "sub": "hides the cash",
+          "fontSize": 200,
+          "sfx": "boom"
+        }
+      ],
+      "voice": "Wrong number! Your dividend percent hides the cash. 40 second fix.",
+      "caption": "Wrong number! Your dividend percent hides the cash. 40 second fix."
+    },
+    {
+      "bgWord": "CASH",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "💰",
+          "text": "Cash per share",
+          "color": "green",
+          "size": "l"
+        },
+        {
+          "type": "pill",
+          "text": "Paid by the company",
+          "color": "white"
+        }
+      ],
+      "voice": "A dividend is cash a company pays you for every share you own.",
+      "caption": "A dividend is cash a company pays you for every share you own."
+    },
+    {
+      "bgWord": "FACE VALUE",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "🏷️",
+          "text": "% of face value",
+          "color": "yellow",
+          "size": "l"
+        },
+        {
+          "type": "pill",
+          "text": "Face value: ₹2, ₹5, ₹10",
+          "color": "white"
+        },
+        {
+          "type": "pill",
+          "text": "Not the share price",
+          "color": "red"
+        }
+      ],
+      "voice": "But companies often quote it as a percent of face value, a small fixed number like 2, 5 or 10 rupees... not the share price.",
+      "caption": "But companies often quote it as a percent of face value, a small fixed number like 2, 5 or 10 rupees... not the share price."
+    },
+    {
+      "bgWord": "62.5%",
+      "blocks": [
+        {
+          "type": "big",
+          "over": "Patanjali Foods",
+          "value": "62.5%",
+          "color": "yellow",
+          "sub": "= ₹1.25 a share",
+          "fontSize": 220
+        },
+        {
+          "type": "pill",
+          "text": "Example, not a tip",
+          "color": "green"
+        }
+      ],
+      "voice": "Real December numbers from NSE. Patanjali Foods paid 1.25 rupees on a 2 rupee face value. That's 62.5%.",
+      "caption": "Real December numbers from NSE. Patanjali Foods paid 1.25 rupees on a 2 rupee face value. That's 62.5%."
+    },
+    {
+      "bgWord": "50%",
+      "blocks": [
+        {
+          "type": "big",
+          "over": "GAIL",
+          "value": "50%",
+          "color": "green",
+          "sub": "= ₹5 a share",
+          "fontSize": 220,
+          "sfx": "ding"
+        },
+        {
+          "type": "pill",
+          "text": "4x the cash",
+          "color": "yellow"
+        }
+      ],
+      "voice": "GAIL paid 5 rupees on a 10 rupee face value. Just 50%... but four times the cash.",
+      "caption": "GAIL paid 5 rupees on a 10 rupee face value. Just 50%... but four times the cash."
+    },
+    {
+      "bgWord": "YIELD",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "🧮",
+          "text": "₹ per share ÷ price",
+          "color": "white",
+          "size": "l"
+        },
+        {
+          "type": "pill",
+          "text": "₹5 ÷ ₹500 = 1%",
+          "color": "green"
+        },
+        {
+          "type": "pill",
+          "text": "Dividend yield",
+          "color": "yellow"
+        }
+      ],
+      "voice": "So check rupees per share, then divide by the price. 5 rupees on a 500 rupee share is 1%.",
+      "caption": "So check rupees per share, then divide by the price. 5 rupees on a 500 rupee share is 1%."
+    },
+    {
+      "bgWord": "CASH",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "📅",
+          "text": "Day 14: bonus & split",
+          "color": "yellow"
+        },
+        {
+          "type": "typing",
+          "text": "CASH",
+          "button": "+ FOLLOW"
+        }
+      ],
+      "voice": "Comment CASH and follow Bazaar Buzz. Day 14: bonus shares and splits.",
+      "caption": "Comment CASH and follow Bazaar Buzz. Day 14: bonus shares and splits."
+    }
+  ]
+}

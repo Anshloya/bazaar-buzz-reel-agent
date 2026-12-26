@@ -13,8 +13,8 @@ The agent makes the next unchecked day. A day is ticked once its Reel is posted.
 - [x] Day 9 — IPO kya hota hai (made 23 Dec: fresh issue vs offer for sale, "65% of your money never reaches the company", Sagar Defence + Supreet examples)
 - [x] Day 10 — IPO mein apply kaise hota hai (ASBA, UPI mandate) (covered by the 17 Dec Reel "How to apply for an IPO"; not made again so the topic isn't repeated)
 - [x] Day 11 — GMP kya hai aur guarantee kyun nahi (made 24 Dec: SEBI 23 Nov 2026 advisory, GMP deals get zero SEBI protection, not an indicator of listing price)
-- [ ] Day 12 — Listing day: kya hota hai
-- [ ] Day 13 — Dividend kya hota hai
+- [x] Day 12 — Listing day: kya hota hai (covered by the 16 Dec Reel on IPO listing-day returns; not made again so the topic isn't repeated)
+- [x] Day 13 — Dividend kya hota hai (made 26 Dec: dividends are quoted as a percent of face value; Patanjali Foods 62.5% = ₹1.25 vs GAIL 50% = ₹5; check rupees per share and yield)
 - [ ] Day 14 — Bonus share aur stock split
 - [ ] Day 15 — P/E ratio simple bhasha mein
 - [ ] Day 16 — Candlestick chart ki basics

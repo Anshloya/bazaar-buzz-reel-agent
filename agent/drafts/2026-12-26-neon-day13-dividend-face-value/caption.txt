@@ -1,0 +1,15 @@
+Wrong number! Your dividend percent hides the cash.
+
+Companies often quote a dividend as a percent of face value, a small fixed number per share, not the share price.
+Real December examples from NSE (examples, not tips): Patanjali Foods paid an interim dividend of ₹1.25 a share on a ₹2 face value (62.5%). GAIL paid ₹5 a share on a ₹10 face value (50%). The smaller percent paid four times the cash.
+The fix: look at rupees per share, then divide by the share price. That's the dividend yield (₹5 on a ₹500 share = 1%).
+
+Comment "CASH" and follow Bazaar Buzz.
+
+Sources: NSE corporate actions, December 2026 (nseindia.com); Angel One, Dividend Per Share (updated 26 Oct 2026); Capitalmind, Quick Note: 9000% Dividend Means Nothing (2014). All read 26 Dec 2026.
+
+🤖 AI-generated explainer.
+
+⚠️ Education only. Not investment advice. Bazaar Buzz is not registered with SEBI. Do your own research.
+
+#dividend #dividendinvesting #facevalue #dividendyield #sharemarket #stockmarketforbeginners #stockmarketindia #sharemarket30days #bazaarbuzz
