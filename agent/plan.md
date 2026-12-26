@@ -11,8 +11,8 @@ The agent makes the next unchecked day. A day is ticked once its Reel is posted.
 - [x] Day 7 — Market cap: large, mid, small cap (covered by the 21 Dec evening news Reel "Nifty vs midcaps": SEBI ranks 1-100 / 101-250 / 251+; not made again so the topic isn't repeated)
 - [x] Day 8 — SEBI kaun hai aur investors ko kaise bachata hai (made 22 Dec: don't email SEBI, complain to the broker first then SCORES; check SEBI's registered list)
 - [x] Day 9 — IPO kya hota hai (made 23 Dec: fresh issue vs offer for sale, "65% of your money never reaches the company", Sagar Defence + Supreet examples)
-- [ ] Day 10 — IPO mein apply kaise hota hai (ASBA, UPI mandate)
-- [ ] Day 11 — GMP kya hai aur guarantee kyun nahi
+- [x] Day 10 — IPO mein apply kaise hota hai (ASBA, UPI mandate) (covered by the 17 Dec Reel "How to apply for an IPO"; not made again so the topic isn't repeated)
+- [x] Day 11 — GMP kya hai aur guarantee kyun nahi (made 24 Dec: SEBI 23 Nov 2026 advisory, GMP deals get zero SEBI protection, not an indicator of listing price)
 - [ ] Day 12 — Listing day: kya hota hai
 - [ ] Day 13 — Dividend kya hota hai
 - [ ] Day 14 — Bonus share aur stock split
@@ -22,7 +22,7 @@ The agent makes the next unchecked day. A day is ticked once its Reel is posted.
 - [ ] Day 18 — RBI kya karta hai
 - [ ] Day 19 — Repo rate aur market pe asar
 - [ ] Day 20 — Inflation (CPI) kya hai
-- [ ] Day 21 — FII vs DII
+- [x] Day 21 — FII vs DII (covered by the 26 Dec evening news Reel: FIIs sold ₹13,805 cr, DIIs bought ₹13,358 cr in the 21-24 Dec week; not made again so the topic isn't repeated)
 - [ ] Day 22 — Budget ka market pe asar
 - [ ] Day 23 — Quarterly results kaise padhein
 - [ ] Day 24 — Mutual fund vs direct stocks

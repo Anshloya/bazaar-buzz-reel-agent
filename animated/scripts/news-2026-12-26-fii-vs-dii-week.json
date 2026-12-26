@@ -1,0 +1,73 @@
+{
+  "style": "pop",
+  "series": "BAZAAR NEWS · 26 DEC",
+  "pad": 3,
+  "music": false,
+  "caption": "Foreigners dumped 13,805 crore rupees, but your Sensex only lost 1.76%. Here's why.\n\nFrom 21 to 24 Dec (a four-day week, Christmas holiday on 25 Dec), the Sensex fell 1,475.20 points, or 1.76%, to 82,179.20. The Nifty 50 fell 1.74% to 25,280.40. It was the sharpest weekly fall in two months.\nForeign institutional investors (FIIs) sold a net ₹13,804.80 crore in the cash market (provisional data). Domestic institutional investors (DIIs) bought a net ₹13,357.78 crore. That covered about 97% of the selling, so the net outflow was only about ₹447 crore.\nThe lesson: every share sold has a buyer. When a headline says foreigners are selling, look for the DII number too.\n\nComment \"DII\" and follow Bazaar Buzz.\n\nSources: HDFC Sky, Sensex falls 1,475 points to 82,179 as FIIs sell ₹13,805 crore in Christmas week (26 Dec 2026); NationPress, Sensex, Nifty post worst week in two months (26 Dec 2026); Marketcalls, Weekly market roundup 26 Dec 2026 (provisional NSE FII/DII cash data). Read 26 Dec 2026.\n\n🤖 AI-generated explainer.",
+  "hashtags": "#fii #dii #sensex #nifty50 #sharemarket #stockmarketnews #stockmarketforbeginners #bazaarnews #bazaarbuzz",
+  "scenes": [
+    {
+      "bgWord": "FII",
+      "blocks": [
+        {"type": "big", "over": "₹13,805 cr sold, yet", "value": "-1.76%", "color": "red", "sub": "Sensex for the week", "fontSize": 200, "sfx": "boom"}
+      ],
+      "voice": "Foreigners dumped 13,805 crore rupees, but your Sensex only lost 1.76%. Here's why.",
+      "caption": "Foreigners dumped 13,805 crore rupees, but your Sensex only lost 1.76%. Here's why."
+    },
+    {
+      "bgWord": "WEEK",
+      "blocks": [
+        {"type": "box", "emoji": "📉", "text": "Worst week in 2 months", "color": "red", "size": "l"},
+        {"type": "pill", "text": "Sensex -1,475 points", "color": "white"}
+      ],
+      "voice": "From 21 to 24 December, the Sensex fell 1,475 points... its worst week in two months.",
+      "caption": "From 21 to 24 December, the Sensex fell 1,475 points... its worst week in two months."
+    },
+    {
+      "bgWord": "SOLD",
+      "blocks": [
+        {"type": "big", "over": "Foreign investors (FII)", "value": "-13,805", "color": "red", "sub": "crore, net sold", "fontSize": 190}
+      ],
+      "voice": "In those four days, foreign institutional investors sold a net 13,805 crore rupees of Indian shares.",
+      "caption": "In those four days, foreign institutional investors sold a net 13,805 crore rupees of Indian shares."
+    },
+    {
+      "bgWord": "BOUGHT",
+      "blocks": [
+        {"type": "big", "over": "Indian institutions (DII)", "value": "+13,358", "color": "green", "sub": "crore, net bought", "fontSize": 190, "sfx": "ding"}
+      ],
+      "voice": "But every share sold needs a buyer. Domestic institutional investors... Indian institutions... bought 13,358 crore rupees.",
+      "caption": "But every share sold needs a buyer. Domestic institutional investors... Indian institutions... bought 13,358 crore rupees."
+    },
+    {
+      "bgWord": "NET",
+      "blocks": [
+        {"type": "pill", "text": "Covered about 97%", "color": "green"},
+        {"type": "big", "over": "Net money out", "value": "₹447 cr", "color": "yellow", "sub": "21 to 24 Dec", "fontSize": 200}
+      ],
+      "voice": "That covered about 97% of the selling. The net money that left was only 447 crore rupees.",
+      "caption": "That covered about 97% of the selling. The net money that left was only 447 crore rupees."
+    },
+    {
+      "bgWord": "BOTH",
+      "blocks": [
+        {"type": "box", "emoji": "👀", "text": "Read both numbers", "color": "yellow", "size": "l"},
+        {"type": "grid", "items": [
+          {"emoji": "🌍", "label": "FII", "sub": "sold"},
+          {"emoji": "🏦", "label": "DII", "sub": "bought"}
+        ]}
+      ],
+      "voice": "So when a headline says foreigners are selling, look for the other number: what Indian institutions bought.",
+      "caption": "So when a headline says foreigners are selling, look for the other number: what Indian institutions bought."
+    },
+    {
+      "bgWord": "DII",
+      "blocks": [
+        {"type": "box", "emoji": "🔁", "text": "Every sale has a buyer", "color": "yellow"},
+        {"type": "typing", "text": "DII", "button": "+ FOLLOW"}
+      ],
+      "voice": "Comment DII if you'll check both sides. Follow Bazaar Buzz to see why your Sensex moves.",
+      "caption": "Comment DII if you'll check both sides. Follow Bazaar Buzz to see why your Sensex moves."
+    }
+  ]
+}
