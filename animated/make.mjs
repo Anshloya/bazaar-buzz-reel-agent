@@ -133,12 +133,30 @@ async function main() {
   }
 
   const script = JSON.parse(fs.readFileSync(scriptPath, 'utf8'));
+  // A script can pick its own Edge voice and speed (the Story style uses a deep narrator).
+  if (script.voiceName && provider === 'edge') env.EDGE_VOICE = script.voiceName;
+  if (script.voiceRate && provider === 'edge') env.EDGE_RATE = script.voiceRate;
   const name = path.basename(scriptPath, '.json');
   const audioDir = path.join(ROOT, 'public', name);
   fs.rmSync(audioDir, {recursive: true, force: true});
   fs.mkdirSync(audioDir, {recursive: true});
   fs.mkdirSync(path.join(ROOT, 'out'), {recursive: true});
   console.log(`voice: ${{mac: 'macOS Rishi (draft)', elevenlabs: 'ElevenLabs', voicebox: `Voicebox (${env.VOICEBOX_PROFILE})`, sarvam: `Sarvam (${env.SARVAM_SPEAKER || 'sunny_hi_reels'})`, edge: `Edge (${env.EDGE_VOICE})`}[provider]}`);
+
+  // Story style: one AI image per scene, made locally with Z-Image Turbo (mflux). Images live in
+  // public/<name>-img/ and are kept between renders, so only missing ones are generated.
+  if (script.style === 'story') {
+    const imgDir = path.join(ROOT, 'public', `${name}-img`);
+    fs.mkdirSync(imgDir, {recursive: true});
+    for (const [i, s] of script.scenes.entries()) {
+      const file = path.join(imgDir, `s${i + 1}.png`);
+      s.image = `${name}-img/s${i + 1}.png`;
+      if (fs.existsSync(file)) continue;
+      console.log(`image ${i + 1}/${script.scenes.length}: generating`);
+      execFileSync(path.join(process.env.HOME, '.local/bin/mflux-generate-z-image-turbo'), ['--prompt', `${s.imagePrompt}, ${script.look || 'cinematic film still, 35mm film grain, dramatic lighting'}`,
+        '--width', '768', '--height', '1344', '--steps', '8', '-q', '8', '--seed', String(script.seed ?? 7 + i), '--output', file], {stdio: 'ignore'});
+    }
+  }
 
   const scenes = [];
   for (const [i, s] of script.scenes.entries()) {
@@ -156,17 +174,17 @@ async function main() {
   }
 
   const propsFile = path.join(audioDir, 'props.json');
-  fs.writeFileSync(propsFile, JSON.stringify({scenes, series: script.series, handle, disclaimer: DISCLAIMER, music: script.music ?? false}));
+  fs.writeFileSync(propsFile, JSON.stringify({scenes, series: script.series, handle, disclaimer: script.disclaimer ?? DISCLAIMER, music: script.music ?? false}));
   const out = path.join(ROOT, 'out', `${name}.mp4`);
   // Remotion's downloaded headless shell crashes on this Mac (missing icudtl.dat), so render with installed Chrome.
-  const composition = {neon: 'Neon', pop: 'Pop'}[script.style] || 'Reel';
+  const composition = {neon: 'Neon', pop: 'Pop', story: 'Story'}[script.style] || 'Reel';
   const r = spawnSync('npx', ['remotion', 'render', 'src/index.jsx', composition, out, `--props=${propsFile}`, '--log=error', '--timeout=120000',
     '--browser-executable=/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'],
     {cwd: ROOT, stdio: 'inherit', env: {...process.env, PATH: `${BREW}:${process.env.PATH}`}});
   if (r.status !== 0) throw new Error('render failed');
 
   fs.writeFileSync(path.join(ROOT, 'out', `${name}-caption.txt`),
-    `${script.caption}\n\n⚠️ ${DISCLAIMER} Do your own research.\n\n${script.hashtags}\n`);
+    `${script.caption}\n\n⚠️ ${script.disclaimer ?? `${DISCLAIMER} Do your own research.`}\n\n${script.hashtags}\n`);
   const secs = scenes.reduce((a, s) => a + s.frames, 0) / FPS;
   console.log(`done: ${out} (${secs.toFixed(0)}s)`);
 }
