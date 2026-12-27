@@ -1,0 +1,56 @@
+{
+  "style": "story",
+  "series": "MONEY STORIES",
+  "music": true,
+  "pad": 6,
+  "voiceName": "en-US-ChristopherNeural",
+  "voiceRate": "+4%",
+  "look": "cinematic film still, late 2000s Hyderabad, cold fluorescent and teal lighting, 35mm film grain, shallow depth of field, photorealistic, no text, no faces",
+  "disclaimer": "True story, retold for education. AI-generated images and voice. Not investment advice.",
+  "caption": "You trusted a ₹7,000 crore lie. Your auditor never checked the bank.\n\nSatyam, 2009: cash that did not exist, a confession on 7 January, and a share that fell from ₹544 to ₹6.30.\nA famous name is not proof. Ask who checked the numbers, and how.\n\nFollow for more true money stories.\n\nSources: Wikipedia, \"Satyam scandal\"; US SEC press release 2011-82 (5 April 2011).",
+  "hashtags": "#moneystories #truestory #satyam #corporatefraud #stockmarket #financehistory #auditing #investorawareness #bazaarbuzz",
+  "scenes": [
+    {
+      "title": "₹7,000 CRORE",
+      "imagePrompt": "an empty bank vault with its heavy steel door wide open, bare metal shelves, a single bulb swinging, dust in the air",
+      "voice": "You trusted a 7,000 crore lie. Your auditor never checked the bank.",
+      "caption": "You trusted a ₹7,000 crore lie. Your auditor never checked the bank."
+    },
+    {
+      "imagePrompt": "a gleaming glass tech campus at dusk in Hyderabad, rows of lit office windows, palm trees, employees as tiny distant silhouettes walking in",
+      "voice": "This was Satyam, a giant Indian IT company. In 2008, its share hit 544 rupees.",
+      "caption": "This was Satyam, a giant Indian IT company. In 2008, its share hit 544 rupees."
+    },
+    {
+      "imagePrompt": "a completely deserted open-plan office at night, long rows of empty desks and empty chairs, computer monitors glowing blue, no people at all, eerie silence",
+      "voice": "But the books were cooked: bank cash that did not exist, and, police said, 13,000 phantom employees.",
+      "caption": "But the books were cooked: bank cash that did not exist, and, police said, 13,000 phantom employees."
+    },
+    {
+      "imagePrompt": "close-up of a hand sliding a sealed envelope across a desk to another hand, stacks of audit files, a desk lamp, office at night",
+      "voice": "Its auditors let Satyam handle its own bank confirmations. For years, nobody outside properly checked the cash.",
+      "caption": "Its auditors let Satyam handle its own bank confirmations. For years, nobody outside properly checked the cash."
+    },
+    {
+      "imagePrompt": "an architectural model of a property development on a boardroom table, the room dark, one chair turned away, rain on the window",
+      "voice": "Then the chairman tried to use Satyam to buy a property company. It failed... and it all unravelled.",
+      "caption": "Then the chairman tried to use Satyam to buy a property company. It failed... and it all unravelled."
+    },
+    {
+      "title": "₹544 → ₹6.30",
+      "imagePrompt": "one huge glowing red downward arrow on a black screen, no numbers, no letters, its red light reflected in a rain puddle on a dark empty street",
+      "voice": "On 7 January 2009, he confessed and resigned. Two days later, the share was 6 rupees 30 paise.",
+      "caption": "On 7 January 2009, he confessed and resigned. Two days later, the share was 6 rupees 30 paise."
+    },
+    {
+      "imagePrompt": "the steps of an old Indian courthouse under a grey sky, a crowd of reporters seen from behind holding cameras, no faces visible",
+      "voice": "In 2015, a Hyderabad court sentenced him and nine others to seven years in prison.",
+      "caption": "In 2015, a Hyderabad court sentenced him and nine others to seven years in prison."
+    },
+    {
+      "imagePrompt": "a magnifying glass lying on an open annual report on a wooden desk, warm lamp light, numbers out of focus, quiet mood",
+      "voice": "So remember... a famous name is not proof. Before you trust any company's numbers, ask who checked them.",
+      "caption": "So remember... a famous name is not proof. Before you trust any company's numbers, ask who checked them."
+    }
+  ]
+}
