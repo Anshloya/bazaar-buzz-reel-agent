@@ -1,0 +1,146 @@
+{
+  "style": "pop",
+  "series": "SHARE MARKET 30 DAYS · DAY 14",
+  "pad": 3,
+  "music": false,
+  "caption": "Bosch holders, that 95% crash on your app was not a loss.\n\nOn 23 December 2026 Bosch did a stock split and a bonus issue together (an example, not a tip).\nSplit: one ₹10 face value share became five ₹2 shares. Bonus 3:1: three extra shares for each of those. So 1 share became 20.\nThe share price is divided by 20 too, so the total value stays the same. Some apps compared the new price with the old one before adjusting, which looked like a 95% fall.\nNext time a stock seems to crash overnight, check for a split or bonus first.\n\nComment \"SPLIT\" and follow Bazaar Buzz.\n\nSources: NSE corporate actions (Bosch: face value split ₹10 to ₹2, Bonus 3:1, record date 23 Dec 2026); Business Today, 27 Nov and 23 Dec 2026; DSIJ, 18 Dec 2026; Angel One, 23 Dec 2026. All read 27 Dec 2026.\n\n🤖 AI-generated explainer.",
+  "hashtags": "#stocksplit #bonusshares #bosch #facevalue #sharemarket #stockmarketforbeginners #stockmarketindia #sharemarket30days #bazaarbuzz",
+  "scenes": [
+    {
+      "bgWord": "CRASH?",
+      "blocks": [
+        {
+          "type": "big",
+          "over": "Bosch on some apps",
+          "value": "-95%",
+          "color": "red",
+          "sub": "not a loss",
+          "fontSize": 220,
+          "sfx": "boom"
+        }
+      ],
+      "voice": "Bosch holders, that 95% crash on your app was not a loss.",
+      "caption": "Bosch holders, that 95% crash on your app was not a loss."
+    },
+    {
+      "bgWord": "20X",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "🔢",
+          "text": "1 share became 20",
+          "color": "yellow",
+          "size": "l"
+        },
+        {
+          "type": "pill",
+          "text": "Record date: 23 Dec",
+          "color": "white"
+        },
+        {
+          "type": "pill",
+          "text": "Example, not a tip",
+          "color": "green"
+        }
+      ],
+      "voice": "On 23 December, Bosch did a split and a bonus together. One old share became 20.",
+      "caption": "On 23 December, Bosch did a split and a bonus together. One old share became 20."
+    },
+    {
+      "bgWord": "SPLIT",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "✂️",
+          "text": "Split: 1 into 5",
+          "color": "white",
+          "size": "l"
+        },
+        {
+          "type": "pill",
+          "text": "Face value ₹10 to ₹2",
+          "color": "yellow"
+        }
+      ],
+      "voice": "First the split. One 10 rupee face value share became five shares of 2 rupees.",
+      "caption": "First the split. One 10 rupee face value share became five shares of 2 rupees."
+    },
+    {
+      "bgWord": "BONUS",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "🎁",
+          "text": "Bonus 3:1",
+          "color": "green",
+          "size": "l"
+        },
+        {
+          "type": "pill",
+          "text": "5 + 15 = 20",
+          "color": "white"
+        }
+      ],
+      "voice": "Then the bonus. Three extra shares for each of those five. Five plus 15... is 20.",
+      "caption": "Then the bonus. Three extra shares for each of those five. Five plus 15... is 20."
+    },
+    {
+      "bgWord": "SAME",
+      "blocks": [
+        {
+          "type": "big",
+          "over": "20 × ₹50",
+          "value": "₹1,000",
+          "color": "green",
+          "sub": "same as before",
+          "fontSize": 200,
+          "sfx": "ding"
+        },
+        {
+          "type": "pill",
+          "text": "Example numbers",
+          "color": "white"
+        }
+      ],
+      "voice": "But the price is divided by 20 too. One share at 1,000 rupees becomes 20 at 50 rupees. Still 1,000.",
+      "caption": "But the price is divided by 20 too. One share at 1,000 rupees becomes 20 at 50 rupees. Still 1,000."
+    },
+    {
+      "bgWord": "APP",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "📱",
+          "text": "Old price vs new price",
+          "color": "white",
+          "size": "m"
+        },
+        {
+          "type": "pill",
+          "text": "Looks like -95%",
+          "color": "red"
+        }
+      ],
+      "voice": "Some apps compared the new price with the old one before adjusting. So it looked like a 95% fall.",
+      "caption": "Some apps compared the new price with the old one before adjusting. So it looked like a 95% fall."
+    },
+    {
+      "bgWord": "SPLIT",
+      "blocks": [
+        {
+          "type": "box",
+          "emoji": "🔍",
+          "text": "Crash? Check first",
+          "color": "yellow"
+        },
+        {
+          "type": "typing",
+          "text": "SPLIT",
+          "button": "+ FOLLOW"
+        }
+      ],
+      "voice": "Next time your app shows a crash, check for a split first. Comment SPLIT and follow Bazaar Buzz.",
+      "caption": "Next time your app shows a crash, check for a split first. Comment SPLIT and follow Bazaar Buzz."
+    }
+  ]
+}

@@ -15,7 +15,7 @@ The agent makes the next unchecked day. A day is ticked once its Reel is posted.
 - [x] Day 11 — GMP kya hai aur guarantee kyun nahi (made 24 Dec: SEBI 23 Nov 2026 advisory, GMP deals get zero SEBI protection, not an indicator of listing price)
 - [x] Day 12 — Listing day: kya hota hai (covered by the 16 Dec Reel on IPO listing-day returns; not made again so the topic isn't repeated)
 - [x] Day 13 — Dividend kya hota hai (made 26 Dec: dividends are quoted as a percent of face value; Patanjali Foods 62.5% = ₹1.25 vs GAIL 50% = ₹5; check rupees per share and yield)
-- [ ] Day 14 — Bonus share aur stock split
+- [x] Day 14 — Bonus share aur stock split (made 27 Dec: Bosch 1:5 split + 3:1 bonus, 1 share became 20; some apps showed a ~95% "crash" before adjusting; value unchanged)
 - [ ] Day 15 — P/E ratio simple bhasha mein
 - [ ] Day 16 — Candlestick chart ki basics
 - [ ] Day 17 — Volume kya batata hai
