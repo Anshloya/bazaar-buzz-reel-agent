@@ -26,3 +26,6 @@ Charles Ponzi's 1920 postal-reply-coupon scheme in Boston: the story behind the 
 
 ## Final check
 - Every number is in a source read this run? YES
+
+status: posted 2026-12-28
+youtube: https://youtube.com/shorts/37vR7rx4INg

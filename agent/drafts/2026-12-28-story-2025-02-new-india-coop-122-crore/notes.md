@@ -26,3 +26,6 @@ Feb 2025: RBI inspectors found ₹122 crore missing from New India Co-operative 
 
 ## Final check
 - Every number is in a source read this run? YES
+
+status: posted 2026-12-28
+youtube: https://youtube.com/shorts/VEi2_ES5x8U

@@ -16,7 +16,7 @@ Researched 28 Dec 2026. Re-check every number in the run, say "alleged" unless a
 and end each with a saver lesson (DICGC insures ₹5 lakh per depositor per bank; spread savings).
 
 - [x] IDFC First Bank ₹590 crore Haryana fraud (Feb 2026) (posted 28 Dec: youtube.com/shorts/pTODY4EX_3I): govt money moved out through shell firms at one Chandigarh branch, caught when a department's balance didn't match; share fell ~20% (₹83.56 → ₹66.85); 4 held. Sources: outlookbusiness.com (IDFC First shares fall 20%), businesstoday.in (four held, 25 Feb 2026)
-- [ ] New India Co-operative Bank ₹122 crore missing from branch safes (Feb 2025): withdrawals capped at ₹25,000, GM arrested, merged into Saraswat Bank Aug 2025. Sources: tribuneindia.com, rbi.org.in press releases 59843 and 60944
+- [x] New India Co-operative Bank ₹122 crore missing from branch safes (Feb 2025) (posted 28 Dec: youtube.com/shorts/VEi2_ES5x8U): withdrawals capped at ₹25,000, GM arrested, merged into Saraswat Bank Aug 2025. Sources: tribuneindia.com, rbi.org.in press releases 59843 and 60944
 - [ ] IndusInd Bank derivatives hole (Mar 2025): ~₹1,600 crore booked wrong for years, share -26% in one day to ₹656.80, CEO resigned, SEBI interim ban for selling early (estimates vary ₹1,572–2,361 cr). Sources: businesstoday.in (11 Mar 2025), Wikipedia "IndusInd Bank"
 - [ ] PMC Bank (Sep 2019): 21,000+ fake accounts hid one builder's (HDIL) loans, 73% of the loan book; 9 lakh+ depositors; withdrawals capped at ₹1,000 at first. Sources: Wikipedia "Punjab & Maharashtra Co-operative Bank", orissapost.com
 - [ ] "Digital arrest" scams (2024–26): fake police on video calls; a senior citizen lost ₹1.6 crore and a bank assistant manager was arrested for opening the mule account (Apr 2026). Lesson: police never arrest anyone on a video call. Sources: asianetnews (CBI busts digital arrest scam), iasgyan.in (cyber-fraud totals; totals disagree, avoid them or cite one)
@@ -32,7 +32,7 @@ and end each with a saver lesson (DICGC insures ₹5 lakh per depositor per bank
 - [x] Satyam, 2009: the ₹7,000 crore cash that never existed (posted 27 Dec evening: youtube.com/shorts/QTYLyjcjmyY)
 - [ ] Tulip mania, 1637: a flower bulb worth a house
 - [ ] The South Sea Bubble, 1720: even Isaac Newton lost money
-- [ ] Charles Ponzi, 1920: where the word "Ponzi" comes from
+- [x] Charles Ponzi, 1920: where the word "Ponzi" comes from (posted 28 Dec: youtube.com/shorts/37vR7rx4INg)
 - [ ] Bernie Madoff, 2008: $65 billion on paper, and the man who warned SEC for years
 - [ ] The 1929 crash: shoeshine boys giving stock tips
 - [ ] Black Monday 1987: the market fell 22.6% in one day
