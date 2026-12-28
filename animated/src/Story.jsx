@@ -99,7 +99,7 @@ export const Story = ({scenes, series, disclaimer, music}) => {
         from += s.frames;
         return seq;
       })}
-      {music && <Audio src={staticFile(music === true ? 'sfx/drone.wav' : `music/${music}`)} loop volume={0.22} />}
+      {music && <Audio src={staticFile(music === true ? 'sfx/tension.wav' : `music/${music}`)} loop volume={0.16} />}
       {series && (
         <div style={{position: 'absolute', top: 150, width: '100%', textAlign: 'center', fontFamily: HEAD, fontSize: 40,
           color: 'rgba(255,255,255,.85)', letterSpacing: '.25em', textShadow: '0 3px 8px #000'}}>{series}</div>

@@ -31,7 +31,8 @@ All paths below are relative to the repo root (the folder that holds this `agent
 ## Steps
 
 1. **Pick the story.**
-   - **Morning run:** the next unticked story in `agent/stories.md`. Read at least two sources
+   - **Morning run:** the next unticked story in `agent/stories.md` (bank scams first: Ansh asked
+     for recent bank scams on 28 Dec, so alternate one bank scam, one other story). Read at least two sources
      for it (Wikipedia plus a major outlet, regulator, court or company page). If a key number
      can't be verified, skip to the next story and note why.
    - **Evening run (after 3:30 PM IST):** search the web for Indian market news from the last
@@ -59,8 +60,9 @@ All paths below are relative to the repo root (the folder that holds this `agent
 
 3. **Write the script** as `animated/scripts/story-<short-slug>.json` (news: `story-YYYY-MM-DD-<slug>`).
    Copy the format of `animated/scripts/story-big-bull-1992.json` exactly:
-   - `"style": "story"`, `"series": "MONEY STORIES"`, `"music": true`, `"pad": 6`,
-     `"voiceName": "en-US-ChristopherNeural"`, `"voiceRate": "+4%"`, a `look` line that sets the
+   - `"style": "story"`, `"series": "MONEY STORIES"`, `"music": true`, `"pad": 4`,
+     `"voiceName": "en-US-AndrewNeural"`, `"voiceRate": "+15%"` (Ansh found the deep slow narrator
+     sleepy on 28 Dec: keep this lively voice and pace; never go back to Christopher), a `look` line that sets the
      era and mood for every image, and the `disclaimer` (keep "AI-generated images and voice").
    - 6–8 scenes. Each scene has `imagePrompt` (one strong cinematic shot: a place, object,
      crowd, silhouette or detail; no text in the image; no real person's face), `voice` and
@@ -68,8 +70,10 @@ All paths below are relative to the repo root (the folder that holds this `agent
    - Story shape: scene 1 = the hook (the most shocking number or moment, not the start of the
      story) → setup (who, when) → the trick or mistake → the peak → the fall/turn → the cost →
      last scene = the one lesson a beginner can use, echoing a word from the hook.
-   - **Length check:** Christopher speaks about 2.5 words per second. Keep the total `voice` words
-     between **105 and 130** (about 45–55 s) and no scene over 26 words.
+   - **Length check:** Andrew at +15% speaks about 2.8 words per second. Keep the total `voice` words
+     between **110 and 140** (about 40–50 s) and no scene over 26 words.
+   - **Write it to grab, not to lecture:** talk to the viewer ("you"), short punchy sentences, a
+     question or twist every 2 scenes, no slow scene-setting.
    - **English only**, plain and vivid, short sentences, "..." for dramatic pauses. In `voice`,
      write money as words ("5,000 crore rupees"); in `caption` the same words, symbols allowed.
      Word counts of `voice` and `caption` must match per scene (they're timed together).
