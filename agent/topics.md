@@ -27,3 +27,4 @@ this list and never reuses the hook formula of any of the last 4 Reels.
 - 2026-12-28 · Bank scams: IDFC First Bank ₹590 crore Haryana fraud (Feb 2026: govt department money at a Chandigarh branch, caught when a closing balance did not match; share ~20% down ₹83.56 → ₹66.85; 4 arrested, alleged shell companies; lesson: read your statements) · The Statistic · "590 crore went missing from one bank branch. You'd never know." (youtube.com/shorts/pTODY4EX_3I; Instagram not connected)
 - 2026-12-28 · Charles Ponzi, 1920 (money story)
 - 2026-12-28 · New India Co-operative Bank ₹122 crore (bank scam)
+- 2026-12-29 · IndusInd Bank share -27% derivatives gap (bank, Hindi)

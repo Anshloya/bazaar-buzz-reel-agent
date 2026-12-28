@@ -23,3 +23,6 @@ Made by Claude in the main chat on 29 Dec (00:30 IST), right after Ansh asked to
 
 ## Final check
 - Every number is in a source read this run? YES
+
+status: posted 2026-12-29
+youtube: https://youtube.com/shorts/rNWTatQ6uLU
