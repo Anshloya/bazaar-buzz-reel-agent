@@ -1,0 +1,51 @@
+{
+  "style": "story",
+  "series": "MONEY STORIES",
+  "music": true,
+  "pad": 4,
+  "voiceName": "en-US-AndrewNeural",
+  "voiceRate": "+15%",
+  "look": "cinematic film still, Boston 1920, sepia and amber tones with deep shadows, 35mm film grain, shallow depth of field, photorealistic, period accurate, no text, no readable words",
+  "disclaimer": "True story, retold for education. AI-generated images and voice. Not investment advice.",
+  "caption": "50% profit in 45 days. Would you invest? Thousands did, and lost. 💸\n\nBoston, 1920. Charles Ponzi said he could buy international postal reply coupons cheap abroad and cash them for more in America. In January he had 18 investors; by July nearly a million dollars a day was coming in. Then the Boston Post asked questions: his plan needed 160 million coupons, and only about 27,000 existed. Early investors were paid with later investors' money. Investors lost about $20 million.\nThe lesson: if the only proof of profit is other people getting paid, walk away.\n\nSources: Wikipedia \"Charles Ponzi\", TIME (Ponzi, top 10 crooked CEOs).",
+  "hashtags": "#moneystories #ponzi #ponzischeme #scam #truestory #history #personalfinance #bazaarbuzz",
+  "scenes": [
+    {
+      "title": "50% IN 45 DAYS",
+      "imagePrompt": "long line of men in 1920s hats and coats queuing on a Boston street outside an office door, holding cash, seen from behind, early morning fog",
+      "voice": "50 percent profit in 45 days. Would you invest? Thousands did, and lost.",
+      "caption": "50 percent profit in 45 days. Would you invest? Thousands did, and lost."
+    },
+    {
+      "imagePrompt": "close-up of a man's hands in a 1920s suit sleeve fanning out small paper postal coupons and stamps on a wooden desk, brass lamp, no face visible",
+      "voice": "Boston, 1920. Charles Ponzi's trick: buy postal coupons cheap abroad, then cash them in America for more.",
+      "caption": "Boston, 1920. Charles Ponzi's trick: buy postal coupons cheap abroad, then cash them in America for more."
+    },
+    {
+      "imagePrompt": "1920s office overflowing with cash, banknotes stuffed in desk drawers and wastebaskets, clerks' arms counting money, warm lamp light, faces not visible",
+      "voice": "In January he had 18 investors. By July, nearly a million dollars was pouring in. Every single day.",
+      "caption": "In January he had 18 investors. By July, nearly a million dollars was pouring in. Every single day."
+    },
+    {
+      "imagePrompt": "grand 1920s mansion at dusk with a vintage luxury automobile parked in the driveway, lit windows, long shadows",
+      "voice": "He bought a mansion. He took control of a bank. And early investors got paid, so everyone talked.",
+      "caption": "He bought a mansion. He took control of a bank. And early investors got paid, so everyone talked."
+    },
+    {
+      "imagePrompt": "1920s newspaper printing press room with spinning blurred rollers, a hand holding a pencil over scribbled maths on a notepad, dramatic light, no readable words",
+      "voice": "Then the Boston Post started asking. His plan needed 160 million coupons. Only about 27,000 existed.",
+      "caption": "Then the Boston Post started asking. His plan needed 160 million coupons. Only about 27,000 existed."
+    },
+    {
+      "title": "$20 MILLION",
+      "imagePrompt": "angry crowd in 1920s clothes pressing against the closed doors of a bank, seen from behind, police officer in period uniform, overcast sky",
+      "voice": "There was no trick. Old investors were paid with new investors' money. When it fell, they lost 20 million dollars.",
+      "caption": "There was no trick. Old investors were paid with new investors' money. When it fell, they lost 20 million dollars."
+    },
+    {
+      "imagePrompt": "modern young person's hands holding a smartphone showing a chat with a money bag emoji, dark room, screen glow, face not visible",
+      "voice": "His name became a word. The lesson? If the only proof of profit is other people getting paid, walk away.",
+      "caption": "His name became a word. The lesson? If the only proof of profit is other people getting paid, walk away."
+    }
+  ]
+}
