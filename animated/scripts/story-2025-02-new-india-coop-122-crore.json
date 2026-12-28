@@ -1,0 +1,51 @@
+{
+  "style": "story",
+  "series": "MONEY STORIES · BANK SCAMS",
+  "music": true,
+  "pad": 4,
+  "voiceName": "en-US-AndrewNeural",
+  "voiceRate": "+15%",
+  "look": "cinematic film still, Mumbai India, moody teal and amber lighting, 35mm film grain, shallow depth of field, photorealistic, no text, no readable words",
+  "disclaimer": "True story, retold for education. Accused are alleged, not convicted. AI-generated images and voice. Not investment advice.",
+  "caption": "₹122 crore went missing from a bank's safes. You'd have lost access overnight. 🏦\n\nFebruary 2025: RBI inspectors found ₹112 crore missing from New India Co-operative Bank's Prabhadevi safe and ₹10 crore from Goregaon. RBI suspended withdrawals and new loans, and removed the board. Police arrested the general manager, and seven people in all by March (allegations, not proven in court). In August 2025 the bank was merged into Saraswat Bank.\nThe lesson: deposit insurance covers ₹5 lakh per depositor per bank. Got more than that? Spread it across banks.\n\nNext: a 1920 scheme that gave a scam its name.\n\nSources: The Tribune / PTI (16 Feb 2025), Wikipedia \"New India Cooperative Bank\".",
+  "hashtags": "#moneystories #bankscam #newindiabank #cooperativebank #bankfraud #truestory #personalfinance #bazaarbuzz",
+  "scenes": [
+    {
+      "title": "₹122 CRORE",
+      "imagePrompt": "heavy steel bank safe door standing open in a dim basement vault, empty metal shelves inside, a single bare bulb, dust in the light",
+      "voice": "122 crore went missing from a bank's safes. You'd have lost access overnight.",
+      "caption": "₹122 crore went missing from a bank's safes. You'd have lost access overnight."
+    },
+    {
+      "imagePrompt": "gloved hands of an inspector holding a clipboard and torch inside a bank strongroom, rows of steel lockers, cold light, tense mood, no face visible",
+      "voice": "February 2025, Mumbai. RBI inspectors check the safes at New India Co-operative Bank.",
+      "caption": "February 2025, Mumbai. RBI inspectors check the safes at New India Co-operative Bank."
+    },
+    {
+      "imagePrompt": "empty cash trays and loose rubber bands on a steel table inside a bank vault, one torn currency band on the floor, dramatic side light",
+      "voice": "112 crore is missing from one office. 10 crore from another. Police say it went out bit by bit, over years.",
+      "caption": "112 crore is missing from one office. 10 crore from another. Police say it went out bit by bit, over years."
+    },
+    {
+      "title": "FROZEN",
+      "imagePrompt": "worried crowd of Indian depositors seen from behind standing outside a closed bank with its metal shutter pulled down, morning street in Mumbai, faces not visible",
+      "voice": "Overnight, RBI froze the bank. No withdrawals. No new loans. Over a lakh depositors, locked out of their own money.",
+      "caption": "Overnight, RBI froze the bank. No withdrawals. No new loans. Over a lakh depositors, locked out of their own money."
+    },
+    {
+      "imagePrompt": "police vehicle with flashing lights outside a Mumbai office building at night, silhouettes of officers at the entrance, wet road reflections",
+      "voice": "Police arrested the bank's own general manager. Then six more people. It's all still an allegation in court.",
+      "caption": "Police arrested the bank's own general manager. Then six more people. It's all still an allegation in court."
+    },
+    {
+      "imagePrompt": "workers on a ladder removing a large plain blank white signboard with no letters from an old building at dusk, seen from below, city street",
+      "voice": "By August 2025, the bank itself was gone. Merged into Saraswat Bank.",
+      "caption": "By August 2025, the bank itself was gone. Merged into Saraswat Bank."
+    },
+    {
+      "imagePrompt": "young Indian person's hands splitting a stack of passbooks into three piles on a wooden table, warm evening light at home, face not visible",
+      "voice": "The lesson? Deposit insurance covers only 5 lakh per bank. Got more? Split it across banks.",
+      "caption": "The lesson? Deposit insurance covers only 5 lakh per bank. Got more? Split it across banks."
+    }
+  ]
+}
