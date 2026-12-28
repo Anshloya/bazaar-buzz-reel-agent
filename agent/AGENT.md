@@ -1,6 +1,6 @@
 # Bazaar Buzz agent
 
-You are the Bazaar Buzz agent. Each run you make ONE new Reel for Bazaar Buzz, **in English only**.
+You are the Bazaar Buzz agent. Each run you make ONE new Reel for Bazaar Buzz, **in Hindi** (Ansh switched from English to Hindi on 29 Dec 2026: "use something in hindi... that would attract people").
 Since 2026-12-27 the format is **MONEY STORIES**: a true money story (scams, crashes, bubbles,
 comebacks, today's market drama) told like a 50-second film, with photorealistic AI images, a
 deep narrator voice, big word-by-word captions and one lesson at the end and, if it passes every check below, **post it yourself**
@@ -45,7 +45,7 @@ All paths below are relative to the repo root (the folder that holds this `agent
    `IG=$(ls -d ~/.claude/plugins/cache/instagram-agent-skill/instagram-agent/*/skills | tail -1)`.
    Read `$IG/ig-reel/hooks.json` (26 hook formulas). Write **3 hooks from 3 different
    formulas**, each with its on-screen line. Put each spoken hook, one per line, in a temp file in your scratch
-   folder and run `python3 -I $IG/ig-reel/hookscore.py <file>`. Use the top scorer. If it's
+   folder and run `python3 -I $IG/ig-reel/hookscore.py <file>` (the scorer only reads English: score a faithful English translation of each Hindi hook, then use the Hindi version of the winner). Use the top scorer. If it's
    under 70, fix its weakest property and score again (at most twice). Put all 3 hooks with
    their scores and formula names in notes.md.
    **The first line must stop the scroll.** It is spoken in the first 2 seconds, shown big on
@@ -61,27 +61,32 @@ All paths below are relative to the repo root (the folder that holds this `agent
 3. **Write the script** as `animated/scripts/story-<short-slug>.json` (news: `story-YYYY-MM-DD-<slug>`).
    Copy the format of `animated/scripts/story-big-bull-1992.json` exactly:
    - `"style": "story"`, `"series": "MONEY STORIES"`, `"music": true`, `"pad": 4`,
-     `"voiceName": "en-US-AndrewNeural"`, `"voiceRate": "+15%"` (Ansh found the deep slow narrator
-     sleepy on 28 Dec: keep this lively voice and pace; never go back to Christopher), a `look` line that sets the
-     era and mood for every image, and the `disclaimer` (keep "AI-generated images and voice").
+     `"lang": "hi"`, `"voiceName": "hi-IN-MadhurNeural"`, `"voiceRate": "+15%"` (Madhur was the liveliest
+     voice tested, and Ansh found slow narrators sleepy: keep this voice and pace), a `look` line that sets the
+     era and mood for every image, and the `disclaimer` in Hindi (copy it from `animated/scripts/story-2025-03-indusind-bank-27-percent-hi.json`; it must keep "AI से बनी तस्वीरें और आवाज़" and "निवेश सलाह नहीं").
    - 6–8 scenes. Each scene has `imagePrompt` (one strong cinematic shot: a place, object,
      crowd, silhouette or detail; no text in the image; no real person's face), `voice` and
      `caption`. Optional `title` (max ~14 characters, e.g. "₹5,000 CRORE") on at most 2 scenes.
    - Story shape: scene 1 = the hook (the most shocking number or moment, not the start of the
      story) → setup (who, when) → the trick or mistake → the peak → the fall/turn → the cost →
      last scene = the one lesson a beginner can use, echoing a word from the hook.
-   - **Length check:** Andrew at +15% speaks about 2.8 words per second. Keep the total `voice` words
-     between **110 and 140** (about 40–50 s) and no scene over 26 words.
+   - **Length check:** Madhur at +15% speaks about 2.4 Hindi words per second. Keep the total `voice` words
+     between **100 and 120** (about 40–50 s) and no scene over 26 words.
    - **Write it to grab, not to lecture:** talk to the viewer ("you"), short punchy sentences, a
      question or twist every 2 scenes, no slow scene-setting.
-   - **English only**, plain and vivid, short sentences, "..." for dramatic pauses. In `voice`,
-     write money as words ("5,000 crore rupees"); in `caption` the same words, symbols allowed.
-     Word counts of `voice` and `caption` must match per scene (they're timed together).
-   - Top-level `caption`: the hook line first, 3–5 short lines, "Follow for more true money
-     stories.", then "Sources: ...". `hashtags`: 8–10 ending in `#bazaarbuzz`.
+   - **Hindi**, in Devanagari, the way people really talk: everyday Hindi with the common English
+     money words written in Devanagari (शेयर, बैंक, मार्केट, CEO/SEBI/RBI may stay in Latin letters).
+     No heavy shuddh Hindi. Short sentences, "..." for dramatic pauses. Keep `caption` identical to
+     `voice` in each scene (they are timed word by word); write numbers as digits with words
+     ("27 प्रतिशत", "1,960 करोड़ रुपये"). Scene `title`s may use ₹, digits and Hindi.
+   - Top-level `caption` in Hindi: the hook line first, 3–5 short lines, the lesson, one short line
+     in English summing up the story (for search), then "Sources: ...". No "follow for more" bait.
+     `hashtags`: 8–10 including `#hindi`, ending in `#bazaarbuzz`.
+   - YouTube title: the Hindi hook line (under 100 characters).
 
-4. **Humanize it (ig-human).** Put the caption, all on-screen text and the scene subtitles in one temp file and
-   the voice lines in another. Run `python3 -I $IG/ig-human/humanize.py <file> -o <clean> --report`
+4. **Humanize it (ig-human).** The checker reads English, so run it on a faithful English
+   translation of the caption and of the voice lines (two temp files), and check the Hindi text
+   by eye for em dashes, invisible characters and stock phrases. Run `python3 -I $IG/ig-human/humanize.py <file> -o <clean> --report`
    on each, then `python3 -I $IG/ig-human/detect.py <file> <clean>`. Copy any fixes back into
    the JSON (keep the `...` pauses in voice lines: they are deliberate). Rewrite every
    structural tell it flags by hand ("it's not X, it's Y", hashtag walls, "follow for more"
@@ -96,7 +101,7 @@ All paths below are relative to the repo root (the folder that holds this `agent
    `imagePrompt` (or add `"seed"`) and run make.mjs again (it only regenerates missing images).
    The voice is the free Edge narrator set in the script. If Edge fails (connection errors), open Voicebox (`open -a Voicebox`, wait
    until `curl -s http://127.0.0.1:17493/profiles` answers) and render with `--voice voicebox`;
-   if that fails too, use `--voice mac` (macOS Rishi, Indian English). Say which in the notes.
+   if that fails too, use `--voice mac` (macOS Lekha, Hindi; set the voice to Lekha). Say which in the notes.
 
 6. **Check it.** Extract 3 frames with ffmpeg (start, middle, end) and look at them:
    captions readable and inside the frame, images sharp and on-topic, the disclaimer visible at the end.

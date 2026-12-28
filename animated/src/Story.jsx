@@ -1,6 +1,10 @@
 import React from 'react';
 import {AbsoluteFill, Audio, Easing, Img, Sequence, interpolate, staticFile, useCurrentFrame} from 'remotion';
-import {HEAD} from './theme.js';
+import {HEAD as ANTON, DEVA} from './theme.js';
+
+// Latin letters in Anton, Hindi letters fall back to Khand.
+const HEAD = `${ANTON}, ${DEVA}`;
+const isHindi = (t) => /[\u0900-\u097F]/.test(t || '');
 
 // "Story" style: a cinematic true story. Each scene is one full-screen AI image with a slow camera
 // move, crossfading into the next, a dark film grade, and big word-by-word captions in the middle.
@@ -40,7 +44,7 @@ const Captions = ({text, f, voiceFrames}) => {
   const pop = interpolate((f - 2) % per, [0, 4], [0.85, 1], clamp);
   return (
     <div style={{position: 'absolute', top: 1180, left: 70, right: 70, display: 'flex', justifyContent: 'center', flexWrap: 'wrap',
-      gap: '0 26px', fontFamily: HEAD, fontSize: 104, lineHeight: 1.08, textTransform: 'uppercase', textAlign: 'center'}}>
+      gap: '0 26px', fontFamily: HEAD, fontSize: isHindi(text) ? 124 : 104, lineHeight: isHindi(text) ? 1.3 : 1.08, fontWeight: isHindi(text) ? 700 : 400, textTransform: 'uppercase', textAlign: 'center'}}>
       {words.slice(chunk, chunk + size).map((w, k) => {
         const on = chunk + k === active;
         return <span key={chunk + k} style={{display: 'inline-block', color: on ? GOLD : '#fff',
@@ -76,7 +80,7 @@ const Scene = ({scene, i, isLast, disclaimer, end}) => {
       {i > 0 && <Audio src={staticFile('sfx/whoosh.wav')} volume={0.25} />}
       {scene.caption && showText && <Captions text={scene.caption} f={f} voiceFrames={scene.voiceFrames} />}
       {isLast && disclaimer && (
-        <div style={{position: 'absolute', bottom: 150, left: 90, right: 90, textAlign: 'center', fontFamily: 'Helvetica, Arial',
+        <div style={{position: 'absolute', bottom: 150, left: 90, right: 90, textAlign: 'center', fontFamily: `Helvetica, Arial, ${DEVA}`,
           fontSize: 30, color: 'rgba(255,255,255,.8)', textShadow: '0 2px 6px #000'}}>{disclaimer}</div>
       )}
     </AbsoluteFill>

@@ -47,8 +47,18 @@ async function elevenlabs(env, text, prev, next, dest) {
 // Microsoft Edge neural voices through the free edge-tts tool (installed in .venv). hi-IN-MadhurNeural is male.
 function edge(env, text, dest) {
   const mp3 = dest.replace(/\.wav$/, '.mp3');
-  execFileSync(path.join(ROOT, '.venv', 'bin', 'edge-tts'), ['--voice', env.EDGE_VOICE, `--rate=${env.EDGE_RATE || '+12%'}`,
-    '--text', text, '--write-media', mp3]);
+  // The free service sometimes closes the connection on a line and then reads it fine a moment later: retry.
+  for (let attempt = 1; ; attempt++) {
+    try {
+      execFileSync(path.join(ROOT, '.venv', 'bin', 'edge-tts'), ['--voice', env.EDGE_VOICE, `--rate=${env.EDGE_RATE || '+12%'}`,
+        '--text', text, '--write-media', mp3], {stdio: ['ignore', 'ignore', 'pipe']});
+      break;
+    } catch (e) {
+      if (attempt >= 6) throw e;
+      console.log(`edge-tts failed (attempt ${attempt}), retrying`);
+      execFileSync('sleep', [String(2 * attempt)]);
+    }
+  }
   // Edge pads each line with silence; trim both ends so cuts stay snappy.
   const trim = 'silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse';
   execFileSync(`${BREW}/ffmpeg`, ['-v', 'error', '-y', '-i', mp3, '-af', `${trim},loudnorm=I=-16:TP=-1.5:LRA=8`, '-ar', '44100', dest]);
@@ -111,9 +121,9 @@ async function voicebox(env, profileId, text, dest) {
 const VOICE_POLISH = 'highpass=f=70,afftdn=nr=10:nf=-50:tn=1,acompressor=threshold=-18dB:ratio=2.5:attack=6:release=120,'
   + 'loudnorm=I=-16:TP=-1.5:LRA=8';
 
-function mac(text, dest) {
+function mac(text, dest, voice = 'Rishi') {
   const aiff = dest.replace(/\.wav$/, '.aiff');
-  execFileSync('say', ['-v', 'Rishi', '-r', '175', '-o', aiff, text]);
+  execFileSync('say', ['-v', voice, '-r', '175', '-o', aiff, text]);
   execFileSync(`${BREW}/ffmpeg`, ['-v', 'error', '-y', '-i', aiff, '-ar', '44100', dest]);
   fs.rmSync(aiff);
 }
@@ -134,6 +144,7 @@ async function main() {
 
   const script = JSON.parse(fs.readFileSync(scriptPath, 'utf8'));
   // A script can pick its own Edge voice and speed (the Story style uses a deep narrator).
+  if (script.lang) env.VOICEBOX_LANGUAGE = script.lang; // Hindi scripts read in Hindi on the Voicebox fallback too
   if (script.voiceName && provider === 'edge') env.EDGE_VOICE = script.voiceName;
   if (script.voiceRate && provider === 'edge') env.EDGE_RATE = script.voiceRate;
   const name = path.basename(scriptPath, '.json');
@@ -162,7 +173,7 @@ async function main() {
   for (const [i, s] of script.scenes.entries()) {
     const ext = provider === 'elevenlabs' ? 'mp3' : 'wav';
     const file = path.join(audioDir, `s${i + 1}.${ext}`);
-    if (provider === 'mac') mac(s.voice, file);
+    if (provider === 'mac') mac(s.voice, file, script.lang === 'hi' ? 'Lekha' : 'Rishi');
     else if (provider === 'sarvam') await sarvam(env, s.voice, file);
     else if (provider === 'edge') edge(env, s.voice, file);
     else if (provider === 'voicebox') await voicebox(env, profileId, s.voice, file);

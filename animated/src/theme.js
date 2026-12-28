@@ -1,8 +1,11 @@
 import {loadFont as loadAnton} from '@remotion/google-fonts/Anton';
 import {loadFont as loadCaveat} from '@remotion/google-fonts/Caveat';
 import {loadFont as loadPoppins} from '@remotion/google-fonts/Poppins';
+import {loadFont as loadKhand} from '@remotion/google-fonts/Khand';
 
 export const HEAD = loadAnton('normal', {weights: ['400'], subsets: ['latin']}).fontFamily;
+// Hindi (Devanagari) text falls back to Khand: bold and condensed like Anton.
+export const DEVA = loadKhand('normal', {weights: ['600', '700'], subsets: ['devanagari', 'latin']}).fontFamily;
 export const HAND = loadCaveat('normal', {weights: ['700'], subsets: ['latin']}).fontFamily;
 export const BODY = loadPoppins('normal', {weights: ['500', '700', '800'], subsets: ['latin']}).fontFamily;
 

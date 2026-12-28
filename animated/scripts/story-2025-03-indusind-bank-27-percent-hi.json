@@ -1,0 +1,52 @@
+{
+  "style": "story",
+  "lang": "hi",
+  "series": "MONEY STORIES · BANK",
+  "music": true,
+  "pad": 4,
+  "voiceName": "hi-IN-MadhurNeural",
+  "voiceRate": "+15%",
+  "look": "cinematic film still, modern Mumbai India, moody teal and amber lighting, 35mm film grain, shallow depth of field, photorealistic, no text, no readable words",
+  "disclaimer": "सच्ची कहानी, सिर्फ़ शिक्षा के लिए। आरोप अभी साबित नहीं हुए हैं। AI से बनी तस्वीरें और आवाज़। निवेश सलाह नहीं।",
+  "caption": "एक बैंक का शेयर एक दिन में 27% गिरा। आपका एक-चौथाई पैसा, रातों-रात गायब। 📉\n\nमार्च 2025: IndusInd Bank ने बताया कि उसके डेरिवेटिव्स के हिसाब में गड़बड़ है। अगले ही दिन शेयर 27% से ज़्यादा टूटा। बाहरी ऑडिट (Grant Thornton) ने असर लगभग ₹1,960 करोड़ आँका। CEO और डिप्टी CEO ने इस्तीफ़ा दिया। मई 2025 में SEBI ने अंतरिम आदेश में पाँच अफसरों पर आरोप लगाया कि उन्होंने बुरी खबर से पहले शेयर बेचे (आरोप, फैसला नहीं)।\nसबक: बड़ा नाम मतलब सुरक्षित शेयर नहीं। सारा पैसा कभी एक शेयर में मत लगाइए।\n\nIndusInd Bank's share fell 27% in a day in March 2025 after a derivatives accounting gap. Story in Hindi.\n\nSources: Wikipedia \"IndusInd Bank\", Business Today (28 May 2025, SEBI interim order).",
+  "hashtags": "#moneystories #indusindbank #sharemarket #stockmarket #hindi #sebi #truestory #bazaarbuzz",
+  "scenes": [
+    {
+      "title": "-27%",
+      "imagePrompt": "trading screen glowing deep red with a steep falling candlestick chart, reflection in the glasses of an investor seen from the side, dark room, tense mood",
+      "voice": "एक बैंक का शेयर एक दिन में 27 प्रतिशत गिरा। आपका एक-चौथाई पैसा, रातों-रात गायब।",
+      "caption": "एक बैंक का शेयर एक दिन में 27 प्रतिशत गिरा। आपका एक-चौथाई पैसा, रातों-रात गायब।"
+    },
+    {
+      "imagePrompt": "glass corporate bank headquarters tower in Mumbai at dawn, seen from street level, no logos, no readable signs",
+      "voice": "मार्च 2025. इंडसइंड बैंक, भारत के बड़े प्राइवेट बैंकों में से एक।",
+      "caption": "मार्च 2025. इंडसइंड बैंक, भारत के बड़े प्राइवेट बैंकों में से एक।"
+    },
+    {
+      "imagePrompt": "close-up of hands flipping through thick financial ledgers and printed spreadsheets under a desk lamp, red pen marks, late night office",
+      "voice": "बैंक ने खुद बताया: डेरिवेटिव्स के हिसाब में गड़बड़ है। सालों से आंकड़े गलत दर्ज हो रहे थे।",
+      "caption": "बैंक ने खुद बताया: डेरिवेटिव्स के हिसाब में गड़बड़ है। सालों से आंकड़े गलत दर्ज हो रहे थे।"
+    },
+    {
+      "imagePrompt": "Indian investor's hands gripping a smartphone showing a red falling stock chart, crowded Mumbai local train in background blurred, face not visible",
+      "voice": "अगले ही दिन, शेयर 27 प्रतिशत से ज़्यादा टूट गया। निवेशक सदमे में थे।",
+      "caption": "अगले ही दिन, शेयर 27 प्रतिशत से ज़्यादा टूट गया। निवेशक सदमे में थे।"
+    },
+    {
+      "title": "₹1,960 करोड़",
+      "imagePrompt": "empty executive office at dusk, leather chair pushed back from a large desk, a single envelope on the desk, city lights through the window, no person",
+      "voice": "बाहरी ऑडिट में असर निकला, लगभग 1,960 करोड़ रुपये। CEO और डिप्टी CEO ने इस्तीफ़ा दे दिया।",
+      "caption": "बाहरी ऑडिट में असर निकला, लगभग 1,960 करोड़ रुपये। CEO और डिप्टी CEO ने इस्तीफ़ा दे दिया।"
+    },
+    {
+      "imagePrompt": "official government building in Mumbai at night with stone columns, a stack of sealed legal files on a table in the foreground, dramatic light",
+      "voice": "फिर SEBI का आरोप: पाँच बड़े अफसरों ने बुरी खबर से पहले अपने शेयर बेच दिए। ये अभी अंतरिम आदेश है, फैसला नहीं।",
+      "caption": "फिर SEBI का आरोप: पाँच बड़े अफसरों ने बुरी खबर से पहले अपने शेयर बेच दिए। ये अभी अंतरिम आदेश है, फैसला नहीं।"
+    },
+    {
+      "imagePrompt": "young Indian person's hands spreading coins into several small separate piles on a wooden table, warm evening light at home, face not visible",
+      "voice": "सबक? बड़ा नाम मतलब सुरक्षित शेयर नहीं। सारा पैसा कभी एक शेयर में मत लगाइए।",
+      "caption": "सबक? बड़ा नाम मतलब सुरक्षित शेयर नहीं। सारा पैसा कभी एक शेयर में मत लगाइए।"
+    }
+  ]
+}
