@@ -1,0 +1,51 @@
+{
+  "style": "story",
+  "series": "MONEY STORIES · BANK SCAMS",
+  "music": true,
+  "pad": 4,
+  "voiceName": "en-US-AndrewNeural",
+  "voiceRate": "+15%",
+  "look": "cinematic film still, modern India 2026, moody teal and amber lighting, 35mm film grain, shallow depth of field, photorealistic, no text, no readable words",
+  "disclaimer": "True story, retold for education. Accused are alleged, not convicted. AI-generated images and voice. Not investment advice.",
+  "caption": "₹590 crore went missing from one bank branch. You'd never know. 🏦\n\nFebruary 2026: Haryana government money at an IDFC First Bank branch in Chandigarh. Caught only because a closing balance didn't match. The share fell about 20% in a day, and four people were arrested (allegations, not proven in court).\nThe lesson: read your own statements. Mismatches are how frauds get caught.\n\nNext week: another bank that froze its customers' money.\n\nSources: Outlook Business (23 Feb 2026), Business Today (25 Feb 2026).",
+  "hashtags": "#moneystories #bankscam #idfcfirstbank #bankfraud #truestory #stockmarket #personalfinance #bazaarbuzz",
+  "scenes": [
+    {
+      "title": "₹590 CRORE",
+      "imagePrompt": "dimly lit empty modern Indian bank branch at night, rows of teller counters, a single desk lamp left on, open bank vault door in the background",
+      "voice": "590 crore went missing from one bank branch. You'd never know.",
+      "caption": "₹590 crore went missing from one bank branch. You'd never know."
+    },
+    {
+      "imagePrompt": "stack of government files tied with red string on a desk in an Indian government office, ceiling fan, afternoon light through blinds",
+      "voice": "February 2026. Haryana government departments kept their money at an IDFC First Bank branch in Chandigarh.",
+      "caption": "February 2026. Haryana government departments kept their money at an IDFC First Bank branch in Chandigarh."
+    },
+    {
+      "imagePrompt": "close-up of a hand holding a printed bank statement next to a calculator, one line circled in red pen, harsh desk lamp, tense mood",
+      "voice": "Then one department asked to close its account... and the balance didn't match. Then another. And another.",
+      "caption": "Then one department asked to close its account... and the balance didn't match. Then another. And another."
+    },
+    {
+      "imagePrompt": "close-up of a man's hands only on a keyboard at night, glowing monitor with blurred spreadsheet rows, a rubber stamp and blank company letterheads on the desk, no face, no person visible above the wrists",
+      "voice": "Police say a former bank manager set up shell companies... and quietly routed government money through them.",
+      "caption": "Police say a former bank manager set up shell companies... and quietly routed government money through them."
+    },
+    {
+      "title": "-20%",
+      "imagePrompt": "close-up of a trading screen glowing deep red with falling candlestick chart lines, reflection on a worried investor's glasses seen from the side, dark room",
+      "voice": "When the bank told the stock exchange, its share crashed about 20 percent. From 83 rupees to under 67, in a single morning.",
+      "caption": "When the bank told the stock exchange, its share crashed about 20 percent. From 83 rupees to under 67, in a single morning."
+    },
+    {
+      "imagePrompt": "police jeep with flashing lights parked outside a glass office building at dusk in an Indian city, silhouettes of officers walking in, rain on the road",
+      "voice": "Four people were arrested, two of them ex-bank staff. Haryana pulled its government business from the bank. The case is still an allegation.",
+      "caption": "Four people were arrested, two of them ex-bank staff. Haryana pulled its government business from the bank. The case is still an allegation."
+    },
+    {
+      "imagePrompt": "young Indian person's hands holding a smartphone showing a banking app with a list of transactions, cozy evening light at home, face not visible",
+      "voice": "The lesson? This fraud was caught by someone checking a balance. Read your statements every month. Mismatches are how you'd know.",
+      "caption": "The lesson? This fraud was caught by someone checking a balance. Read your statements every month. Mismatches are how you'd know."
+    }
+  ]
+}
