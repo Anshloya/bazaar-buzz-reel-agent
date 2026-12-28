@@ -9,7 +9,7 @@ outlet, a regulator or the company itself). If a key number can't be verified, p
 Real people: never show their face. Use silhouettes, hands, objects, places, crowds instead,
 and never put words in their mouth they didn't say.
 
-- [ ] The Big Bull, 1992: fake bank receipts, ₹200 → ₹9,000 share, ₹5,000 crore. **Already made and checked on 27 Dec, not posted yet** (hook 78.7, facts from Wikipedia's "Harshad Mehta" and "1992 Indian stock market scam"): the next morning run files `output/story-big-bull-1992.mp4` + its caption as its draft and posts it instead of making a new one
+- [x] The Big Bull, 1992: fake bank receipts, ACC ₹200 → ₹9,000, Sensex 4,467 → 2,529 (posted 28 Dec morning after a re-check: youtube.com/shorts/OzZyZrmjSQA)
 - [ ] Ketan Parekh, 2001: the "Pied Piper" and the K-10 stocks (skipped 27 Dec: only Wikipedia readable, and it contradicts itself on the conviction; "Pied Piper" not in it; retry with ET/India Today/SEBI order)
 - [x] Satyam, 2009: the ₹7,000 crore cash that never existed (posted 27 Dec evening: youtube.com/shorts/QTYLyjcjmyY)
 - [ ] Tulip mania, 1637: a flower bulb worth a house

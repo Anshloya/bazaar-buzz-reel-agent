@@ -47,5 +47,6 @@ This formula wasn't used by any of the last 4 Reels (Cost Confession, The Callou
 - Frames and all images checked: no real person's face, nothing cut off, captions readable, disclaimer visible? YES (8 frames across all scenes checked. The s3 receipt has a tiny blurred header that isn't readable. The s4 brokers are generic AI faces, not real people).
 - Topic not in agent/topics.md? YES (Satyam is the only Money Story posted. The Big Bull was made on 27 Dec but never posted or logged).
 
-status: approved (auto)
+status: posted 2026-12-28
 instagram: not connected (video in output/ for manual posting)
+youtube: https://youtube.com/shorts/OzZyZrmjSQA
