@@ -15,7 +15,7 @@ and never put words in their mouth they didn't say.
 Researched 28 Dec 2026. Re-check every number in the run, say "alleged" unless a court has ruled,
 and end each with a saver lesson (DICGC insures ₹5 lakh per depositor per bank; spread savings).
 
-- [ ] IDFC First Bank ₹590 crore Haryana fraud (Feb 2026): govt money moved out through shell firms at one Chandigarh branch, caught when a department's balance didn't match; share fell ~20% (₹83.56 → ₹66.85); 4 held. Sources: outlookbusiness.com (IDFC First shares fall 20%), businesstoday.in (four held, 25 Feb 2026)
+- [x] IDFC First Bank ₹590 crore Haryana fraud (Feb 2026) (posted 28 Dec: youtube.com/shorts/pTODY4EX_3I): govt money moved out through shell firms at one Chandigarh branch, caught when a department's balance didn't match; share fell ~20% (₹83.56 → ₹66.85); 4 held. Sources: outlookbusiness.com (IDFC First shares fall 20%), businesstoday.in (four held, 25 Feb 2026)
 - [ ] New India Co-operative Bank ₹122 crore missing from branch safes (Feb 2025): withdrawals capped at ₹25,000, GM arrested, merged into Saraswat Bank Aug 2025. Sources: tribuneindia.com, rbi.org.in press releases 59843 and 60944
 - [ ] IndusInd Bank derivatives hole (Mar 2025): ~₹1,600 crore booked wrong for years, share -26% in one day to ₹656.80, CEO resigned, SEBI interim ban for selling early (estimates vary ₹1,572–2,361 cr). Sources: businesstoday.in (11 Mar 2025), Wikipedia "IndusInd Bank"
 - [ ] PMC Bank (Sep 2019): 21,000+ fake accounts hid one builder's (HDIL) loans, 73% of the loan book; 9 lakh+ depositors; withdrawals capped at ₹1,000 at first. Sources: Wikipedia "Punjab & Maharashtra Co-operative Bank", orissapost.com

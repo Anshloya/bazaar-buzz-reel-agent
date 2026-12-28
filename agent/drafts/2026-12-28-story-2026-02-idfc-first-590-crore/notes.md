@@ -33,5 +33,6 @@ IDFC First Bank, Feb 2026: about ₹590 crore of Haryana government department m
 - Frames and images checked, no real person's face, captions readable, disclaimer visible? YES
 - Topic not in topics.md? YES
 
-status: approved (auto)
+status: posted 2026-12-28
 instagram: not connected (video in output/ for manual posting)
+youtube: https://youtube.com/shorts/pTODY4EX_3I
