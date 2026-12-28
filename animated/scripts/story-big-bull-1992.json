@@ -7,19 +7,19 @@
   "voiceRate": "+4%",
   "look": "cinematic film still, 1990s Bombay, moody tungsten and teal lighting, 35mm film grain, shallow depth of field, photorealistic, no text",
   "disclaimer": "True story, retold for education. AI-generated images and voice. Not investment advice.",
-  "caption": "This share went from ₹200 to ₹9,000 in 90 days. Then you lost it all. 🐂\n\nThe 1992 \"Big Bull\" scam: fake bank receipts, about ₹5,000 crore, and a crash from 4,500 to 2,500.\nNext time a share doubles overnight, ask where the money came from.\n\nFollow for more true money stories.\n\nSources: Wikipedia, \"1992 Indian stock market scam\" and \"Harshad Mehta\".",
+  "caption": "Your share hits ₹9,000 from ₹200. Then banks lose ₹4,000 crore.\n\n1991: ACC went from ₹200 to nearly ₹9,000 in three months.\nBanks paid for it against bank receipts, many of them fake.\nBy August 1992 the Sensex had fallen from 4,467 to 2,529.\nWhen a share doubles overnight, ask where the money came from.\n\nA new true money story every day on @bazaaar.buzz.\n\nSources: Wikipedia, \"1992 Indian stock market scam\" and \"Harshad Mehta\"; Business Today, \"1992: The Securities Scam\"; The Tribune, \"Harshad Mehta: The Big Bull of Dalal Street\" (31 Dec 2024).",
   "hashtags": "#moneystories #truestory #1992scam #stockmarket #sensex #financehistory #scam1992 #bazaarbuzz",
   "scenes": [
     {
-      "title": "₹200 → ₹9,000",
+      "title": "₹200 TO ₹9,000",
       "imagePrompt": "close-up of an old 1990s stock exchange ticker board with glowing green numbers soaring upward, crowd blurred in front",
-      "voice": "This share went from 200 to 9,000 in 90 days. Then you lost it all.",
-      "caption": "This share went from ₹200 to ₹9,000 in 90 days. Then you lost it all."
+      "voice": "Your share hits 9,000 from 200. Then banks lose 4,000 crore.",
+      "caption": "Your share hits ₹9,000 from ₹200. Then banks lose ₹4,000 crore."
     },
     {
       "imagePrompt": "silhouette of a man in a 1990s suit seen from behind, standing at a window overlooking Marine Drive in Mumbai at night, the curved seafront road lined with yellow streetlights along the Arabian Sea, low-rise art deco buildings, no skyscrapers",
-      "voice": "It was 1992. The man behind it was a Bombay stockbroker the whole country called the Big Bull.",
-      "caption": "It was 1992. The man behind it was a Bombay stockbroker the whole country called the Big Bull."
+      "voice": "It was 1991. A Bombay stockbroker pushed ACC from 200 to nearly 9,000 in three months. India called him the Big Bull.",
+      "caption": "It was 1991. A Bombay stockbroker pushed ACC from ₹200 to nearly ₹9,000 in three months. India called him the Big Bull."
     },
     {
       "imagePrompt": "stack of old paper bank receipts with ink stamps and signatures on a wooden desk under a single desk lamp, dark office, dust in the light",
@@ -28,8 +28,8 @@
     },
     {
       "imagePrompt": "crowded 1990s Indian stock exchange trading floor, brokers in white shirts cheering with arms raised, papers flying through the air, euphoric chaos",
-      "voice": "Banks lent him crores against that paper. He poured it into stocks, and the market went wild.",
-      "caption": "Banks lent him crores against that paper. He poured it into stocks, and the market went wild."
+      "voice": "Banks paid him crores against that paper. He poured it into stocks. The Sensex rose from about 2,000 to 4,467.",
+      "caption": "Banks paid him crores against that paper. He poured it into stocks. The Sensex rose from about 2,000 to 4,467."
     },
     {
       "imagePrompt": "extreme close-up of spinning printing press rollers at night, blurred stream of blank newsprint paper rushing past, ink splatter, dramatic red and amber light, motion blur, no letters, no words",
@@ -37,15 +37,15 @@
       "caption": "Then, on 23 April 1992, journalist Sucheta Dalal exposed it in The Times of India."
     },
     {
-      "title": "₹5,000 CRORE",
+      "title": "₹4,000 CRORE",
       "imagePrompt": "empty 1990s stock exchange trading floor after a crash, papers scattered on the ground, red numbers glowing on the board, one chair knocked over",
-      "voice": "The scam was worth about 5,000 crore rupees. The market crashed from 4,500 to 2,500.",
-      "caption": "The scam was worth about ₹5,000 crore. The market crashed from 4,500 to 2,500."
+      "voice": "Banks were left holding worthless receipts... about 4,000 crore. By August, the Sensex had crashed to 2,529.",
+      "caption": "Banks were left holding worthless receipts... about ₹4,000 crore. By August, the Sensex had crashed to 2,529."
     },
     {
       "imagePrompt": "lone figure walking away down a dim rainy Bombay street at night, long shadow, wet reflections, melancholic",
-      "voice": "He died in 2001, still facing trial, at just 47. So next time a share doubles overnight... ask where the money came from.",
-      "caption": "He died in 2001, still facing trial, at just 47. So next time a share doubles overnight... ask where the money came from."
+      "voice": "He died in 2001, at just 47, with cases still pending. So when a share doubles overnight... ask where the money came from.",
+      "caption": "He died in 2001, at just 47, with cases still pending. So when a share doubles overnight... ask where the money came from."
     }
   ]
 }
