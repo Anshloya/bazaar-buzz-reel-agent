@@ -1,0 +1,52 @@
+{
+  "style": "story",
+  "lang": "hi",
+  "series": "MONEY STORIES · आज की खबर",
+  "music": true,
+  "pad": 4,
+  "voiceName": "hi-IN-MadhurNeural",
+  "voiceRate": "+15%",
+  "look": "cinematic film still, modern Mumbai India in late December, moody teal and amber lighting, 35mm film grain, shallow depth of field, photorealistic, no text, no readable words, no faces",
+  "disclaimer": "सच्ची खबर, सिर्फ़ शिक्षा के लिए। AI से बनी तस्वीरें और आवाज़। निवेश सलाह नहीं।",
+  "caption": "कोई नहीं बताता: Nifty पूरा साल गिर सकता है। 2026 यही कर रहा है। 📉\n\n29 दिसंबर: सेंसेक्स 337 अंक (0.41%) गिरकर 82,181.98 पर, निफ्टी 115.80 अंक (0.46%) गिरकर 25,274.85 पर बंद। दोपहर में सेंसेक्स लगभग 700 अंक नीचे था।\nवजह: Brent कच्चा तेल 91 डॉलर के ऊपर, होर्मुज़ में जहाज़ों पर हमले, और महीने की एक्सपायरी।\n2026 में निफ्टी अब तक 3.33% नीचे। ऐसा ही रहा तो 11 साल में पहला घाटे वाला साल, 2015 (करीब 4% गिरावट) के बाद सबसे खराब।\nसबक: मार्केट पूरा साल भी गिर सकता है। जो पैसा जल्दी चाहिए, उसे शेयरों के भरोसे मत रखिए।\n\nNifty is on course for its first losing year in 11 years (down 3.33% in 2026) after Sensex fell 337 points on 29 Dec 2026. Story in Hindi.\n\nSources: HDFC Sky market close report (29 Dec 2026), Business Today closing bell (29 Dec 2026).",
+  "hashtags": "#moneystories #nifty #sensex #sharemarket #stockmarket #hindi #marketnews #investing #bazaarbuzz",
+  "scenes": [
+    {
+      "title": "-3.33%",
+      "imagePrompt": "a wall-size trading screen glowing red with a long falling line chart, a lone silhouette seen from behind standing in front of it in a dark room, tense mood",
+      "voice": "कोई नहीं बताता: Nifty पूरा साल गिर सकता है। 2026 यही कर रहा है।",
+      "caption": "कोई नहीं बताता: Nifty पूरा साल गिर सकता है। 2026 यही कर रहा है।"
+    },
+    {
+      "imagePrompt": "Dalal Street Mumbai stock exchange building at dusk seen from street level, traffic light trails, no readable signs",
+      "voice": "आज सेंसेक्स 337 अंक गिरा। दोपहर में तो लगभग 700 अंक नीचे था।",
+      "caption": "आज सेंसेक्स 337 अंक गिरा। दोपहर में तो लगभग 700 अंक नीचे था।"
+    },
+    {
+      "imagePrompt": "a huge oil tanker ship on a dark stormy sea at night, distant orange glow on the horizon, dramatic waves",
+      "voice": "वजह? कच्चा तेल 91 डॉलर पार, होर्मुज़ में जहाज़ों पर हमले... और एक्सपायरी का दिन।",
+      "caption": "वजह? कच्चा तेल 91 डॉलर पार, होर्मुज़ में जहाज़ों पर हमले... और एक्सपायरी का दिन।"
+    },
+    {
+      "imagePrompt": "a desk calendar page turned to the last days of December beside a cup of chai and a smartphone showing a red chart, warm lamp light, no readable text",
+      "voice": "पर असली खबर... 2026 में निफ्टी अब तक 3.33 प्रतिशत नीचे है।",
+      "caption": "पर असली खबर... 2026 में निफ्टी अब तक 3.33 प्रतिशत नीचे है।"
+    },
+    {
+      "title": "11 साल",
+      "imagePrompt": "a long dim corridor of stacked old archive boxes and ledgers, a single beam of light falling on one box, dust in the air",
+      "voice": "ऐसा ही रहा, तो 11 साल में पहला घाटे वाला साल। आखिरी बार 2015 में, करीब 4 प्रतिशत गिरावट।",
+      "caption": "ऐसा ही रहा, तो 11 साल में पहला घाटे वाला साल। आखिरी बार 2015 में, करीब 4 प्रतिशत गिरावट।"
+    },
+    {
+      "imagePrompt": "young Indian investor seen from behind sitting on a bed at night, holding a phone with a glowing red screen, city lights through the window",
+      "voice": "यानी 2016 से 2025 तक हर साल फायदा। उसके बाद आए निवेशकों ने घाटे वाला साल देखा ही नहीं।",
+      "caption": "यानी 2016 से 2025 तक हर साल फायदा। उसके बाद आए निवेशकों ने घाटे वाला साल देखा ही नहीं।"
+    },
+    {
+      "imagePrompt": "Indian person's hands sorting rupee notes into two separate envelopes on a wooden table, warm evening light at home, face not visible",
+      "voice": "सबक? मार्केट पूरा साल भी गिर सकता है। जो पैसा जल्दी चाहिए, उसे शेयरों के भरोसे मत रखिए।",
+      "caption": "सबक? मार्केट पूरा साल भी गिर सकता है। जो पैसा जल्दी चाहिए, उसे शेयरों के भरोसे मत रखिए।"
+    }
+  ]
+}
