@@ -31,3 +31,5 @@ animated/scripts/story-2026-12-29-nifty-first-losing-year-hi.json: 7 scenes, 110
 - Frames/images checked: NO, nothing rendered
 - Topic not in topics.md: yes
 → held. To finish it: open the lid or plug the Mac in, then from animated/ run `node make.mjs scripts/story-2026-12-29-nifty-first-losing-year-hi.json`.
+
+Superseded on 30 Dec by agent/drafts/2026-12-30-story-2026-12-30-nifty-first-losing-year-hi (same story, newer figures). Don't post this one.

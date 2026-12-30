@@ -1,0 +1,52 @@
+{
+  "style": "story",
+  "lang": "hi",
+  "series": "MONEY STORIES · आज की खबर",
+  "music": true,
+  "pad": 4,
+  "voiceName": "hi-IN-MadhurNeural",
+  "voiceRate": "+15%",
+  "look": "cinematic film still, modern Mumbai India in late December, moody teal and amber lighting, 35mm film grain, shallow depth of field, photorealistic, no text, no readable words, no faces",
+  "disclaimer": "सच्ची खबर, सिर्फ़ शिक्षा के लिए। AI से बनी तस्वीरें और आवाज़। निवेश सलाह नहीं।",
+  "caption": "कोई नहीं बताता: Nifty पूरा साल गिर सकता है। जैसे 2026। 📉\n\n30 दिसंबर: सेंसेक्स 635.56 अंक (0.77%) गिरकर 81,546.42 पर, निफ्टी 196.20 अंक (0.78%) गिरकर 25,078.65 पर बंद। दिन की ऊंचाई से सेंसेक्स 1,394 अंक फिसला।\nमार्च में सेंसेक्स 11.48% टूटा। नवंबर में 14.18% उछला। फिर भी 2026 में निफ्टी लगभग 4% नीचे है, और एक ही दिन बाकी है।\nसाल ऐसे ही बंद हुआ, तो 2015 के बाद पहला घाटे वाला साल।\nसबक: एक अच्छा महीना पूरा साल नहीं बचाता। जो पैसा जल्दी चाहिए, उसे शेयरों के भरोसे मत रखिए।\n\nNifty is down about 4% in 2026 with one session left, on course for its first losing year since 2015. Story in Hindi.\n\nSources: Business Today closing bell (30 Dec 2026), PTI via The Daily Jagran (30 Dec 2026), News Orbiter (29 Dec 2026), Multibagg (30 Dec 2026).",
+  "hashtags": "#moneystories #nifty #sensex #sharemarket #stockmarket #hindi #marketnews #investing #bazaarbuzz",
+  "scenes": [
+    {
+      "title": "-4%",
+      "imagePrompt": "a lone silhouette seen from behind at a tall window at night in a dark room, heavy red light glowing on the glass and walls, rain drops on the window, blurred Mumbai city lights far below, tense mood, no screens",
+      "voice": "कोई नहीं बताता: Nifty पूरा साल गिर सकता है। जैसे 2026।",
+      "caption": "कोई नहीं बताता: Nifty पूरा साल गिर सकता है। जैसे 2026।"
+    },
+    {
+      "imagePrompt": "grand old stone exchange building and a tall concrete tower in South Mumbai at dusk seen from street level, long car light trails, empty pavement, no signs",
+      "voice": "30 दिसंबर. सेंसेक्स दिन की ऊंचाई से 1,394 अंक फिसला... और 636 अंक नीचे बंद हुआ।",
+      "caption": "30 दिसंबर. सेंसेक्स दिन की ऊंचाई से 1,394 अंक फिसला... और 636 अंक नीचे बंद हुआ।"
+    },
+    {
+      "imagePrompt": "close-up of an old brass hourglass almost run out of sand on a dark wooden desk, blurred red glow of a screen behind it",
+      "voice": "अब निफ्टी इस साल लगभग 4 प्रतिशत नीचे है। और साल का सिर्फ़ एक दिन बाकी है।",
+      "caption": "अब निफ्टी इस साल लगभग 4 प्रतिशत नीचे है। और साल का सिर्फ़ एक दिन बाकी है।"
+    },
+    {
+      "imagePrompt": "a huge oil tanker ship on a dark stormy sea at night, distant orange glow on the horizon, dramatic waves",
+      "voice": "कहानी मार्च में बिगड़ी। ईरान का युद्ध, महंगा तेल... और सेंसेक्स एक महीने में 11 प्रतिशत टूटा।",
+      "caption": "कहानी मार्च में बिगड़ी। ईरान का युद्ध, महंगा तेल... और सेंसेक्स एक महीने में 11 प्रतिशत टूटा।"
+    },
+    {
+      "title": "+14%",
+      "imagePrompt": "dawn sunlight breaking through storm clouds over the Mumbai sea face skyline, golden light on wet promenade, a few distant silhouettes walking",
+      "voice": "फिर नवंबर में पलटी बाज़ी! विदेशी पैसा लौटा, और सेंसेक्स एक महीने में 14 प्रतिशत उछला।",
+      "caption": "फिर नवंबर में पलटी बाज़ी! विदेशी पैसा लौटा, और सेंसेक्स एक महीने में 14 प्रतिशत उछला।"
+    },
+    {
+      "imagePrompt": "a long dim corridor of stacked old archive boxes and ledgers, a single beam of light falling on one box, dust in the air",
+      "voice": "क्या इतना काफी था? नहीं। साल ऐसे ही बंद हुआ, तो 2015 के बाद पहला घाटे वाला साल।",
+      "caption": "क्या इतना काफी था? नहीं। साल ऐसे ही बंद हुआ, तो 2015 के बाद पहला घाटे वाला साल।"
+    },
+    {
+      "imagePrompt": "close-up of a pair of hands placing a small brass padlock on a plain steel cash box on a wooden table, warm evening light at home, face not visible",
+      "voice": "सबक? एक अच्छा महीना पूरा साल नहीं बचाता। जो पैसा जल्दी चाहिए, उसे शेयरों के भरोसे मत रखिए।",
+      "caption": "सबक? एक अच्छा महीना पूरा साल नहीं बचाता। जो पैसा जल्दी चाहिए, उसे शेयरों के भरोसे मत रखिए।"
+    }
+  ]
+}
