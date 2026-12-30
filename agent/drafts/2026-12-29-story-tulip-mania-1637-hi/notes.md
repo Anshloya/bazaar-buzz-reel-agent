@@ -1,6 +1,6 @@
 # Tulip mania, Holland 1637 (Money Story, Hindi)
 
-status: held (image generator hung: Z-Image Turbo made s1, then hung at 0% CPU on s2 three times, 20-30 min each, even after quitting Voicebox; no video rendered, nothing posted)
+status: held (30 Dec morning retry: image 2 stalled again for 30 min at ~4% CPU; Mac lid closed and on battery (AppleClamshellState Yes, 81% discharging), even with caffeinate -dimsu; render stopped, nothing posted)
 
 ## Topic and why
 29 Dec morning run, second video of the day (IndusInd was the first). Alternation says "other story" after the IndusInd bank scam. Next unticked other story was Ketan Parekh: skipped again because the sources still disagree (Wikipedia gives an arrest on 30 March 2001, the Madhavpura bank article says August 2004; conviction dated 2012 vs 2014; Business Standard 403, The Hindu and India Today refused automated reads). So the next story: Tulip mania.
@@ -33,3 +33,8 @@ Image s1 (tulip, coins, candle, canal) checked: fine. s2-s8 not made.
 - Frames/images checked: NO, video not rendered
 - Topic not in topics.md: yes
 → held. Next run: re-run `node make.mjs scripts/story-tulip-mania-1637-hi.json` from animated/ (it keeps s1.png); if Z-Image still hangs, a Mac restart is probably needed.
+
+## 30 Dec morning retry
+- Step 0: post.mjs --all stopped at once (IG_ACCESS_TOKEN empty), as POSTING.md expects.
+- Sources re-read this run (Wikipedia "Tulip mania", History.com): all 8 claims in the script supported (Dec 1636 start from History.com; taverns, windhandel "air trade", five times, Haarlem auction from Wikipedia; 5,000 guilders = nice house and no bankruptcies found from History.com; ~300 guilders/yr from both). Wikipedia also quotes ƒ10,000 for Semper Augustus, so "most expensive receipt 5,000" is Goldgar's receipts finding; consider wording "एक इतिहासकार को मिली सबसे महंगी रसीद" if space allows.
+- Render: `caffeinate -dimsu node make.mjs ...` from 09:10; image 2 never finished by 09:40 (mflux had 22 s CPU in 30 min). Killed. Cause is almost certainly the closed lid on battery. Needs the Mac on power with the lid open.
