@@ -1,6 +1,6 @@
 # Tulip mania, Holland 1637 (Money Story, Hindi)
 
-status: held (30 Dec morning retry: image 2 stalled again for 30 min at ~4% CPU; Mac lid closed and on battery (AppleClamshellState Yes, 81% discharging), even with caffeinate -dimsu; render stopped, nothing posted)
+status: held (31 Dec morning, third try: image 2 not finished after 39 min, about 17 s of CPU used; Mac lid closed and on battery at 55%; render stopped, nothing posted)
 
 ## Topic and why
 29 Dec morning run, second video of the day (IndusInd was the first). Alternation says "other story" after the IndusInd bank scam. Next unticked other story was Ketan Parekh: skipped again because the sources still disagree (Wikipedia gives an arrest on 30 March 2001, the Madhavpura bank article says August 2004; conviction dated 2012 vs 2014; Business Standard 403, The Hindu and India Today refused automated reads). So the next story: Tulip mania.
@@ -38,3 +38,9 @@ Image s1 (tulip, coins, candle, canal) checked: fine. s2-s8 not made.
 - Step 0: post.mjs --all stopped at once (IG_ACCESS_TOKEN empty), as POSTING.md expects.
 - Sources re-read this run (Wikipedia "Tulip mania", History.com): all 8 claims in the script supported (Dec 1636 start from History.com; taverns, windhandel "air trade", five times, Haarlem auction from Wikipedia; 5,000 guilders = nice house and no bankruptcies found from History.com; ~300 guilders/yr from both). Wikipedia also quotes ƒ10,000 for Semper Augustus, so "most expensive receipt 5,000" is Goldgar's receipts finding; consider wording "एक इतिहासकार को मिली सबसे महंगी रसीद" if space allows.
 - Render: `caffeinate -dimsu node make.mjs ...` from 09:10; image 2 never finished by 09:40 (mflux had 22 s CPU in 30 min). Killed. Cause is almost certainly the closed lid on battery. Needs the Mac on power with the lid open.
+
+## 31 Dec morning retry
+- Step 0: post.mjs --all stopped at once (IG_ACCESS_TOKEN empty), as POSTING.md expects.
+- Sources re-read this run (Wikipedia "Tulip mania", History.com, through a web-fetch agent): all 8 claims supported. Caveats: Wikipedia says "some" contracts changed hands five times, and the Haarlem auction comes from a contemporary satire (the script says "कहते हैं").
+- Script wording: the 5,000 guilder receipt is now "एक इतिहासकार को मिली सबसे महंगी रसीद", because Wikipedia quotes 10,000 for another bulb. Scene 2 trimmed to fit. Now 120 words. The humanize scores above are from before this small edit.
+- Render: `caffeinate -dimsu node make.mjs ...` ran 09:04 to 09:44 with no new image. Only s1.png exists.

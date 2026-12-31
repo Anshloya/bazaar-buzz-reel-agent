@@ -8,7 +8,7 @@
   "voiceRate": "+15%",
   "look": "cinematic film still, Dutch Golden Age Holland in the 1630s, candlelit interiors and canal streets, Rembrandt-style chiaroscuro lighting, rich oil-painting colours, 35mm film grain, photorealistic, no text, no readable words",
   "disclaimer": "सच्ची कहानी, सिर्फ़ शिक्षा के लिए। AI से बनी तस्वीरें और आवाज़। निवेश सलाह नहीं।",
-  "caption": "1637 में, एक फूल की कीमत थी एक कारीगर की 16 साल की कमाई। और आप भी खरीद लेते। 🌷\n\nहॉलैंड में ट्यूलिप के बल्ब के सौदे शराबखानों में होते थे, बल्ब हाथ में आए बिना, सिर्फ़ कागज़ पर। डच लोग इसे \"हवा का व्यापार\" कहते थे। सबसे महंगी रसीद 5,000 गिल्डर की थी, उस वक़्त एक अच्छे घर की कीमत, जबकि एक कारीगर साल में लगभग 300 गिल्डर कमाता था। फ़रवरी 1637 के पहले हफ्ते में बाज़ार ढह गया।\nसबक: अगर आप कुछ सिर्फ़ इसलिए खरीद रहे हैं कि कोई और ज़्यादा दाम देगा, तो पहले पूछिए कि अंदर असल में क्या है।\n\nTulip mania, Holland 1637: one bulb for 5,000 guilders, then the crash. Story in Hindi.\n\nSources: Wikipedia \"Tulip mania\", History.com \"There Never Was a Real Tulip Fever\" / tulip mania (Anne Goldgar interview, updated 27 May 2025).",
+  "caption": "1637 में, एक फूल की कीमत थी एक कारीगर की 16 साल की कमाई। और आप भी खरीद लेते। 🌷\n\nहॉलैंड में ट्यूलिप के बल्ब के सौदे शराबखानों में होते थे, बल्ब हाथ में आए बिना, सिर्फ़ कागज़ पर। डच लोग इसे \"हवा का व्यापार\" कहते थे। एक इतिहासकार को मिली सबसे महंगी रसीद 5,000 गिल्डर की थी, उस वक़्त एक अच्छे घर की कीमत, जबकि एक कारीगर साल में लगभग 300 गिल्डर कमाता था। फ़रवरी 1637 के पहले हफ्ते में बाज़ार ढह गया।\nसबक: अगर आप कुछ सिर्फ़ इसलिए खरीद रहे हैं कि कोई और ज़्यादा दाम देगा, तो पहले पूछिए कि अंदर असल में क्या है।\n\nTulip mania, Holland 1637: one bulb for 5,000 guilders, then the crash. Story in Hindi.\n\nSources: Wikipedia \"Tulip mania\", History.com \"There Never Was a Real Tulip Fever\" / tulip mania (Anne Goldgar interview, updated 27 May 2025).",
   "hashtags": "#moneystories #tulipmania #bubble #sharemarket #stockmarket #hindi #history #truestory #bazaarbuzz",
   "scenes": [
     {
@@ -19,8 +19,8 @@
     },
     {
       "imagePrompt": "wide shot of a misty Dutch canal street at dawn with tall narrow brick gabled houses and moored wooden boats, a few small distant figures seen from behind",
-      "voice": "हॉलैंड। ट्यूलिप नया-नया शौक बना। दिसंबर 1636 से इसके दाम तेज़ी से चढ़ने लगे।",
-      "caption": "हॉलैंड। ट्यूलिप नया-नया शौक बना। दिसंबर 1636 से इसके दाम तेज़ी से चढ़ने लगे।"
+      "voice": "हॉलैंड। ट्यूलिप नया शौक था। दिसंबर 1636 से दाम तेज़ी से चढ़ने लगे।",
+      "caption": "हॉलैंड। ट्यूलिप नया शौक था। दिसंबर 1636 से दाम तेज़ी से चढ़ने लगे।"
     },
     {
       "imagePrompt": "crowded smoky 17th century Dutch tavern at night, men in dark coats and wide hats seen from behind around a wooden table, hands passing a folded paper, candles and pewter mugs",
@@ -35,8 +35,8 @@
     {
       "title": "5,000 गिल्डर",
       "imagePrompt": "elegant tall Dutch canal house with a stepped gable at golden hour, reflected in still canal water, warm light in its windows, no people",
-      "voice": "सबसे महंगी रसीद... 5,000 गिल्डर। उस वक़्त, एक अच्छे घर की कीमत।",
-      "caption": "सबसे महंगी रसीद... 5,000 गिल्डर। उस वक़्त, एक अच्छे घर की कीमत।"
+      "voice": "एक इतिहासकार को मिली सबसे महंगी रसीद... 5,000 गिल्डर। एक अच्छे घर की कीमत।",
+      "caption": "एक इतिहासकार को मिली सबसे महंगी रसीद... 5,000 गिल्डर। एक अच्छे घर की कीमत।"
     },
     {
       "imagePrompt": "empty auction hall in 17th century Holland, rows of empty wooden benches, a lone auctioneer's lectern with a single tulip in a vase, cold grey winter light through tall windows",
@@ -45,8 +45,8 @@
     },
     {
       "imagePrompt": "wilted tulips scattered on wet cobblestones of a Dutch street in winter, torn paper fragments among them, overcast sky, shallow depth of field",
-      "voice": "ट्विस्ट? एक इतिहासकार को, इससे दिवालिया हुआ एक भी आदमी नहीं मिला।",
-      "caption": "ट्विस्ट? एक इतिहासकार को, इससे दिवालिया हुआ एक भी आदमी नहीं मिला।"
+      "voice": "ट्विस्ट? उसी इतिहासकार को, इससे दिवालिया हुआ एक भी आदमी नहीं मिला।",
+      "caption": "ट्विस्ट? उसी इतिहासकार को, इससे दिवालिया हुआ एक भी आदमी नहीं मिला।"
     },
     {
       "imagePrompt": "young Indian person's hand holding a single fresh tulip next to a smartphone showing a glowing green price chart on a desk, modern room at night, face not visible",
