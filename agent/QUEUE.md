@@ -14,7 +14,7 @@ Dates not in the table: follow AGENT.md as usual (Money Stories).
 | 2027-01-05 | evening | build-petrol-hi | What's inside the petrol price | yes | |
 | 2027-01-06 | morning | build-card-hi | Credit card minimum due | no | |
 | 2027-01-06 | evening | build-pyramid-hi | Why pyramid schemes collapse | yes | |
-| 2027-01-07 | morning | build-upi-hi | How UPI works | no | |
+| 2027-01-07 | morning | build-upi-hi | How UPI works | yes | |
 | 2027-01-07 | evening | build-chandrayaan-hi | Chandrayaan: crash, then landing | no | |
 
 ## How to upload a queued video
