@@ -1,6 +1,7 @@
 # build-hormuz-hi (made in chat, 2 Jan 2027)
 
-status: approved (Ansh said "Post it" in chat)
+status: posted 2027-01-02
+youtube: https://youtube.com/shorts/1v7CGfMYkEc
 instagram: not connected (video in output/ for manual posting)
 
 Second 3D "build" Reel. Ansh asked for a spicy, trending topic, not only the stock market. Extra video on Ansh's request (overrides the 2-a-day cap).
