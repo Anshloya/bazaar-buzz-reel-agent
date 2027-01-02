@@ -17,4 +17,4 @@ for (const item of list.split(',')) {
   const [shot, k] = item.split(':'); let from = 0; for (const s of inputProps.scenes) { if (s.shot === shot) { from += Math.min(s.frames - 1, Math.round(s.frames * +k)); break; } from += s.frames; }
   const t0 = Date.now(); await renderStill({...base, composition, frame: from, output: path.join(out, `${String(++n).padStart(2, '0')}.png`), scale: +scale}); console.log(item, from, `${Date.now() - t0}ms`);
 }
-await browser.close({silent: true});
+setTimeout(() => process.exit(0), 3000); await browser.close({silent: true}); process.exit(0);
