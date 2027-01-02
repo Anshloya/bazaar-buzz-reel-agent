@@ -8,7 +8,7 @@
   "voiceRate": "+15%",
   "look": "cinematic film still, Dutch Golden Age Holland in the 1630s, candlelit interiors and canal streets, Rembrandt-style chiaroscuro lighting, rich oil-painting colours, 35mm film grain, photorealistic, no text, no readable words",
   "disclaimer": "सच्ची कहानी, सिर्फ़ शिक्षा के लिए। AI से बनी तस्वीरें और आवाज़। निवेश सलाह नहीं।",
-  "caption": "1637 में, एक फूल की कीमत थी एक कारीगर की 16 साल की कमाई। और आप भी खरीद लेते। 🌷\n\nहॉलैंड में ट्यूलिप के बल्ब के सौदे शराबखानों में होते थे, बल्ब हाथ में आए बिना, सिर्फ़ कागज़ पर। डच लोग इसे \"हवा का व्यापार\" कहते थे। एक इतिहासकार को मिली सबसे महंगी रसीद 5,000 गिल्डर की थी, उस वक़्त एक अच्छे घर की कीमत, जबकि एक कारीगर साल में लगभग 300 गिल्डर कमाता था। फ़रवरी 1637 के पहले हफ्ते में बाज़ार ढह गया।\nसबक: अगर आप कुछ सिर्फ़ इसलिए खरीद रहे हैं कि कोई और ज़्यादा दाम देगा, तो पहले पूछिए कि अंदर असल में क्या है।\n\nTulip mania, Holland 1637: one bulb for 5,000 guilders, then the crash. Story in Hindi.\n\nSources: Wikipedia \"Tulip mania\", History.com \"There Never Was a Real Tulip Fever\" / tulip mania (Anne Goldgar interview, updated 27 May 2025).",
+  "caption": "1637 में, एक फूल की कीमत थी एक कारीगर की 16 साल की कमाई। और आप भी खरीद लेते। 🌷\n\nहॉलैंड में ट्यूलिप के बल्ब के सौदे शराबखानों में होते थे, बल्ब हाथ में आए बिना, सिर्फ़ कागज़ पर। डच लोग इसे \"हवा का व्यापार\" कहते थे। एक इतिहासकार को मिली सबसे महंगी रसीद 5,000 गिल्डर की थी, उस वक़्त एक अच्छे घर की कीमत, जबकि एक कारीगर साल में लगभग 300 गिल्डर कमाता था। फ़रवरी 1637 के पहले हफ्ते में बाज़ार ढह गया।\nसबक: अगर आप कुछ सिर्फ़ इसलिए खरीद रहे हैं कि कोई और ज़्यादा दाम देगा, तो पहले पूछिए कि अंदर असल में क्या है।\n\nTulip mania, Holland 1637: one bulb for 5,000 guilders, then the crash. Story in Hindi.\n\nSources: Wikipedia \"Tulip mania\", History.com on tulip mania (historian Anne Goldgar).",
   "hashtags": "#moneystories #tulipmania #bubble #sharemarket #stockmarket #hindi #history #truestory #bazaarbuzz",
   "scenes": [
     {
@@ -28,13 +28,13 @@
       "caption": "सौदे शराबखानों में होते थे। हाथ में बल्ब नहीं... सिर्फ़ एक कागज़।"
     },
     {
-      "imagePrompt": "close-up of several hands quickly passing a sealed folded paper contract from hand to hand across a tavern table, motion, candlelight, no faces",
-      "voice": "डच लोग इसे कहते थे, हवा का व्यापार। एक ही कागज़ पाँच-पाँच बार बिकता।",
-      "caption": "डच लोग इसे कहते थे, हवा का व्यापार। एक ही कागज़ पाँच-पाँच बार बिकता।"
+      "imagePrompt": "extreme close-up of one hand giving a small folded blank parchment packet closed with a red wax seal to another hand, over a dark tavern table, 17th century lace cuffs, candlelight, no writing on the paper, no faces",
+      "voice": "डच लोग इसे कहते थे, हवा का व्यापार। कुछ कागज़ तो पाँच-पाँच बार बिके।",
+      "caption": "डच लोग इसे कहते थे, हवा का व्यापार। कुछ कागज़ तो पाँच-पाँच बार बिके।"
     },
     {
       "title": "5,000 गिल्डर",
-      "imagePrompt": "elegant tall Dutch canal house with a stepped gable at golden hour, reflected in still canal water, warm light in its windows, no people",
+      "imagePrompt": "elegant tall 1630s Dutch canal house with a stepped gable at golden hour, filling the frame, reflected in still canal water, warm candlelight in its windows, no people, no vehicles, no bicycles, no street furniture",
       "voice": "एक इतिहासकार को मिली सबसे महंगी रसीद... 5,000 गिल्डर। एक अच्छे घर की कीमत।",
       "caption": "एक इतिहासकार को मिली सबसे महंगी रसीद... 5,000 गिल्डर। एक अच्छे घर की कीमत।"
     },
@@ -44,7 +44,7 @@
       "caption": "फिर फ़रवरी 1637। कहते हैं, एक नीलामी में कोई खरीदार आया ही नहीं। बाज़ार ढह गया।"
     },
     {
-      "imagePrompt": "wilted tulips scattered on wet cobblestones of a Dutch street in winter, torn paper fragments among them, overcast sky, shallow depth of field",
+      "imagePrompt": "overhead close-up looking straight down at wilted tulips lying on wet 17th century cobblestones in winter, torn blank paper fragments among them, only stones and flowers in frame",
       "voice": "ट्विस्ट? उसी इतिहासकार को, इससे दिवालिया हुआ एक भी आदमी नहीं मिला।",
       "caption": "ट्विस्ट? उसी इतिहासकार को, इससे दिवालिया हुआ एक भी आदमी नहीं मिला।"
     },

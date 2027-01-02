@@ -1,6 +1,6 @@
 # Tulip mania, Holland 1637 (Money Story, Hindi)
 
-status: held (31 Dec morning, third try: image 2 not finished after 39 min, about 17 s of CPU used; Mac lid closed and on battery at 55%; render stopped, nothing posted)
+status: held (superseded: rendered on 2 Jan 2027, see agent/drafts/2027-01-02-story-tulip-mania-1637-hi)
 
 ## Topic and why
 29 Dec morning run, second video of the day (IndusInd was the first). Alternation says "other story" after the IndusInd bank scam. Next unticked other story was Ketan Parekh: skipped again because the sources still disagree (Wikipedia gives an arrest on 30 March 2001, the Madhavpura bank article says August 2004; conviction dated 2012 vs 2014; Business Standard 403, The Hindu and India Today refused automated reads). So the next story: Tulip mania.
