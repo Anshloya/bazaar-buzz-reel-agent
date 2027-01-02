@@ -1,6 +1,7 @@
 # build-share-market-hi (made in chat, 2 Jan 2027)
 
-status: approved (Ansh said "Post it" in chat, 2 Jan 2027)
+status: posted 2027-01-02
+youtube: https://youtube.com/shorts/lff0s73adJc
 instagram: not connected (video in output/ for manual posting)
 
 First Reel in the 3D "build" style (agent/BUILD-STYLE.md), made after Ansh shared instagram.com/reel/DhpznbjBUv6 and asked for something like it. Method borrowed, not footage, script or 3D models.
