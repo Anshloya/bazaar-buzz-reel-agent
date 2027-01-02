@@ -15,7 +15,7 @@ Dates not in the table: follow AGENT.md as usual (Money Stories).
 | 2027-01-06 | morning | build-card-hi | Credit card minimum due | no | |
 | 2027-01-06 | evening | build-pyramid-hi | Why pyramid schemes collapse | yes | |
 | 2027-01-07 | morning | build-upi-hi | How UPI works | yes | |
-| 2027-01-07 | evening | build-chandrayaan-hi | Chandrayaan: crash, then landing | no | |
+| 2027-01-07 | evening | build-chandrayaan-hi | Chandrayaan: crash, then landing | yes | |
 
 ## How to upload a queued video
 1. Find your row. If the YouTube column is filled, it's done: stop. Also check the Studio Shorts list for the title first,
