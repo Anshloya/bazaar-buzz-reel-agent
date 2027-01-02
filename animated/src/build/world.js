@@ -21,11 +21,11 @@ export const hash = (i, s = 0) => { const x = Math.sin(i * 127.1 + s * 311.7 + 7
 const vn = (x, y) => { const xi = Math.floor(x), yi = Math.floor(y), u = smooth(x - xi), v = smooth(y - yi);
   const h = (a, b) => hash(a * 57 + b * 131, 3);
   return lerp(lerp(h(xi, yi), h(xi + 1, yi), u), lerp(h(xi, yi + 1), h(xi + 1, yi + 1), u), v); };
-const fbm = (x, y, o = 5) => { let s = 0, a = .5; for (let i = 0; i < o; i++) { s += a * vn(x, y); x = x * 2.03 + 11; y = y * 2.03 + 7; a *= .5; } return s; };
+export const fbm = (x, y, o = 5) => { let s = 0, a = .5; for (let i = 0; i < o; i++) { s += a * vn(x, y); x = x * 2.03 + 11; y = y * 2.03 + 7; a *= .5; } return s; };
 
 export const GOLD = 0xffb31a, GREEN = 0x19c37d, RED = 0xf0384b, BLUE = 0x4aa3ff, NAVY = 0x14294d;
 
-const tex = (size, draw, rep = 1, srgb = true) => {
+export const tex = (size, draw, rep = 1, srgb = true) => {
   const c = document.createElement('canvas'); c.width = c.height = size; draw(c.getContext('2d'), size);
   const t = new THREE.CanvasTexture(c); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.repeat.set(rep, rep); t.anisotropy = 8;
   if (srgb) t.colorSpace = THREE.SRGBColorSpace; return t;
@@ -57,9 +57,9 @@ export const inst = (geo, mat, n, shadow = true) => {
   m.done = () => { m.instanceMatrix.needsUpdate = true; if (m.instanceColor) m.instanceColor.needsUpdate = true; };
   return m;
 };
-const mesh = (geo, mat, x = 0, y = 0, z = 0, parent) => { const m = new THREE.Mesh(geo, mat); m.position.set(x, y, z); m.castShadow = m.receiveShadow = true; parent?.add(m); return m; };
-const box = (w, h, d, mat, x, y, z, p, r = .08) => mesh(r ? new RoundedBoxGeometry(w, h, d, 2, Math.min(r, w / 3, h / 3, d / 3)) : new THREE.BoxGeometry(w, h, d), mat, x, y, z, p);
-const cyl = (r1, r2, h, mat, x, y, z, p, n = 32) => mesh(new THREE.CylinderGeometry(r1, r2, h, n), mat, x, y, z, p);
+export const mesh = (geo, mat, x = 0, y = 0, z = 0, parent) => { const m = new THREE.Mesh(geo, mat); m.position.set(x, y, z); m.castShadow = m.receiveShadow = true; parent?.add(m); return m; };
+export const box = (w, h, d, mat, x, y, z, p, r = .08) => mesh(r ? new RoundedBoxGeometry(w, h, d, 2, Math.min(r, w / 3, h / 3, d / 3)) : new THREE.BoxGeometry(w, h, d), mat, x, y, z, p);
+export const cyl = (r1, r2, h, mat, x, y, z, p, n = 32) => mesh(new THREE.CylinderGeometry(r1, r2, h, n), mat, x, y, z, p);
 
 // --- terrain -----------------------------------------------------------------------------------------------------
 const riverZ = (x) => -27 + Math.sin(x * .045) * 7;
@@ -220,7 +220,7 @@ export const buildWorld = (canvas, W, H) => {
   W3.cityM = M(0x8796ad, {emissive: 0xffffff, emissiveMap: bt, emissiveIntensity: 0, roughness: .5}); W3.city = inst(new THREE.BoxGeometry(1, 1, 1).translate(0, .5, 0), W3.cityM, 130); scene.add(W3.city);
 
   // dust / smoke / sparks
-  const pMax = 500; W3.puffs = []; const puffG = new THREE.Group(); scene.add(puffG); for (let i = 0; i < 170; i++) { const s = new THREE.Sprite(new THREE.SpriteMaterial({map: puffT, transparent: true, depthWrite: false, opacity: 0})); puffG.add(s); W3.puffs.push(s); } W3.pf = 0;
+  const pMax = 500; W3.puffs = []; const puffG = new THREE.Group(); scene.add(puffG); for (let i = 0; i < 280; i++) { const s = new THREE.Sprite(new THREE.SpriteMaterial({map: puffT, transparent: true, depthWrite: false, opacity: 0})); puffG.add(s); W3.puffs.push(s); } W3.pf = 0;
   W3.puff = (x, y, z, s, o, c = 0xe8dcc4) => { const p = W3.puffs[W3.pf++]; if (!p || o <= .01) return; p.visible = true; p.position.set(x, y, z); p.scale.setScalar(s); p.material.opacity = o; p.material.color.setHex(c); };
   // burst of dust from an impact at time t0 seconds ago
   W3.burst = (x, y, z, age, r = 8, n = 26, c = 0xe8dcc4, seed = 0) => { if (age < 0 || age > 1.8) return; for (let i = 0; i < n; i++) { const a = hash(i, seed) * 6.283, d = r * (1 - Math.exp(-age * 4)) * (.45 + hash(i, seed + 1) * .6); W3.puff(x + Math.cos(a) * d, y + .4 + hash(i, seed + 2) * 1.6 * age * 1.6, z + Math.sin(a) * d * .7, 1.5 + age * 4 * (.5 + hash(i, seed + 3)), .42 * (1 - age / 1.8) ** 1.5, c); } };
@@ -249,12 +249,13 @@ export const buildWorld = (canvas, W, H) => {
   comp.addPass(ao); const bloom = new UnrealBloomPass(new THREE.Vector2(W / 2, H / 2), .28, .5, .95); comp.addPass(bloom); comp.addPass(new OutputPass());
   W3.render = () => comp.render();
 
+  W3.insts = [W3.voxM, W3.cubes, W3.coins, W3.debris, W3.papers, W3.bars, W3.city]; W3.moods = moods; W3.M = M; W3.set = set; W3.wn = wn; W3.puffT = puffT;
   W3.begin = () => { W3.pn = 0; W3.pf = 0; W3.an = 0; Object.values(W3.sets).forEach((g) => { g.visible = false; g.position.set(0, 0, 0); g.scale.set(1, 1, 1); g.rotation.set(0, 0, 0); }); W3.puffs.forEach((p) => { p.visible = false; }); W3.arrows.forEach((x) => { x.visible = false; });
-    for (const m of [W3.voxM, W3.cubes, W3.coins, W3.debris, W3.papers, W3.bars, W3.city]) { m.visible = false; m.n = 0; } W3.cityM.emissiveIntensity = 0; ghostM.opacity = .16; lineM.opacity = .9; };
+    for (const m of W3.insts) { m.visible = false; m.n = 0; } W3.cityM.emissiveIntensity = 0; ghostM.opacity = .16; lineM.opacity = .9; };
   W3.show = (...n) => n.forEach((k) => { W3.sets[k].visible = true; });
   // add one instance to a mesh this frame
   W3.add = (m, ...args) => { m.visible = true; if (m.n < m.count) m.put(m.n++, ...args); return m.n - 1; };
-  W3.end = () => { for (const m of [W3.voxM, W3.cubes, W3.coins, W3.debris, W3.papers, W3.bars, W3.city]) if (m.visible) { m.hideFrom(m.n); m.done(); }
+  W3.end = () => { for (const m of W3.insts) if (m.visible) { m.hideFrom(m.n); m.done(); }
     const k = W3.pn; Object.entries(pp).forEach(([q, m]) => { const c = ['legs', 'arms', 'eyes'].includes(q) ? 2 : 1; m.hideFrom(Math.min(N, k) * c); m.done(); m.visible = k > 0; }); };
   return W3;
 };

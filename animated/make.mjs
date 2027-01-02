@@ -211,7 +211,7 @@ async function main() {
   // 3D frames are heavy (170 MB for 73 s): squeeze to an upload-friendly size and keep the loud hits from clipping.
   if (script.style === 'build') {
     const tmp = out.replace('.mp4', '.tmp.mp4');
-    execFileSync(`${BREW}/ffmpeg`, ['-v', 'error', '-y', '-i', out, '-c:v', 'libx264', '-preset', 'medium', '-crf', '21', '-maxrate', '9M', '-bufsize', '18M', '-pix_fmt', 'yuv420p',
+    execFileSync(`${BREW}/ffmpeg`, ['-v', 'error', '-y', '-i', out, '-c:v', 'libx264', '-preset', 'medium', '-crf', '22', '-maxrate', '5500k', '-bufsize', '11M', '-pix_fmt', 'yuv420p',
       '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '48000', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', tmp]);
     fs.renameSync(tmp, out);
   }

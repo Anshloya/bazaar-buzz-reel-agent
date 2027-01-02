@@ -23,3 +23,13 @@ method only: our own topics, script, 3D world and labels.
   `node stills.mjs <id> <folder> hook:0,loan:0.7` to check frames in seconds, then `node make.mjs scripts/<id>.json`.
 - No AI images, so no image generator. A new topic needs new shots (and maybe props) in `shots.js`.
 - The voice is kept in `animated/public/_voice`, so a re-render works even when Edge is down.
+
+## Worlds
+- Valley (`shots.js`): factory, exchange, crowd. Used by `build-share-market-hi`.
+- Gulf (`gulf.js`, shots start with `g_`): a strait, tankers, navy, drones, mines, pipeline, 100 gas cylinders. Used by
+  `build-hormuz-hi`. It's only built when a script uses a `g_` shot.
+- A scene can carry its own sounds: `"sfx": [["boom", 0.64, 1]]` (file, moment 0..1, volume).
+
+## News topics
+Check every number in at least one source read that day, say "until <date>" for anything still changing, don't name a
+culprit the sources don't name, and never show casualties (the missing sailors are a life ring and a searchlight).

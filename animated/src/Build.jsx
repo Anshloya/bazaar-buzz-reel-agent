@@ -3,7 +3,10 @@ import {AbsoluteFill, Audio, Easing, Sequence, continueRender, delayRender, inte
 import * as THREE from 'three';
 import {HEAD as ANTON, DEVA} from './theme.js';
 import {buildWorld} from './build/world.js';
-import {shots} from './build/shots.js';
+import {shots as valley} from './build/shots.js';
+import {addGulf, gulfShots} from './build/gulf.js';
+
+const shots = {...valley, ...gulfShots};
 
 // "Build" style: a 3D explainer. One valley, real 3D shots, each fix breaks and leads to the next one.
 // One or two words on screen at a time; the voice and the pictures do the explaining.
@@ -17,6 +20,7 @@ const World = ({scenes}) => {
     if (!world.current) {
       const W = world.current = buildWorld(ref.current, width, height), a = new THREE.Color(), b = new THREE.Color();
       W.col = (h) => a.setHex(h); W.mixc = (x, y, k) => a.setHex(x).lerp(b.setHex(y), k);
+      if (scenes.some((s) => gulfShots[s.shot])) addGulf(W); // extra world, only built when a script uses it
     }
     const W = world.current; let from = 0, i = 0; while (i < scenes.length - 1 && f >= from + scenes[i].frames) from += scenes[i++].frames;
     W.begin(); const t = (f - from) / fps; W.water.offset.set(-f / fps * .12, f / fps * .03);
@@ -47,7 +51,7 @@ export const Build = ({scenes, disclaimer, music}) => {
         <React.Fragment key={i}>
           {s.audio && <Sequence from={starts[i]} durationInFrames={s.frames} layout="none"><Audio src={staticFile(s.audio)} /></Sequence>}
           {(s.labels || []).map(([t, a, b, c], k) => { const n = Math.max(8, Math.round((b - a) * s.frames)); return <Sequence key={k} from={starts[i] + Math.round(a * s.frames)} durationInFrames={n}><Label text={t} color={c} frames={n} /></Sequence>; })}
-          {SFX.filter(([n]) => n === s.shot).map(([, at, file, v], k) => <Sequence key={'x' + k} from={starts[i] + Math.round(at * s.frames)} layout="none"><Audio src={staticFile(`sfx/${file}.wav`)} volume={v} /></Sequence>)}
+          {[...SFX.filter(([n]) => n === s.shot), ...(s.sfx || []).map(([file, at, v]) => [s.shot, at, file, v])].map(([, at, file, v], k) => <Sequence key={'x' + k} from={starts[i] + Math.round(at * s.frames)} layout="none"><Audio src={staticFile(`sfx/${file}.wav`)} volume={v} /></Sequence>)}
         </React.Fragment>))}
       {music && <Audio src={staticFile(music === true ? 'sfx/tension.wav' : `music/${music}`)} loop volume={.14} />}
       {scenes.length > 0 && <div style={{position: 'absolute', top: 236, width: '100%', textAlign: 'center', fontFamily: 'Helvetica, Arial', fontWeight: 700, fontSize: 28, color: 'rgba(255,255,255,.55)', letterSpacing: '.04em'}}>@bazaaar.buzz</div>}
