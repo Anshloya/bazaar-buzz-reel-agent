@@ -28,3 +28,4 @@ this list and never reuses the hook formula of any of the last 4 Reels.
 - 2026-12-28 · Charles Ponzi, 1920 (money story)
 - 2026-12-28 · New India Co-operative Bank ₹122 crore (bank scam)
 - 2026-12-29 · IndusInd Bank share -27% derivatives gap (bank, Hindi)
+- 2027-01-02 · MONEY STORIES (Hindi): Tulip mania, Holland 1637 (top receipt 5,000 guilders = a nice house = about 16 years of a craftsman's pay; tavern paper trades, "wind trade"; crash in the first week of Feb 1637; no individual bankruptcy found; lesson: ask what is inside, not who will pay more) · Someone Else's Result · "1637 में, एक फूल की कीमत थी एक कारीगर की 16 साल की कमाई। और आप भी खरीद लेते।" (approved, YouTube upload pending; Instagram not connected)

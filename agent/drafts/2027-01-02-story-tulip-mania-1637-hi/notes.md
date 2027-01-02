@@ -34,3 +34,7 @@ status: approved (auto)
 - Hook 70+ and in the first seconds? yes (81.6)
 - Frames and all images checked, disclaimer visible? yes (tavern faces are generic, no real person)
 - Topic not in topics.md? yes
+
+## Posting
+instagram: not connected (video in output/ for manual posting)
+YouTube: NOT uploaded. studio.youtube.com in the built-in browser redirected to the Google sign-in page (accounts.google.com) on 2 Jan 2027, 14:50 IST. Draft stays approved: once Ansh has signed in there, upload output/story-tulip-mania-1637-hi.mp4 as POSTING.md says.
