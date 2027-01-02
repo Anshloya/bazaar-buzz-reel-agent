@@ -37,7 +37,7 @@ export const addTen = (W) => {
   T.dots = I(new THREE.CapsuleGeometry(.2, .42, 2, 6).translate(0, .4, 0), M(0xffffff, {roughness: .8}), 9000);
   T.packets = I(SP(.5, 16), new THREE.MeshStandardMaterial({color: 0xffffff, emissive: 0x59d0ff, emissiveIntensity: 2.2}), 900);
   T.house = I(mergeGeometries([piece(B(3, 2.4, 3), 0xf0dfc0, 0, 1.2, 0), piece(new THREE.ConeGeometry(2.6, 1.6, 4), 0xb5472f, 0, 3.2, 0, 0, Math.PI / 4), piece(B(.8, 1.4, .1), 0x5b3a22, 0, .7, 1.52), piece(B(.7, .7, .1), 0x9fd6ff, .95, 1.5, 1.52)]), vc(), 60);
-  T.seg = I(new THREE.BoxGeometry(1, 1, 1), M(0xffffff, {roughness: .35}), 40);
+  T.seg = I(new THREE.BoxGeometry(1, 1, 1), M(0xffffff, {roughness: .35}), 160);
   // printing press
   const ps = set('press'); box(9, 6.4, 6, mat.navy, 0, 3.4, 0, ps, .3); box(9.6, .6, 6.6, mat.dark, 0, .4, 0, ps, .1); box(9.4, .7, 6.4, mat.steel, 0, 6.8, 0, ps, .1); box(6, .5, 3.2, mat.steel, 0, 1.9, 4, ps, .08); box(6.4, 1.3, .5, mat.dark, 0, 3, 3, ps, .08); T.rollers = [1.1, -1.1].map((y) => { const q = cyl(.55, .55, 6.2, mat.gold, 0, 5 + y * .62, 3.2, ps); q.rotation.z = Math.PI / 2; return q; }); [-3.4, 3.4].forEach((x) => cyl(.5, .5, 1.6, mat.red, x, 7.8, 0, ps)); T.pressSign = [0, 5, 3.9];
   // open-front room (shop, vault, fake office)
