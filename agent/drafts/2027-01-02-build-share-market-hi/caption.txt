@@ -1,0 +1,13 @@
+आपको 100 करोड़ की फैक्ट्री बनानी है। जेब में सिर्फ़ 1 करोड़। अब क्या? 🏭
+
+शेयर बाज़ार को शून्य से बनाकर देखो: हर हल एक नई दिक्कत लाता है।
+कर्ज़ → शेयर → एक्सचेंज → ऑर्डर बुक → क्लियरिंग → डीमैट → सर्किट ब्रेकर → SEBI
+(ये समझाने के लिए आसान कहानी है, इतिहास का सही क्रम नहीं। सर्किट ब्रेकर 10%, 15% और 20% पर लगता है, और रुकने का समय घड़ी पर निर्भर है।)
+
+How a stock market works, built from zero in 3D. In Hindi.
+
+Sources: NISM (circuit breakers), Wikipedia "National Securities Depository Limited" and "Securities and Exchange Board of India", Zerodha Varsity and NSE (clearing and settlement), NSE (order matching).
+
+⚠️ सिर्फ़ शिक्षा के लिए। 3D एनिमेशन, AI आवाज़। निवेश सलाह नहीं।
+
+#sharemarket #stockmarket #3danimation #howitworks #hindi #ipo #demat #sebi #bazaarbuzz

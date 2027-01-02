@@ -6,6 +6,7 @@
 // (VOICEBOX_PROFILE, local), ElevenLabs (ELEVENLABS_API_KEY), otherwise the macOS Hindi voice (draft quality).
 // Output: out/<name>.mp4 and out/<name>-caption.txt
 import {execFileSync, spawnSync} from 'node:child_process';
+import crypto from 'node:crypto';
 import fs from 'node:fs';
 import path from 'node:path';
 
@@ -173,26 +174,47 @@ async function main() {
   for (const [i, s] of script.scenes.entries()) {
     const ext = provider === 'elevenlabs' ? 'mp3' : 'wav';
     const file = path.join(audioDir, `s${i + 1}.${ext}`);
-    if (provider === 'mac') mac(s.voice, file, script.lang === 'hi' ? 'Lekha' : 'Rishi');
+    // Voice lines are kept in public/_voice, so a re-render doesn't need the (flaky) voice service again.
+    const key = crypto.createHash('sha1').update([provider, env.EDGE_VOICE, env.EDGE_RATE, s.voice].join('|')).digest('hex').slice(0, 16);
+    const cached = path.join(ROOT, 'public', '_voice', `${key}.${ext}`), useCache = script.style === 'build';
+    if (useCache && fs.existsSync(cached)) fs.copyFileSync(cached, file);
+    else if (provider === 'mac') mac(s.voice, file, script.lang === 'hi' ? 'Lekha' : 'Rishi');
     else if (provider === 'sarvam') await sarvam(env, s.voice, file);
     else if (provider === 'edge') edge(env, s.voice, file);
     else if (provider === 'voicebox') await voicebox(env, profileId, s.voice, file);
     else await elevenlabs(env, s.voice, script.scenes[i - 1]?.voice || '', script.scenes[i + 1]?.voice || '', file);
+    if (useCache && !fs.existsSync(cached)) { fs.mkdirSync(path.dirname(cached), {recursive: true}); fs.copyFileSync(file, cached); }
+    // "squeeze": shorten every pause inside a line to this many seconds (the 3D style has no dead air).
+    if (script.squeeze) {
+      const tmp = file.replace(/\.(\w+)$/, '.tmp.$1');
+      execFileSync(`${BREW}/ffmpeg`, ['-v', 'error', '-y', '-i', file, '-af', `silenceremove=stop_periods=-1:stop_duration=${script.squeeze}:stop_threshold=-38dB`, tmp]);
+      fs.renameSync(tmp, file);
+    }
     const voiceFrames = Math.ceil(duration(file) * FPS);
     const frames = voiceFrames + (script.pad ?? PAD_FRAMES);
     scenes.push({...s, audio: `${name}/s${i + 1}.${ext}`, frames, voiceFrames});
     console.log(`scene ${i + 1}/${script.scenes.length}: ${(frames / FPS).toFixed(1)}s`);
   }
 
+  // --voice-only: make the voice and props.json, then stop (to preview stills while building a 3D scene).
   const propsFile = path.join(audioDir, 'props.json');
   fs.writeFileSync(propsFile, JSON.stringify({scenes, series: script.series, handle, disclaimer: script.disclaimer ?? DISCLAIMER, music: script.music ?? false}));
+  if (rest.includes('--voice-only')) return console.log(`voice ready: ${(scenes.reduce((a, s) => a + s.frames, 0) / FPS).toFixed(1)}s`);
   const out = path.join(ROOT, 'out', `${name}.mp4`);
   // Remotion's downloaded headless shell crashes on this Mac (missing icudtl.dat), so render with installed Chrome.
-  const composition = {neon: 'Neon', pop: 'Pop', story: 'Story'}[script.style] || 'Reel';
+  const composition = {neon: 'Neon', pop: 'Pop', story: 'Story', build: 'Build'}[script.style] || 'Reel';
   const r = spawnSync('npx', ['remotion', 'render', 'src/index.jsx', composition, out, `--props=${propsFile}`, '--log=error', '--timeout=120000',
+    ...(script.style === 'build' ? ['--gl=angle', '--concurrency=3'] : []), // 3D needs the GPU
     '--browser-executable=/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'],
     {cwd: ROOT, stdio: 'inherit', env: {...process.env, PATH: `${BREW}:${process.env.PATH}`}});
   if (r.status !== 0) throw new Error('render failed');
+  // 3D frames are heavy (170 MB for 73 s): squeeze to an upload-friendly size and keep the loud hits from clipping.
+  if (script.style === 'build') {
+    const tmp = out.replace('.mp4', '.tmp.mp4');
+    execFileSync(`${BREW}/ffmpeg`, ['-v', 'error', '-y', '-i', out, '-c:v', 'libx264', '-preset', 'medium', '-crf', '21', '-maxrate', '9M', '-bufsize', '18M', '-pix_fmt', 'yuv420p',
+      '-af', 'loudnorm=I=-14:TP=-1.5:LRA=11', '-ar', '48000', '-c:a', 'aac', '-b:a', '192k', '-movflags', '+faststart', tmp]);
+    fs.renameSync(tmp, out);
+  }
 
   fs.writeFileSync(path.join(ROOT, 'out', `${name}-caption.txt`),
     `${script.caption}\n\n⚠️ ${script.disclaimer ?? `${DISCLAIMER} Do your own research.`}\n\n${script.hashtags}\n`);
