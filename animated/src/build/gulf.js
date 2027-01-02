@@ -4,13 +4,13 @@ import * as THREE from 'three';
 import {mergeGeometries} from 'three/examples/jsm/utils/BufferGeometryUtils.js';
 import {clamp, lerp, ramp, smooth, outBack, outBounce, hash, fbm, inst, mesh, box, cyl, tex, textTex, RED, GREEN, BLUE, GOLD} from './world.js';
 
-const V = (a, b, k) => a.map((x, i) => lerp(x, b[i], k));
-const cam = (W, from, to, k, shake = 0, t = 0, fov = 42, roll = 0) => {
+export const V = (a, b, k) => a.map((x, i) => lerp(x, b[i], k));
+export const cam = (W, from, to, k, shake = 0, t = 0, fov = 42, roll = 0) => {
   const p = V(from[0], to[0], k), l = V(from[1], to[1], k), j = (s) => (Math.sin(t * 53 + s * 9) + Math.sin(t * 91 + s * 5)) * .5 * shake, w = (s) => Math.sin(t * .9 + s) * .08;
   W.cam.up.set(0, 1, 0); W.cam.position.set(p[0] + j(1) + w(1), p[1] + j(2) + w(2), p[2] + j(3)); W.cam.fov = fov; W.cam.updateProjectionMatrix(); W.cam.lookAt(l[0] + j(4) * .5, l[1] + j(5) * .5, l[2]); if (roll) W.cam.rotateZ(roll);
 };
-const kick = (t, at, amp = .9, len = .6) => (t < at ? 0 : amp * Math.max(0, 1 - (t - at) / len) ** 2);
-const arc = (a, b, k, h) => [lerp(a[0], b[0], k), lerp(a[1], b[1], k) + Math.sin(k * Math.PI) * h, lerp(a[2], b[2], k)];
+export const kick = (t, at, amp = .9, len = .6) => (t < at ? 0 : amp * Math.max(0, 1 - (t - at) / len) ** 2);
+export const arc = (a, b, k, h) => [lerp(a[0], b[0], k), lerp(a[1], b[1], k) + Math.sin(k * Math.PI) * h, lerp(a[2], b[2], k)];
 
 // half-width of the water at z: closed bay behind, 12 at the strait, wide open sea in front
 const half = (z) => z < 0 ? (z < -150 ? -30 : lerp(12, 50, smooth(-z, 6, 62)) * Math.sqrt(clamp(1 - Math.max(0, -z - 88) / 62))) : lerp(12, 190, smooth(z, 10, 130) ** 1.2);
@@ -26,10 +26,10 @@ const landY = (x, z) => {
 
 // ships are single merged meshes with vertex colours, so hundreds can be drawn at once
 const C = new THREE.Color();
-const piece = (g, color, x = 0, y = 0, z = 0, rx = 0, ry = 0, rz = 0) => { let q = g.index ? g.toNonIndexed() : g.clone(); q.rotateX(rx); q.rotateY(ry); q.rotateZ(rz); q.translate(x, y, z); q.deleteAttribute('uv'); q.computeVertexNormals(); const n = q.attributes.position.count, a = new Float32Array(n * 3); C.setHex(color); for (let i = 0; i < n; i++) a.set([C.r, C.g, C.b], i * 3); q.setAttribute('color', new THREE.BufferAttribute(a, 3)); return q; };
-const B = (w, h, d) => new THREE.BoxGeometry(w, h, d), CY = (a, b, h, n = 14) => new THREE.CylinderGeometry(a, b, h, n);
-const hullG = (len, w, y0, y1, flare) => { const s = (k) => { const o = new THREE.Shape(), a = w / 2 * k, l = len / 2; o.moveTo(-a, -l); o.lineTo(-a, l * .62); o.quadraticCurveTo(-a * .9, l * .9, 0, l); o.quadraticCurveTo(a * .9, l * .9, a, l * .62); o.lineTo(a, -l); return o; }; const g = new THREE.ExtrudeGeometry(s(1), {depth: y1 - y0, bevelEnabled: false, curveSegments: 8}); const p = g.attributes.position; for (let i = 0; i < p.count; i++) { const k = p.getZ(i) / (y1 - y0), f = lerp(flare, 1, k); p.setX(i, p.getX(i) * f); if (p.getY(i) > 0) p.setY(i, p.getY(i) * lerp(.965, 1, k)); } g.rotateX(-Math.PI / 2); g.scale(1, 1, -1); g.translate(0, y0, 0); const ix = g.attributes.position; /* mirrored: flip winding */ for (let i = 0; i < ix.count; i += 3) { const a = [ix.getX(i), ix.getY(i), ix.getZ(i)], b = [ix.getX(i + 2), ix.getY(i + 2), ix.getZ(i + 2)]; ix.setXYZ(i, ...b); ix.setXYZ(i + 2, ...a); } return g; };
-const shipG = (hull, gas) => { const P = [piece(hullG(18, 3.8, -1, .45, .9), 0x8e2420), piece(hullG(18, 3.8, .45, 2.1, .97), hull), piece(hullG(17.4, 3.5, 2.1, 2.16, 1), 0x9c5a3c)];
+export const piece = (g, color, x = 0, y = 0, z = 0, rx = 0, ry = 0, rz = 0) => { let q = g.index ? g.toNonIndexed() : g.clone(); q.rotateX(rx); q.rotateY(ry); q.rotateZ(rz); q.translate(x, y, z); q.deleteAttribute('uv'); q.computeVertexNormals(); const n = q.attributes.position.count, a = new Float32Array(n * 3); C.setHex(color); for (let i = 0; i < n; i++) a.set([C.r, C.g, C.b], i * 3); q.setAttribute('color', new THREE.BufferAttribute(a, 3)); return q; };
+export const B = (w, h, d) => new THREE.BoxGeometry(w, h, d), CY = (a, b, h, n = 14) => new THREE.CylinderGeometry(a, b, h, n);
+export const hullG = (len, w, y0, y1, flare) => { const s = (k) => { const o = new THREE.Shape(), a = w / 2 * k, l = len / 2; o.moveTo(-a, -l); o.lineTo(-a, l * .62); o.quadraticCurveTo(-a * .9, l * .9, 0, l); o.quadraticCurveTo(a * .9, l * .9, a, l * .62); o.lineTo(a, -l); return o; }; const g = new THREE.ExtrudeGeometry(s(1), {depth: y1 - y0, bevelEnabled: false, curveSegments: 8}); const p = g.attributes.position; for (let i = 0; i < p.count; i++) { const k = p.getZ(i) / (y1 - y0), f = lerp(flare, 1, k); p.setX(i, p.getX(i) * f); if (p.getY(i) > 0) p.setY(i, p.getY(i) * lerp(.965, 1, k)); } g.rotateX(-Math.PI / 2); g.scale(1, 1, -1); g.translate(0, y0, 0); const ix = g.attributes.position; /* mirrored: flip winding */ for (let i = 0; i < ix.count; i += 3) { const a = [ix.getX(i), ix.getY(i), ix.getZ(i)], b = [ix.getX(i + 2), ix.getY(i + 2), ix.getZ(i + 2)]; ix.setXYZ(i, ...b); ix.setXYZ(i + 2, ...a); } return g; };
+export const shipG = (hull, gas) => { const P = [piece(hullG(18, 3.8, -1, .45, .9), 0x8e2420), piece(hullG(18, 3.8, .45, 2.1, .97), hull), piece(hullG(17.4, 3.5, 2.1, 2.16, 1), 0x9c5a3c)];
   P.push(piece(B(3.3, 3.3, 2.2), 0xf3f1ea, 0, 3.8, -6.6), piece(B(4.3, .5, 1.3), 0xf3f1ea, 0, 5.1, -6), piece(B(3.1, .42, .12), 0x1d3040, 0, 4.7, -5.45), piece(CY(.55, .65, 1.7), hull, 0, 5.4, -7.7), piece(CY(.57, .57, .4), 0x22262c, 0, 6.3, -7.7), piece(CY(.05, .05, 2), 0xdddddd, 0, 6.3, -6.2), piece(CY(.07, .07, 2.2), 0xdddddd, 0, 3.2, 7.6));
   for (let i = 0; i < 4; i++) P.push(piece(B(3.3, .1, .1), 0xc9ccd0, 0, 2.35, -3.8 + i * 3.1)); if (gas) for (let i = 0; i < 4; i++) P.push(piece(new THREE.SphereGeometry(1.45, 20, 14), 0xf2e6c8, 0, 2.5, -3.4 + i * 3), piece(CY(1.5, 1.5, .2, 20), 0xffffff, 0, 2.4, -3.4 + i * 3)); else { [-.5, 0, .5].forEach((x) => P.push(piece(CY(.11, .11, 12, 8), 0xd9dde2, x, 2.45, 1, Math.PI / 2))); P.push(piece(B(2.6, .7, .5), 0xffb31a, 0, 2.7, .6), piece(CY(.08, .1, 2.6, 8), 0xffb31a, -1, 3.6, .6), piece(CY(.08, .1, 2.6, 8), 0xffb31a, 1, 3.6, .6)); }
   return mergeGeometries(P); };

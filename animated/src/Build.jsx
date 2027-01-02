@@ -6,7 +6,9 @@ import {buildWorld} from './build/world.js';
 import {shots as valley} from './build/shots.js';
 import {addGulf, gulfShots} from './build/gulf.js';
 
-const shots = {...valley, ...gulfShots};
+import {addTen, tenShots} from './build/ten.js';
+
+const shots = {...valley, ...gulfShots, ...tenShots};
 
 // "Build" style: a 3D explainer. One valley, real 3D shots, each fix breaks and leads to the next one.
 // One or two words on screen at a time; the voice and the pictures do the explaining.
@@ -20,7 +22,7 @@ const World = ({scenes}) => {
     if (!world.current) {
       const W = world.current = buildWorld(ref.current, width, height), a = new THREE.Color(), b = new THREE.Color();
       W.col = (h) => a.setHex(h); W.mixc = (x, y, k) => a.setHex(x).lerp(b.setHex(y), k);
-      if (scenes.some((s) => gulfShots[s.shot])) addGulf(W); // extra world, only built when a script uses it
+      const ten = scenes.some((s) => tenShots[s.shot]); if (ten || scenes.some((s) => gulfShots[s.shot])) addGulf(W); if (ten) addTen(W); // extra world, only built when a script uses it
     }
     const W = world.current; let from = 0, i = 0; while (i < scenes.length - 1 && f >= from + scenes[i].frames) from += scenes[i++].frames;
     W.begin(); const t = (f - from) / fps; W.water.offset.set(-f / fps * .12, f / fps * .03);
