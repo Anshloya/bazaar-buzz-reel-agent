@@ -33,3 +33,10 @@ method only: our own topics, script, 3D world and labels.
 ## News topics
 Check every number in at least one source read that day, say "until <date>" for anything still changing, don't name a
 culprit the sources don't name, and never show casualties (the missing sailors are a life ring and a searchlight).
+
+## Batch of 3-7 January 2027
+`animated/src/build/ten.js` holds shared props (phone with changeable screens, notes, bread, bank, press, signs via
+`T.tag`, thousands of people via `T.dots`), and `ten/day1.js` to `ten/day5.js` hold the shots: Suez `z_`, printing money
+`n_`, sea cables `c_`, bank `b_`, digital arrest `a_`, petrol `p_`, credit card `k_`, pyramid `y_`, UPI `u_`, Chandrayaan
+`m_`. `x_cta` is the like-and-subscribe shot: put it just before the last scene. Scripts come from
+`animated/scripts/batch-2027-01-03.py`. Show the Indian flag upright only. Don't invent continents, currency signs or logos.
