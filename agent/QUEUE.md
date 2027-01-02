@@ -7,7 +7,7 @@ Dates not in the table: follow AGENT.md as usual (Money Stories).
 | Date | Slot | Id | Topic | Video ready | YouTube |
 |---|---|---|---|---|---|
 | 2027-01-03 | morning | build-suez-hi | The ship that blocked Suez | yes | |
-| 2027-01-03 | evening | build-notes-hi | Why not just print money? | no | |
+| 2027-01-03 | evening | build-notes-hi | Why not just print money? | yes | |
 | 2027-01-04 | morning | build-cable-hi | The internet under the sea | no | |
 | 2027-01-04 | evening | build-bank-hi | Your money isn't in the bank | no | |
 | 2027-01-05 | morning | build-arrest-hi | "Digital arrest" scam | no | |
