@@ -30,7 +30,7 @@ and end each with a saver lesson (DICGC insures ₹5 lakh per depositor per bank
 ## Other money stories
 - [ ] Ketan Parekh, 2001: the "Pied Piper" and the K-10 stocks (skipped 27 Dec: only Wikipedia readable, and it contradicts itself on the conviction; "Pied Piper" not in it; retry with ET/India Today/SEBI order)
 - [x] Satyam, 2009: the ₹7,000 crore cash that never existed (posted 27 Dec evening: youtube.com/shorts/QTYLyjcjmyY)
-- [x] Tulip mania, 1637: a flower bulb worth a house (made 2 Jan 2027 in Hindi, approved; YouTube upload pending, see agent/log.md)
+- [x] Tulip mania, 1637: a flower bulb worth a house (made 2 Jan 2027 in Hindi, approved; YouTube upload pending, see agent/log.md) (posted 2 Jan 2027: youtube.com/shorts/TOADdYhmDrg)
 - [ ] The South Sea Bubble, 1720: even Isaac Newton lost money
 - [x] Charles Ponzi, 1920: where the word "Ponzi" comes from (posted 28 Dec: youtube.com/shorts/37vR7rx4INg)
 - [ ] Bernie Madoff, 2008: $65 billion on paper, and the man who warned SEC for years

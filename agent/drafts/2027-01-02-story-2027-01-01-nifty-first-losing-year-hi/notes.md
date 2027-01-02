@@ -33,5 +33,6 @@ Caption 82.0 PASS, voice 58.9 REVIEW (short even sentences), same before and aft
 - Frames and all 7 images checked, no real face, captions readable, disclaimer visible? yes
 - Topic not in topics.md? yes
 
-status: approved (auto)
+status: posted 2027-01-02
 instagram: not connected (video in output/ for manual posting)
+youtube: https://youtube.com/shorts/3Ud9FpaYzeg

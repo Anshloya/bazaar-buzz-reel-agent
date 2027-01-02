@@ -1,6 +1,6 @@
 # Tulip mania, Holland 1637 (Money Story, Hindi)
 
-status: approved (auto)
+status: posted 2027-01-02
 
 ## Topic and why
 2 Jan 2027 morning run (fired 14:24 IST). No big market news (1 Jan: Sensex -94.64, -0.12%), so this is the "other story" held since 29 Dec because renders stalled. The scheduled task prompt still says "English only, explainer Reel"; AGENT.md (29 Dec) says Hindi Money Stories, so AGENT.md was followed.
@@ -38,3 +38,5 @@ status: approved (auto)
 ## Posting
 instagram: not connected (video in output/ for manual posting)
 YouTube: NOT uploaded. studio.youtube.com in the built-in browser redirected to the Google sign-in page (accounts.google.com) on 2 Jan 2027, 14:50 IST. Draft stays approved: once Ansh has signed in there, upload output/story-tulip-mania-1637-hi.mp4 as POSTING.md says.
+Uploaded later on 2 Jan 2027 by the evening run, once the browser was signed in again.
+youtube: https://youtube.com/shorts/TOADdYhmDrg
