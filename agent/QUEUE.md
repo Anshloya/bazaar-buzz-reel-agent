@@ -10,7 +10,7 @@ Dates not in the table: follow AGENT.md as usual (Money Stories).
 | 2027-01-03 | evening | build-notes-hi | Why not just print money? | yes | |
 | 2027-01-04 | morning | build-cable-hi | The internet under the sea | yes | |
 | 2027-01-04 | evening | build-bank-hi | Your money isn't in the bank | yes | |
-| 2027-01-05 | morning | build-arrest-hi | "Digital arrest" scam | no | |
+| 2027-01-05 | morning | build-arrest-hi | "Digital arrest" scam | yes | |
 | 2027-01-05 | evening | build-petrol-hi | What's inside the petrol price | no | |
 | 2027-01-06 | morning | build-card-hi | Credit card minimum due | no | |
 | 2027-01-06 | evening | build-pyramid-hi | Why pyramid schemes collapse | no | |
